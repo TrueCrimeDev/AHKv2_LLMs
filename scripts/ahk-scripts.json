@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-29T00:16:20.964Z",
-  "totalScripts": 798,
+  "lastUpdated": "2026-11-29T06:09:11.734Z",
+  "totalScripts": 800,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16322,6 +16322,50 @@
       "forks": 0,
       "owner": "JoiveSer",
       "code": "```cpp\n; ============================================\n; Repository: JoiveSer/BlackHole-AHK\n; ============================================\n; URL: https://github.com/JoiveSer/BlackHole-AHK\n; Stars: 1 | Forks: 0\n; Last Updated: 11/28/2026\n; License: MIT License\n;\n; Description:\n; A GPU-powered black hole and planetary destruction simulator built with AutoHotkey v2, Direct3D 11, and HLSL.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/JoiveSer/BlackHole-AHK.git\n;\n; Option 2: Download ZIP\n;   https://github.com/JoiveSer/BlackHole-AHK/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <BlackHole-AHK>\n\n; Example initialization\nclass BlackholeAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"BlackHole-AHK loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BlackholeAhkExample()\n```"
+    },
+    {
+      "id": "github-1476257623",
+      "title": "Llama-Bay",
+      "category": "GitHub Repository",
+      "description": "A lightweight AutoHotkey v2 desktop preset manager and embedded console launcher for llama.cpp (llama-server.exe).",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "gguf",
+        "gui",
+        "llama-cpp",
+        "llama-server"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T04:32:10Z",
+      "lastModified": "2026-11-29T05:06:35Z",
+      "source": "github",
+      "url": "https://github.com/Fooly-Cooly/Llama-Bay",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Fooly-Cooly",
+      "code": "```cpp\n; ============================================\n; Repository: Fooly-Cooly/Llama-Bay\n; ============================================\n; URL: https://github.com/Fooly-Cooly/Llama-Bay\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; A lightweight AutoHotkey v2 desktop preset manager and embedded console launcher for llama.cpp (llama-server.exe).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fooly-Cooly/Llama-Bay.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fooly-Cooly/Llama-Bay/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Llama-Bay>\n\n; Example initialization\nclass LlamaBayExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Llama-Bay loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LlamaBayExample()\n```"
+    },
+    {
+      "id": "github-1476238976",
+      "title": "wenjeInput",
+      "category": "GitHub Repository",
+      "description": "面向 IDE、AI Agent 与终端多场景的 AutoHotkey v2 中文输入自动规则脚本",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T03:59:38Z",
+      "lastModified": "2026-11-29T03:59:49Z",
+      "source": "github",
+      "url": "https://github.com/XGWNJE/wenjeInput",
+      "stars": 0,
+      "forks": 0,
+      "owner": "XGWNJE",
+      "code": "```cpp\n; ============================================\n; Repository: XGWNJE/wenjeInput\n; ============================================\n; URL: https://github.com/XGWNJE/wenjeInput\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; 面向 IDE、AI Agent 与终端多场景的 AutoHotkey v2 中文输入自动规则脚本\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/XGWNJE/wenjeInput.git\n;\n; Option 2: Download ZIP\n;   https://github.com/XGWNJE/wenjeInput/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <wenjeInput>\n\n; Example initialization\nclass WenjeinputExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"wenjeInput loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WenjeinputExample()\n```"
     }
   ]
 }
