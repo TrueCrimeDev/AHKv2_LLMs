@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-28T18:06:28.917Z",
-  "totalScripts": 797,
+  "lastUpdated": "2026-11-29T00:16:20.964Z",
+  "totalScripts": 798,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -11232,13 +11232,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-09-27T20:03:00Z",
-      "lastModified": "2026-10-07T13:37:36Z",
+      "lastModified": "2026-11-16T20:58:20Z",
       "source": "github",
       "url": "https://github.com/mpeutz/Clipnik",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "owner": "mpeutz",
-      "code": "```cpp\n; ============================================\n; Repository: mpeutz/Clipnik\n; ============================================\n; URL: https://github.com/mpeutz/Clipnik\n; Stars: 1 | Forks: 0\n; Last Updated: 10/7/2026\n; License: Apache License 2.0\n;\n; Description:\n; A Windows clipboard manager: hold Ctrl and tap V to walk back through everything you've copied. Channels, searchable history, a Vault for clips you keep for good, paste formats and copy rules. Portable, no install. An AutoHotkey v2 fork of Clipjump.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mpeutz/Clipnik.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mpeutz/Clipnik/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Clipnik>\n\n; Example initialization\nclass ClipnikExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Clipnik loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ClipnikExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: mpeutz/Clipnik\n; ============================================\n; URL: https://github.com/mpeutz/Clipnik\n; Stars: 2 | Forks: 0\n; Last Updated: 11/16/2026\n; License: Apache License 2.0\n;\n; Description:\n; A Windows clipboard manager: hold Ctrl and tap V to walk back through everything you've copied. Channels, searchable history, a Vault for clips you keep for good, paste formats and copy rules. Portable, no install. An AutoHotkey v2 fork of Clipjump.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mpeutz/Clipnik.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mpeutz/Clipnik/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Clipnik>\n\n; Example initialization\nclass ClipnikExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Clipnik loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ClipnikExample()\n```"
     },
     {
       "id": "github-1395022689",
@@ -16297,6 +16297,31 @@
       "forks": 0,
       "owner": "diego-196",
       "code": "```cpp\n; ============================================\n; Repository: diego-196/LangFixer\n; ============================================\n; URL: https://github.com/diego-196/LangFixer\n; Stars: 0 | Forks: 0\n; Last Updated: 11/28/2026\n; License: MIT License\n;\n; Description:\n; Fix text typed in the wrong keyboard layout with one hotkey (F11). Persian/Farsi, Arabic, Russian, Hebrew, Turkish, German, French, Spanish, Swedish and more. AutoHotkey v2, Windows.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/diego-196/LangFixer.git\n;\n; Option 2: Download ZIP\n;   https://github.com/diego-196/LangFixer/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <LangFixer>\n\n; Example initialization\nclass LangfixerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"LangFixer loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LangfixerExample()\n```"
+    },
+    {
+      "id": "github-1475928256",
+      "title": "BlackHole-AHK",
+      "category": "GitHub Repository",
+      "description": "A GPU-powered black hole and planetary destruction simulator built with AutoHotkey v2, Direct3D 11, and HLSL.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "black-hole",
+        "direct3d11",
+        "gpu-computing",
+        "hlsl"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-28T19:25:23Z",
+      "lastModified": "2026-11-28T19:32:12Z",
+      "source": "github",
+      "url": "https://github.com/JoiveSer/BlackHole-AHK",
+      "stars": 1,
+      "forks": 0,
+      "owner": "JoiveSer",
+      "code": "```cpp\n; ============================================\n; Repository: JoiveSer/BlackHole-AHK\n; ============================================\n; URL: https://github.com/JoiveSer/BlackHole-AHK\n; Stars: 1 | Forks: 0\n; Last Updated: 11/28/2026\n; License: MIT License\n;\n; Description:\n; A GPU-powered black hole and planetary destruction simulator built with AutoHotkey v2, Direct3D 11, and HLSL.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/JoiveSer/BlackHole-AHK.git\n;\n; Option 2: Download ZIP\n;   https://github.com/JoiveSer/BlackHole-AHK/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <BlackHole-AHK>\n\n; Example initialization\nclass BlackholeAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"BlackHole-AHK loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BlackholeAhkExample()\n```"
     }
   ]
 }
