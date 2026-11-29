@@ -1,6 +1,6 @@
-# Advent of Hotkeys: Ten Puzzles for AutoHotkey v2.1-alpha
+# Advent of Hotkeys: Fifteen Puzzles for AutoHotkey v2.1-alpha
 
-Advent of Hotkeys is a set of ten two-part puzzles in the style of Advent of Code, written for AutoHotkey v2. Five warm-ups run on any v2 release. Five more are built around v2.1-alpha.39 features: structs, unions, the maybe operators, modules and run-time types.
+Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of Code, written for AutoHotkey v2. Five warm-ups run on any v2 release. Five more are built around v2.1-alpha.39 features: structs, unions, the maybe operators, modules and run-time types. The last five, the expert tier, go further: property references, classes built at run time, Win32 calls with structs, module boot order and closures.
 
 **[Play Advent of Hotkeys](advent.html)**
 
@@ -8,9 +8,9 @@ Advent of Hotkeys is a set of ten two-part puzzles in the style of Advent of Cod
 
 ## How it works
 
-- One puzzle opens at midnight EST each day, December 1 to 10. The five warm-ups come first, then the five alpha days.
+- One puzzle opens at midnight EST each day, December 1 to 15. The five warm-ups come first, then the five alpha days, then the five expert days.
 - Each puzzle has a story, a worked example with known answers, an input file and two parts. Part 2 unlocks when you solve Part 1.
-- Every answer is an integer. The page checks it in your browser and awards a golden keycap for each part, 20 in all.
+- Every answer is an integer. The page checks it in your browser and awards a golden keycap for each part, 30 in all.
 - Everyone gets the same input, so answers can be compared.
 - Progress is kept in your browser's local storage and nowhere else.
 
@@ -40,6 +40,20 @@ In the [alpha tier](advent.html?tier=alpha) the alpha feature is the subject of 
 
 Each alpha day also names what the docs leave for you to discover, such as how far a `#StructPack` directive reaches or when a module's body runs.
 
+## The expert tier
+
+The [expert tier](advent.html?tier=expert) works the same way as the alpha tier, with harder puzzles and the parts of v2.1-alpha the first ten days leave alone. Each Part 2 asks for more than a faster loop.
+
+| Day | Title | Alpha focus | Puzzle core |
+| :-- | :-- | :-- | :-- |
+| 1 | Patch Bay | `&obj.prop` references, `__Value`, ByRef parameters | Cables that make one jack follow another, then crossed cables that flip the sign |
+| 2 | Late Binding | `Class()`, `DefineProp`, getters, changing a prototype's base | Prices worked out against the toy being priced, then prices that cache themselves |
+| 3 | Window Paint | Structs passed to `DllCall`, GDI regions, `RECT[]` | Paint a wall with rectangles, then count its pieces after every stroke |
+| 4 | Boot Order | Module bodies, lazy booting, module objects | The input is a file of modules that read each other while they start up |
+| 5 | Sleigh Firmware | Function definition expressions, closures, unset returns | Compile a tiny machine into closures, then work out what it computes |
+
+Day 3 calls GDI functions, so it needs Windows.
+
 ## Answer checking
 
 The repository holds salted SHA-256 hashes of the answers, not the answers. Your browser hashes what you type and compares. Nothing is sent anywhere. A short integer can be recovered from its hash by brute force, so the keycaps are an honor system.
@@ -47,5 +61,6 @@ The repository holds salted SHA-256 hashes of the answers, not the answers. Your
 ## Status
 
 - Two independent Python solvers agree on every example and every full-input answer. The binary layouts were also checked against Python's `ctypes`, which lays structs out the way a C compiler does.
-- No reference solution has run in AutoHotkey yet. The Day 4 input follows the `#Module` style from the [alpha.31 post](post.html?slug=alpha31-modules-export-everything) but has not been loaded in alpha.39.
+- Every day also has a solution written for AutoHotkey v2.1-alpha.39 that meets its requirements, run on that build under Wine, and all 30 answers match. The alpha Day 4 input loads in alpha.39 with path-qualified imports.
+- The expert days were generated and solved twice: by a Python solver and by the AutoHotkey solution. For Window Paint, the AutoHotkey solution's GDI regions agree with a grid count in Python. For Boot Order, the Python solver's model of the rules matched alpha.39's real boot order on four different module files.
 - The alpha requirements were written from the [alpha docs](https://www.autohotkey.com/docs/alpha/). If a requirement turns out stricter than alpha.39 allows, relax it and keep the answer.

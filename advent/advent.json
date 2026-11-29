@@ -115,6 +115,63 @@
           ]
         }
       ]
+    },
+    {
+      "id": "expert",
+      "name": "Expert tier",
+      "blurb": "Five harder puzzles built on the rest of v2.1-alpha.",
+      "days": [
+        {
+          "day": 1,
+          "title": "Patch Bay",
+          "opens": "2026-12-11T00:00:00-05:00",
+          "input": "advent/inputs/expert-day1.txt",
+          "answers": [
+            "791e6bd918970e1bb8eb614043bbe90f37373f8bb54839c2294ca9c38f042d59",
+            "0cc2e7107e48ec89458b4c0b5cff7687788c23bef5ec86d54197fe292b93c231"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Late Binding",
+          "opens": "2026-12-12T00:00:00-05:00",
+          "input": "advent/inputs/expert-day2.txt",
+          "answers": [
+            "5cc92459f1571407815e2ba20d61b5cda05315aafb2a68f2744b3d5a37e03dc7",
+            "524ea9d056c80bdf1d227310f5844d919c80e1a9c30b9840ae58f4185eaa4c81"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Window Paint",
+          "opens": "2026-12-13T00:00:00-05:00",
+          "input": "advent/inputs/expert-day3.txt",
+          "answers": [
+            "f49970f3e9bfcf6ac60f5acbaaf51be523c5d70bd1efcf554d25c529229a17e6",
+            "45293893915ef9d016a1413be522cc871df4745447299419790fee024b0ca91b"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Boot Order",
+          "opens": "2026-12-14T00:00:00-05:00",
+          "input": "advent/inputs/expert-day4.ahk",
+          "answers": [
+            "ba9e320236c1c5b8ea13eb9b7851db4c39c7d122b991b8a618ea4e9524f7eaf1",
+            "b690d622086aa4b586c759e9071fbc8233f4d00b3239c487a7ad9bdc24a8fea9"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Sleigh Firmware",
+          "opens": "2026-12-15T00:00:00-05:00",
+          "input": "advent/inputs/expert-day5.txt",
+          "answers": [
+            "5f7107269206a1d7e085c944bea011eec790c0063c91a87faa9b9eaa304c9e87",
+            "66262f91b99525aab99af3f1ecaab59aa3f5e648aa20da904f80d6380bbed678"
+          ]
+        }
+      ]
     }
   ]
 }

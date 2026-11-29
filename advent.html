@@ -259,7 +259,7 @@
     .aoh-progress strong { color: var(--accent); }
     .aoh-reset { border: 0; background: none; padding: 0; font: inherit; font-weight: 500; color: var(--text-muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
     .aoh-reset:hover { color: var(--text-primary); }
-    .aoh-tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; max-width: 360px; margin-bottom: 14px; padding: 4px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--bg-soft); }
+    .aoh-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; max-width: 480px; margin-bottom: 14px; padding: 4px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--bg-soft); }
     .aoh-tab {
       min-height: 38px; padding: 6px 12px; border: 0; border-radius: var(--radius-sm); background: none;
       color: var(--text-secondary); font: inherit; font-size: 13.5px; font-weight: 650; cursor: pointer;
@@ -376,7 +376,7 @@
     <header class="article-header">
       <p class="eyebrow"><span class="dot"></span><span>Puzzles &middot; AutoHotkey v2.1-alpha.39</span></p>
       <h1 class="article-title">Advent of Hotkeys</h1>
-      <p class="article-lede">Ten two-part puzzles for AutoHotkey v2, opening daily from December 1. Five warm-ups, then five that require v2.1-alpha features. Each part you solve earns a golden keycap.</p>
+      <p class="article-lede">Fifteen two-part puzzles for AutoHotkey v2, opening daily from December 1. Five warm-ups, five that require v2.1-alpha features, then five expert puzzles. Each part you solve earns a golden keycap.</p>
       <div class="aoh-progress" id="aoh-progress" aria-live="polite"></div>
     </header>
 
