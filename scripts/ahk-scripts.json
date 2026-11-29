@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-29T06:09:11.734Z",
-  "totalScripts": 800,
+  "lastUpdated": "2026-11-29T12:07:26.720Z",
+  "totalScripts": 801,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16366,6 +16366,25 @@
       "forks": 0,
       "owner": "XGWNJE",
       "code": "```cpp\n; ============================================\n; Repository: XGWNJE/wenjeInput\n; ============================================\n; URL: https://github.com/XGWNJE/wenjeInput\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; 面向 IDE、AI Agent 与终端多场景的 AutoHotkey v2 中文输入自动规则脚本\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/XGWNJE/wenjeInput.git\n;\n; Option 2: Download ZIP\n;   https://github.com/XGWNJE/wenjeInput/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <wenjeInput>\n\n; Example initialization\nclass WenjeinputExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"wenjeInput loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WenjeinputExample()\n```"
+    },
+    {
+      "id": "github-1476505909",
+      "title": "MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-",
+      "category": "GitHub Repository",
+      "description": "Turn a secondary mouse into a smooth 1800° analog steering wheel & joystick for ETS 2 and PC games using AutoHotkey v2, AutoHotInterception, and vJoy.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T10:35:24Z",
+      "lastModified": "2026-11-29T10:52:14Z",
+      "source": "github",
+      "url": "https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-",
+      "stars": 0,
+      "forks": 0,
+      "owner": "avinashnewdev",
+      "code": "```cpp\n; ============================================\n; Repository: avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-\n; ============================================\n; URL: https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; Turn a secondary mouse into a smooth 1800° analog steering wheel & joystick for ETS 2 and PC games using AutoHotkey v2, AutoHotInterception, and vJoy.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800->\n\n; Example initialization\nclass MouseScrollWheelConvertIntoASteeringWheel1800Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MouseScrollWheelConvertIntoASteeringWheel1800Example()\n```"
     }
   ]
 }
