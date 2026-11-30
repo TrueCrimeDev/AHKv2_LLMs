@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-30T06:14:11.270Z",
-  "totalScripts": 806,
+  "lastUpdated": "2026-11-30T12:08:58.088Z",
+  "totalScripts": 808,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16483,6 +16483,50 @@
       "forks": 0,
       "owner": "test3457890",
       "code": "```cpp\n; ============================================\n; Repository: test3457890/PulseSuite\n; ============================================\n; URL: https://github.com/test3457890/PulseSuite\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: Not specified\n;\n; Description:\n; Developed a Windows desktop automation prototype using AutoHotkey v2 and PowerShell, incorporating scheduled keyboard automation, configurable action limits, emergency stop controls, dry-run testing, local configuration management, multilingual interfaces and file integrity verification.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/test3457890/PulseSuite.git\n;\n; Option 2: Download ZIP\n;   https://github.com/test3457890/PulseSuite/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <PulseSuite>\n\n; Example initialization\nclass PulsesuiteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"PulseSuite loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PulsesuiteExample()\n```"
+    },
+    {
+      "id": "github-1477478806",
+      "title": "KeyMapper",
+      "category": "GitHub Repository",
+      "description": "基于 AutoHotkey v2 的键鼠映射工具，按应用分组管理规则，支持按键、鼠标、滚轮和自定义动作。",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-30T06:53:19Z",
+      "lastModified": "2026-11-30T06:53:43Z",
+      "source": "github",
+      "url": "https://github.com/xc278260759/KeyMapper",
+      "stars": 0,
+      "forks": 0,
+      "owner": "xc278260759",
+      "code": "```cpp\n; ============================================\n; Repository: xc278260759/KeyMapper\n; ============================================\n; URL: https://github.com/xc278260759/KeyMapper\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: Not specified\n;\n; Description:\n; 基于 AutoHotkey v2 的键鼠映射工具，按应用分组管理规则，支持按键、鼠标、滚轮和自定义动作。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/xc278260759/KeyMapper.git\n;\n; Option 2: Download ZIP\n;   https://github.com/xc278260759/KeyMapper/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <KeyMapper>\n\n; Example initialization\nclass KeymapperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"KeyMapper loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := KeymapperExample()\n```"
+    },
+    {
+      "id": "github-1477552011",
+      "title": "ahk-command-suite",
+      "category": "GitHub Repository",
+      "description": "Modular AutoHotkey v2 Windows productivity workbench: Command Palette, FancyZones, interactive JSON hotstrings, themes, and a platform-agnostic Support Pack.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "command-palette",
+        "fancyzones",
+        "helpdesk",
+        "hotstrings"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-30T08:09:08Z",
+      "lastModified": "2026-11-30T08:09:19Z",
+      "source": "github",
+      "url": "https://github.com/BrettWhitney04/ahk-command-suite",
+      "stars": 0,
+      "forks": 0,
+      "owner": "BrettWhitney04",
+      "code": "```cpp\n; ============================================\n; Repository: BrettWhitney04/ahk-command-suite\n; ============================================\n; URL: https://github.com/BrettWhitney04/ahk-command-suite\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: MIT License\n;\n; Description:\n; Modular AutoHotkey v2 Windows productivity workbench: Command Palette, FancyZones, interactive JSON hotstrings, themes, and a platform-agnostic Support Pack.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/BrettWhitney04/ahk-command-suite.git\n;\n; Option 2: Download ZIP\n;   https://github.com/BrettWhitney04/ahk-command-suite/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-command-suite>\n\n; Example initialization\nclass AhkCommandSuiteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-command-suite loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkCommandSuiteExample()\n```"
     }
   ]
 }
