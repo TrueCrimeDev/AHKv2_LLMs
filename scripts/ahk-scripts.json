@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-30T00:16:45.358Z",
-  "totalScripts": 805,
+  "lastUpdated": "2026-11-30T06:14:11.270Z",
+  "totalScripts": 806,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16169,17 +16169,20 @@
       "description": "Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)",
       "tags": [
         "github",
-        "repository"
+        "repository",
+        "autohotkey",
+        "utility",
+        "windows"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-24T03:04:58Z",
-      "lastModified": "2026-11-27T15:49:06Z",
+      "lastModified": "2026-11-30T05:24:44Z",
       "source": "github",
       "url": "https://github.com/tototofu123/openhere",
       "stars": 0,
       "forks": 0,
       "owner": "tototofu123",
-      "code": "```cpp\n; ============================================\n; Repository: tototofu123/openhere\n; ============================================\n; URL: https://github.com/tototofu123/openhere\n; Stars: 0 | Forks: 0\n; Last Updated: 11/27/2026\n; License: MIT License\n;\n; Description:\n; Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tototofu123/openhere.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tototofu123/openhere/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <openhere>\n\n; Example initialization\nclass OpenhereExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"openhere loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenhereExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: tototofu123/openhere\n; ============================================\n; URL: https://github.com/tototofu123/openhere\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: MIT License\n;\n; Description:\n; Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tototofu123/openhere.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tototofu123/openhere/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <openhere>\n\n; Example initialization\nclass OpenhereExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"openhere loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenhereExample()\n```"
     },
     {
       "id": "github-1475236079",
@@ -16378,13 +16381,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-29T10:35:24Z",
-      "lastModified": "2026-11-29T10:52:14Z",
+      "lastModified": "2026-11-30T03:47:15Z",
       "source": "github",
       "url": "https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "avinashnewdev",
-      "code": "```cpp\n; ============================================\n; Repository: avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-\n; ============================================\n; URL: https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; Turn a secondary mouse into a smooth 1800° analog steering wheel & joystick for ETS 2 and PC games using AutoHotkey v2, AutoHotInterception, and vJoy.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800->\n\n; Example initialization\nclass MouseScrollWheelConvertIntoASteeringWheel1800Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MouseScrollWheelConvertIntoASteeringWheel1800Example()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-\n; ============================================\n; URL: https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-\n; Stars: 1 | Forks: 0\n; Last Updated: 11/30/2026\n; License: Not specified\n;\n; Description:\n; Turn a secondary mouse into a smooth 1800° analog steering wheel & joystick for ETS 2 and PC games using AutoHotkey v2, AutoHotInterception, and vJoy.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/avinashnewdev/MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800->\n\n; Example initialization\nclass MouseScrollWheelConvertIntoASteeringWheel1800Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MOUSE-SCROLL-WHEEL-CONVERT-INTO-A-STEERING-WHEEL-1800- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MouseScrollWheelConvertIntoASteeringWheel1800Example()\n```"
     },
     {
       "id": "github-1476822932",
@@ -16461,6 +16464,25 @@
       "forks": 0,
       "owner": "dmlerner",
       "code": "```cpp\n; ============================================\n; Repository: dmlerner/laptop-remote\n; ============================================\n; URL: https://github.com/dmlerner/laptop-remote\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 scripts that turn a 2.4 GHz air-mouse remote into a media and reader-mode remote\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/dmlerner/laptop-remote.git\n;\n; Option 2: Download ZIP\n;   https://github.com/dmlerner/laptop-remote/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <laptop-remote>\n\n; Example initialization\nclass LaptopRemoteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"laptop-remote loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LaptopRemoteExample()\n```"
+    },
+    {
+      "id": "github-1477142654",
+      "title": "PulseSuite",
+      "category": "GitHub Repository",
+      "description": "Developed a Windows desktop automation prototype using AutoHotkey v2 and PowerShell, incorporating scheduled keyboard automation, configurable action limits, emergency stop controls, dry-run testing, local configuration management, multilingual interfaces and file integrity verification.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T23:06:52Z",
+      "lastModified": "2026-11-30T02:12:37Z",
+      "source": "github",
+      "url": "https://github.com/test3457890/PulseSuite",
+      "stars": 0,
+      "forks": 0,
+      "owner": "test3457890",
+      "code": "```cpp\n; ============================================\n; Repository: test3457890/PulseSuite\n; ============================================\n; URL: https://github.com/test3457890/PulseSuite\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: Not specified\n;\n; Description:\n; Developed a Windows desktop automation prototype using AutoHotkey v2 and PowerShell, incorporating scheduled keyboard automation, configurable action limits, emergency stop controls, dry-run testing, local configuration management, multilingual interfaces and file integrity verification.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/test3457890/PulseSuite.git\n;\n; Option 2: Download ZIP\n;   https://github.com/test3457890/PulseSuite/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <PulseSuite>\n\n; Example initialization\nclass PulsesuiteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"PulseSuite loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PulsesuiteExample()\n```"
     }
   ]
 }
