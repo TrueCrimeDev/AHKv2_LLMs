@@ -4,8 +4,8 @@ The rules match the alpha tier. A keycap counts only when the answer is right an
 
 | Day | Title | Alpha focus | Puzzle core |
 | :-- | :-- | :-- | :-- |
-| 1 | Patch Bay | `&obj.prop` references, `__Value`, ByRef parameters | Cables that make one jack follow another, then crossed cables that flip the sign |
-| 2 | Late Binding | `Class()`, `DefineProp`, getters, changing a prototype's base | Prices worked out against the toy being priced, then prices that cache themselves |
+| 1 | Patch Bay | `&obj.prop` and `__Ref`, redefining a property under a live reference, `__Get` and `__Set` | Cables, rewired jacks and ghost jacks that become real when written, then crossed cables that flip the sign |
+| 2 | Late Binding | `Class()`, `DefineProp`, `__Get` catch-alls, `HasProp`, changing a prototype's base | Prices worked out against the toy being priced, with catch-alls `HasProp` can't see, then prices that cache themselves |
 | 3 | Window Paint | Structs passed to `DllCall`, GDI regions, `RECT[]` | Paint a wall with rectangles, then count its pieces after every stroke |
 | 4 | Boot Order | Module bodies, lazy booting, module objects | The input is a file of modules that read each other while they start up |
 | 5 | Sleigh Firmware | Function definition expressions, closures, unset returns | Compile a tiny machine into closures, then work out what it computes |
