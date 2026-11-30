@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-29T18:06:40.549Z",
-  "totalScripts": 802,
+  "lastUpdated": "2026-11-30T00:16:45.358Z",
+  "totalScripts": 805,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16404,6 +16404,63 @@
       "forks": 0,
       "owner": "yensobased1",
       "code": "```cpp\n; ============================================\n; Repository: yensobased1/yens-macros\n; ============================================\n; URL: https://github.com/yensobased1/yens-macros\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: MIT License\n;\n; Description:\n; Yen's Macros: AutoHotkey v2 Fortnite drag edit + pickup macros\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yensobased1/yens-macros.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yensobased1/yens-macros/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <yens-macros>\n\n; Example initialization\nclass YensMacrosExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"yens-macros loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := YensMacrosExample()\n```"
+    },
+    {
+      "id": "github-1476834280",
+      "title": "clickly",
+      "category": "GitHub Repository",
+      "description": "Auto clicker moderno e de código aberto para Windows, feito em AutoHotkey v2",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T16:37:04Z",
+      "lastModified": "2026-11-29T19:22:05Z",
+      "source": "github",
+      "url": "https://github.com/NavesDev/clickly",
+      "stars": 0,
+      "forks": 0,
+      "owner": "NavesDev",
+      "code": "```cpp\n; ============================================\n; Repository: NavesDev/clickly\n; ============================================\n; URL: https://github.com/NavesDev/clickly\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: MIT License\n;\n; Description:\n; Auto clicker moderno e de código aberto para Windows, feito em AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/NavesDev/clickly.git\n;\n; Option 2: Download ZIP\n;   https://github.com/NavesDev/clickly/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <clickly>\n\n; Example initialization\nclass ClicklyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"clickly loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ClicklyExample()\n```"
+    },
+    {
+      "id": "github-1477023975",
+      "title": "opera-auto-maximize",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script that automatically maximizes the Opera window when a tab is dragged to another monitor",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T20:17:27Z",
+      "lastModified": "2026-11-29T20:38:10Z",
+      "source": "github",
+      "url": "https://github.com/GhostavoA/opera-auto-maximize",
+      "stars": 1,
+      "forks": 0,
+      "owner": "GhostavoA",
+      "code": "```cpp\n; ============================================\n; Repository: GhostavoA/opera-auto-maximize\n; ============================================\n; URL: https://github.com/GhostavoA/opera-auto-maximize\n; Stars: 1 | Forks: 0\n; Last Updated: 11/29/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script that automatically maximizes the Opera window when a tab is dragged to another monitor\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/GhostavoA/opera-auto-maximize.git\n;\n; Option 2: Download ZIP\n;   https://github.com/GhostavoA/opera-auto-maximize/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <opera-auto-maximize>\n\n; Example initialization\nclass OperaAutoMaximizeExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"opera-auto-maximize loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OperaAutoMaximizeExample()\n```"
+    },
+    {
+      "id": "github-1476981825",
+      "title": "laptop-remote",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 scripts that turn a 2.4 GHz air-mouse remote into a media and reader-mode remote",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-11-29T19:24:08Z",
+      "lastModified": "2026-11-29T19:24:17Z",
+      "source": "github",
+      "url": "https://github.com/dmlerner/laptop-remote",
+      "stars": 0,
+      "forks": 0,
+      "owner": "dmlerner",
+      "code": "```cpp\n; ============================================\n; Repository: dmlerner/laptop-remote\n; ============================================\n; URL: https://github.com/dmlerner/laptop-remote\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 scripts that turn a 2.4 GHz air-mouse remote into a media and reader-mode remote\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/dmlerner/laptop-remote.git\n;\n; Option 2: Download ZIP\n;   https://github.com/dmlerner/laptop-remote/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <laptop-remote>\n\n; Example initialization\nclass LaptopRemoteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"laptop-remote loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LaptopRemoteExample()\n```"
     }
   ]
 }
