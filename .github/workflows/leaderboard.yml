@@ -44,6 +44,14 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in advent/board/answers.enc -out "$ANSWERS_FILE" -pass env:BOARD_KEY
           echo "ready=true" >> "$GITHUB_OUTPUT"
 
+      - name: Tell new posters the bot is waiting for its key
+        if: steps.key.outputs.ready != 'true' && github.event_name == 'issues' && github.event.action == 'opened'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" -f body="Thanks for posting. The leaderboard bot isn't switched on yet, so leave this issue open. It will be checked automatically once the bot is on, and your solves count from when you posted them."
+
       - name: Check open solve issues
         id: check
         if: steps.key.outputs.ready == 'true'
