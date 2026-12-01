@@ -313,6 +313,29 @@
     .aoh-when { font-size: 11px; font-weight: 600; letter-spacing: 0.2px; line-height: 11px; }
     .aoh-soon { margin: 8px 0 36px; padding: 30px 22px; border: 1px dashed var(--border-strong); border-radius: var(--radius-md); text-align: center; color: var(--text-secondary); font-size: 14.5px; }
     .aoh-soon p { margin: 0; }
+    .aoh-board-link { min-height: 32px; padding: 4px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: none; color: var(--text-primary); font: inherit; font-weight: 650; cursor: pointer; }
+    .aoh-board-link:hover, .aoh-board-link[aria-current="true"] { border-color: var(--accent); color: var(--accent); }
+    .aoh-board-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .aoh-post { margin: 8px 0 0; font-size: 13.5px; color: var(--text-secondary); }
+    .aoh-post a, .aoh-board a { color: var(--accent); font-weight: 600; }
+    .aoh-gh { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0 4px; }
+    .aoh-gh label { flex-basis: 100%; font-size: 13px; font-weight: 650; color: var(--text-primary); }
+    .aoh-gh input {
+      flex: 1 1 200px; min-width: 0; max-width: 320px; min-height: 42px; padding: 8px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+      background: var(--gutter); color: var(--text-primary); font-family: var(--font-mono); font-size: 15px;
+    }
+    .aoh-gh input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .aoh-gh button {
+      min-height: 42px; padding: 8px 18px; border: 1px solid var(--accent); border-radius: var(--radius-sm);
+      background: var(--accent); color: var(--accent-ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    .aoh-unposted { margin: 18px 0 8px; padding: 14px 18px; border: 1px solid #7a6520; border-radius: var(--radius-md); background: var(--bg-soft); font-size: 14px; }
+    .aoh-unposted p { margin: 0; }
+    .article-body table.aoh-board-table :is(th, td) { white-space: nowrap; vertical-align: middle; }
+    .article-body table.aoh-board-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .aoh-daycaps { display: inline-flex; gap: 3px; margin-right: 9px; }
+    .aoh-daycaps:last-child { margin-right: 0; }
+    .aoh-board-note { font-size: 13px; color: var(--text-muted); }
     .aoh-count { margin-top: 10px !important; font-family: var(--font-mono); font-size: 30px; font-weight: 700; letter-spacing: 1px; color: var(--text-primary); font-variant-numeric: tabular-nums; }
     .article-body :not(pre) > code { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
     .article-body table:not(.bm-heat):not(.xb-tests) td { vertical-align: top; }
@@ -420,6 +443,21 @@
       try { localStorage.setItem(STORE, JSON.stringify(p)); } catch (e) { /* private mode: progress lasts for this visit only */ }
     }
     let progress = loadProgress();
+
+    // Leaderboard (optional, set by "board" in advent.json). Players post solves as GitHub issues
+    // with a proof tied to their account; a workflow checks each one and writes board.json.
+    const GH_KEY = 'aoh-2026-github';
+    const POSTED = 'aoh-2026-posted';
+    function readStore(key, fallback) {
+      try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); } catch (e) { return fallback; }
+    }
+    function writeStore(key, value) {
+      try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* private mode */ }
+    }
+    let ghUser = readStore(GH_KEY, '');
+    let posted = readStore(POSTED, {});
+    let boardData = null;
+    let boardAt = 0;
     const keyOf = (tier, day, part) => tier + '-' + day + '-' + part;
 
     // December schedule: each day in advent.json has an "opens" timestamp. Until then its
@@ -469,14 +507,16 @@
       const q = new URLSearchParams(location.search);
       const tier = manifest.tiers.find(t => t.id === q.get('tier')) || manifest.tiers[0];
       const n = parseInt(q.get('day'), 10);
-      const day = tier.days.find(d => d.day === n) || null;
-      return { tier, day };
+      const board = !!manifest.board && q.has('board');
+      const day = board ? null : (tier.days.find(d => d.day === n) || null);
+      return { tier, day, board };
     }
 
-    function go(tierId, dayNum) {
+    function go(tierId, dayNum, toBoard) {
       const q = new URLSearchParams();
       q.set('tier', tierId);
-      if (dayNum) q.set('day', dayNum);
+      if (toBoard) q.set('board', '1');
+      else if (dayNum) q.set('day', dayNum);
       history.pushState(null, '', 'advent.html?' + q.toString());
       render();
     }
@@ -499,6 +539,7 @@
       const count = document.createElement('span');
       count.innerHTML = 'Keycaps: <strong>' + earned + '</strong> of ' + total;
       prog.appendChild(count);
+      if (manifest.board) prog.appendChild(button('aoh-board-link', 'Leaderboard', s.board, () => go(s.tier.id, 0, true)));
       if (earned) {
         const reset = button('aoh-reset', 'Reset progress', false, () => {
           progress = {}; revealed = {}; saveProgress(progress); render();
@@ -522,14 +563,14 @@
       const tiers = byId('aoh-tiers');
       tiers.textContent = '';
       manifest.tiers.forEach(t => {
-        const b = button('aoh-tab', t.name, t.id === s.tier.id, () => go(t.id, 0));
+        const b = button('aoh-tab', t.name, t.id === s.tier.id, () => go(t.id, 0, s.board));
         b.title = t.blurb;
         tiers.appendChild(b);
       });
 
       const days = byId('aoh-days');
       days.textContent = '';
-      days.appendChild(button('aoh-chip', 'Rules', !s.day, () => go(s.tier.id, 0)));
+      days.appendChild(button('aoh-chip', 'Rules', !s.day && !s.board, () => go(s.tier.id, 0)));
       s.tier.days.forEach(d => {
         const b = button('aoh-chip', '', s.day && s.day.day === d.day, () => go(s.tier.id, d.day));
         const label = document.createElement('span');
@@ -614,6 +655,7 @@
         box.querySelector('button').hidden = true;
         status.className = 'aoh-status ok';
         status.textContent = 'Correct. You earned a golden keycap.';
+        if (manifest.board) box.appendChild(postLine(s.tier.id, s.day.day, part, value));
       };
       if (progress[k]) markSolved(progress[k]);
       box.addEventListener('submit', async e => {
@@ -643,9 +685,206 @@
       return box;
     }
 
+    const esc = text => String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const tierLabel = id => manifest.tiers.find(t => t.id === id).name.replace(/ tier$/, '');
+
+    async function loadBoard(fresh) {
+      if (!manifest.board) return null;
+      if (boardData && !fresh && Date.now() - boardAt < 60000) return boardData;
+      try {
+        const response = await fetch(manifest.board.data + '?t=' + Math.floor(Date.now() / 30000), { cache: 'no-store' });
+        if (!response.ok) throw new Error('board.json ' + response.status);
+        boardData = await response.json();
+        boardAt = Date.now();
+      } catch (error) {
+        console.error(error);
+      }
+      return boardData;
+    }
+
+    function onBoard(tier, day, part) {
+      if (!boardData || !ghUser) return false;
+      const me = ghUser.toLowerCase();
+      return boardData.solves.some(x => x.user.toLowerCase() === me && x.tier === tier && x.day === day && x.part === part);
+    }
+
+    // A proof is sha256(salt|board|login|tier|day|part|answer): the bot can check it, and it is no use to anyone else.
+    async function postUrl(items) {
+      const login = ghUser.toLowerCase();
+      const lines = [];
+      for (const it of items) {
+        lines.push('solve: ' + it.tier + ' ' + it.day + ' ' + it.part + ' ' +
+          await sha256([manifest.salt, 'board', login, it.tier, it.day, it.part, it.value].join('|')));
+      }
+      const one = items.length === 1 ? items[0] : null;
+      const title = 'AoH solve: ' + (one ? tierLabel(one.tier) + ' Day ' + one.day + ' Part ' + one.part : items.length + ' parts');
+      const body = 'Posted from the Advent of Hotkeys page. Submit this issue as it is: a bot checks each line, ' +
+        'adds it to the leaderboard and closes the issue. Each line holds a proof tied to your GitHub account, never your answer.\n\n' +
+        lines.join('\n') + '\n';
+      return 'https://github.com/' + manifest.board.repo + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+    }
+
+    function postLink(items, label) {
+      const a = document.createElement('a');
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = label;
+      postUrl(items).then(url => { a.href = url; });
+      a.addEventListener('click', () => {
+        items.forEach(it => { posted[keyOf(it.tier, it.day, it.part)] = Date.now(); });
+        writeStore(POSTED, posted);
+      });
+      return a;
+    }
+
+    function boardLink(tier, label) {
+      const a = document.createElement('a');
+      a.href = 'advent.html?tier=' + tier + '&board=1';
+      a.textContent = label;
+      a.addEventListener('click', e => { e.preventDefault(); go(tier, 0, true); });
+      return a;
+    }
+
+    function postLine(tier, day, part, value) {
+      const p = document.createElement('p');
+      p.className = 'aoh-post';
+      if (onBoard(tier, day, part)) {
+        p.append('This solve is on the ');
+        p.appendChild(boardLink(tier, 'leaderboard'));
+        p.append('.');
+      } else if (!ghUser) {
+        p.append('Want it on the leaderboard? ');
+        p.appendChild(boardLink(tier, 'Add your GitHub username'));
+        p.append(', then post it.');
+      } else {
+        const again = posted[keyOf(tier, day, part)];
+        if (again) p.append('Posted. It shows on the leaderboard a few minutes after you submit the issue. ');
+        p.appendChild(postLink([{ tier, day, part, value }], again ? 'Post it again' : 'Post this solve to the leaderboard'));
+        p.append(' (opens GitHub)');
+      }
+      return p;
+    }
+
+    // Each part: the first poster gets one point per player on the board, the next one fewer, and so on.
+    function standings(tierId) {
+      const solves = ((boardData && boardData.solves) || []).filter(x => x.tier === tierId);
+      const rows = new Map();
+      solves.forEach(x => {
+        const u = x.user.toLowerCase();
+        if (!rows.has(u)) rows.set(u, { user: x.user, score: 0, caps: {}, count: 0, last: 0 });
+      });
+      const groups = {};
+      solves.forEach(x => { (groups[x.day + '-' + x.part] = groups[x.day + '-' + x.part] || []).push(x); });
+      Object.values(groups).forEach(g => {
+        g.sort((a, b) => Date.parse(a.at) - Date.parse(b.at) || a.issue - b.issue);
+        g.forEach((x, i) => {
+          const r = rows.get(x.user.toLowerCase());
+          r.score += rows.size - i;
+          r.caps[x.day + '-' + x.part] = true;
+          r.count++;
+          r.last = Math.max(r.last, Date.parse(x.at));
+        });
+      });
+      return Array.from(rows.values()).sort((a, b) => b.score - a.score || b.count - a.count || a.last - b.last);
+    }
+
+    async function renderBoard() {
+      const s = state();
+      const content = byId('content');
+      byId('aoh-title').textContent = tierLabel(s.tier.id) + ' leaderboard';
+      document.title = 'Leaderboard - Advent of Hotkeys - ' + SITE;
+      byId('aoh-input').hidden = true;
+      content.removeAttribute('aria-busy');
+      if (!boardData) content.innerHTML = '<p>Loading the leaderboard...</p>';
+      await loadBoard(true);
+      const now = state();
+      if (!now.board || now.tier.id !== s.tier.id) return;   // the player moved on while it loaded
+      content.textContent = '';
+
+      const intro = document.createElement('p');
+      intro.textContent = 'To get on the board, post your solves from the puzzle pages. Posting opens a GitHub issue under your account. ' +
+        'A bot checks it, adds it here and closes the issue. Your answers are never posted, only a proof tied to your account.';
+      content.appendChild(intro);
+
+      const form = document.createElement('form');
+      form.className = 'aoh-gh';
+      form.noValidate = true;
+      form.innerHTML = '<label for="aoh-gh-user">Your GitHub username</label>' +
+        '<input id="aoh-gh-user" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="octocat">' +
+        '<button type="submit">Save</button>';
+      const field = form.querySelector('input');
+      field.value = ghUser;
+      const note = document.createElement('p');
+      note.className = 'aoh-status';
+      note.setAttribute('role', 'status');
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const v = field.value.trim().replace(/^@/, '');
+        if (v && !/^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/.test(v)) {
+          note.className = 'aoh-status no';
+          note.textContent = 'That is not a GitHub username.';
+          return;
+        }
+        ghUser = v;
+        writeStore(GH_KEY, ghUser);
+        renderBoard();
+      });
+      content.appendChild(form);
+      content.appendChild(note);
+
+      if (ghUser) {
+        const waiting = Object.keys(progress).map(k => {
+          const [tier, day, part] = k.split('-');
+          return { tier, day: Number(day), part: Number(part), value: progress[k] };
+        }).filter(it => manifest.tiers.some(t => t.id === it.tier) && !onBoard(it.tier, it.day, it.part));
+        if (waiting.length) {
+          const box = document.createElement('div');
+          box.className = 'aoh-unposted';
+          const p = document.createElement('p');
+          const n = waiting.length;
+          p.append('You have ' + n + (n === 1 ? ' solve' : ' solves') + ' in this browser that ' + (n === 1 ? "isn't" : "aren't") + ' on the board yet. ');
+          p.appendChild(postLink(waiting, n === 1 ? 'Post it' : 'Post them in one issue'));
+          p.append(' (opens GitHub). Each counts from when the issue is posted. If you just posted, give the bot a few minutes.');
+          box.appendChild(p);
+          content.appendChild(box);
+        }
+      }
+
+      const rows = standings(s.tier.id);
+      if (!boardData) {
+        content.insertAdjacentHTML('beforeend', '<p>The leaderboard failed to load. Try again in a moment.</p>');
+        return;
+      }
+      if (!rows.length) {
+        content.insertAdjacentHTML('beforeend', '<p>No one has posted a ' + esc(tierLabel(s.tier.id).toLowerCase()) + ' solve yet.</p>');
+      } else {
+        const me = ghUser.toLowerCase();
+        let html = '<table class="aoh-data aoh-board-table"><thead><tr><th class="num">#</th><th>Player</th><th class="num">Score</th><th>Days 1 to ' +
+          s.tier.days.length + '</th></tr></thead><tbody>';
+        rows.forEach((r, i) => {
+          let caps = '';
+          s.tier.days.forEach(d => {
+            caps += '<span class="aoh-daycaps" title="Day ' + d.day + '">' +
+              [1, 2].map(part => '<span class="aoh-cap' + (r.caps[d.day + '-' + part] ? ' on' : '') + '"></span>').join('') + '</span>';
+          });
+          const name = '<a href="https://github.com/' + encodeURIComponent(r.user) + '" target="_blank" rel="noopener">' + esc(r.user) + '</a>';
+          html += '<tr><td class="num">' + (i + 1) + '</td><td>' + (r.user.toLowerCase() === me ? '<strong>' + name + '</strong>' : name) +
+            '</td><td class="num">' + r.score + '</td><td aria-label="' + r.count + ' keycaps">' + caps + '</td></tr>';
+        });
+        content.insertAdjacentHTML('beforeend', html + '</tbody></table>');
+      }
+      const foot = document.createElement('p');
+      foot.className = 'aoh-board-note';
+      foot.textContent = 'Scoring: on each part, the first player to post a solve earns one point for every player on this board, the next earns one fewer, and so on. ' +
+        "A solve's time is when its issue was posted." +
+        (boardData.updated ? ' Updated ' + fmt(Date.parse(boardData.updated), { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }) + '.' : '');
+      content.appendChild(foot);
+    }
+
     async function render(focusId) {
       const s = state();
       renderNav(s);
+      if (s.board) { renderBoard(); return; }
       const content = byId('content');
       const title = byId('aoh-title');
       const inputLine = byId('aoh-input');
@@ -671,17 +910,20 @@
       } else {
         inputLine.textContent = schedule;
       }
+      const route = location.search;   // if the player moves on while this loads, the newer render owns the page
       let markdown;
       try {
         const response = await fetch(file);
         if (!response.ok) throw new Error(file + ' ' + response.status);
         markdown = await response.text();
       } catch (error) {
+        if (location.search !== route) return;
         console.error(error);
         content.removeAttribute('aria-busy');
         content.innerHTML = '<p>This puzzle failed to load. Try again in a moment.</p>';
         return;
       }
+      if (location.search !== route) return;
       content.textContent = '';
       content.removeAttribute('aria-busy');
       if (!s.day) {
@@ -732,6 +974,7 @@
         return;
       }
       window.addEventListener('popstate', () => render());
+      loadBoard();
       render();
       setInterval(tick, 1000);
       document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });

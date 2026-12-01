@@ -1,0 +1,80 @@
+name: Advent of Hotkeys leaderboard
+
+# Players post solves from advent.html as issues titled "AoH solve ...". This checks each one
+# against the real answers, adds it to advent/board/board.json, then answers and closes the issue.
+on:
+  issues:
+    types: [opened, edited, reopened]
+  schedule:
+    - cron: "17,47 * 1-31 12 *"   # safety net in December, in case an issue event is missed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: aoh-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  board:
+    # Only main: the page reads board.json from main, and a run elsewhere would close issues it saved off main.
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'issues' || startsWith(github.event.issue.title, 'AoH solve'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BOARD_FILE: advent/board/board.json
+      MANIFEST: advent/advent.json
+      ANSWERS_FILE: /tmp/aoh-answers.json
+      REPLIES_FILE: /tmp/aoh-replies.json
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unlock the answers
+        id: key
+        env:
+          BOARD_KEY: ${{ secrets.AOH_BOARD_KEY }}
+        run: |
+          if [ -z "$BOARD_KEY" ]; then
+            echo "::warning::The AOH_BOARD_KEY secret isn't set, so solves can't be checked yet."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in advent/board/answers.enc -out "$ANSWERS_FILE" -pass env:BOARD_KEY
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+
+      - name: Tell new posters the bot is waiting for its key
+        if: steps.key.outputs.ready != 'true' && github.event_name == 'issues' && github.event.action == 'opened'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" -f body="Thanks for posting. The leaderboard bot isn't switched on yet, so leave this issue open. It will be checked automatically once the bot is on, and your solves count from when you posted them."
+
+      - name: Check open solve issues
+        id: check
+        if: steps.key.outputs.ready == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 advent/board/process.py check
+
+      - name: Save the leaderboard
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$BOARD_FILE"
+          git commit -m "Update the Advent of Hotkeys leaderboard [automated]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --quiet origin "$GITHUB_REF_NAME" && git push --quiet origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i * 3))
+          done
+          echo "::error::Couldn't push board.json. The issues stay open and the next run retries them."
+          exit 1
+
+      - name: Answer and close the issues
+        if: steps.check.outputs.replies == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 advent/board/process.py reply
