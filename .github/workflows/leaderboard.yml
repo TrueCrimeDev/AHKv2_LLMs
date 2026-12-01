@@ -19,7 +19,8 @@ concurrency:
 
 jobs:
   board:
-    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'AoH solve')
+    # Only main: the page reads board.json from main, and a run elsewhere would close issues it saved off main.
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'issues' || startsWith(github.event.issue.title, 'AoH solve'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:

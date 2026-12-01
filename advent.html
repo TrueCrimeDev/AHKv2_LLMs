@@ -910,17 +910,20 @@
       } else {
         inputLine.textContent = schedule;
       }
+      const route = location.search;   // if the player moves on while this loads, the newer render owns the page
       let markdown;
       try {
         const response = await fetch(file);
         if (!response.ok) throw new Error(file + ' ' + response.status);
         markdown = await response.text();
       } catch (error) {
+        if (location.search !== route) return;
         console.error(error);
         content.removeAttribute('aria-busy');
         content.innerHTML = '<p>This puzzle failed to load. Try again in a moment.</p>';
         return;
       }
+      if (location.search !== route) return;
       content.textContent = '';
       content.removeAttribute('aria-busy');
       if (!s.day) {
