@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-01T06:13:15.326Z",
-  "totalScripts": 810,
+  "lastUpdated": "2026-12-01T12:11:50.506Z",
+  "totalScripts": 812,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16570,6 +16570,44 @@
       "forks": 0,
       "owner": "1099072409",
       "code": "```cpp\n; ============================================\n; Repository: 1099072409/win-move\n; ============================================\n; URL: https://github.com/1099072409/win-move\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: MIT License\n;\n; Description:\n; Move windows between monitors with different resolutions/scales, keeping their screen ratio (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/1099072409/win-move.git\n;\n; Option 2: Download ZIP\n;   https://github.com/1099072409/win-move/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <win-move>\n\n; Example initialization\nclass WinMoveExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"win-move loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WinMoveExample()\n```"
+    },
+    {
+      "id": "github-1479178565",
+      "title": "uzbek-new-alphabet",
+      "category": "GitHub Repository",
+      "description": "Type Ö Ç Ş Ğ Ü İ ı on Windows without adding a Turkish keyboard layout (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-01T10:51:28Z",
+      "lastModified": "2026-12-01T10:51:39Z",
+      "source": "github",
+      "url": "https://github.com/BekNaji/uzbek-new-alphabet",
+      "stars": 0,
+      "forks": 0,
+      "owner": "BekNaji",
+      "code": "```cpp\n; ============================================\n; Repository: BekNaji/uzbek-new-alphabet\n; ============================================\n; URL: https://github.com/BekNaji/uzbek-new-alphabet\n; Stars: 0 | Forks: 0\n; Last Updated: 12/1/2026\n; License: MIT License\n;\n; Description:\n; Type Ö Ç Ş Ğ Ü İ ı on Windows without adding a Turkish keyboard layout (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/BekNaji/uzbek-new-alphabet.git\n;\n; Option 2: Download ZIP\n;   https://github.com/BekNaji/uzbek-new-alphabet/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <uzbek-new-alphabet>\n\n; Example initialization\nclass UzbekNewAlphabetExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"uzbek-new-alphabet loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := UzbekNewAlphabetExample()\n```"
+    },
+    {
+      "id": "github-1478936905",
+      "title": "heroic-mouse-remote",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 mouse remote gestures for Heroic Games Launcher on Windows",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-01T07:03:30Z",
+      "lastModified": "2026-12-01T07:03:40Z",
+      "source": "github",
+      "url": "https://github.com/rakan907/heroic-mouse-remote",
+      "stars": 0,
+      "forks": 0,
+      "owner": "rakan907",
+      "code": "```cpp\n; ============================================\n; Repository: rakan907/heroic-mouse-remote\n; ============================================\n; URL: https://github.com/rakan907/heroic-mouse-remote\n; Stars: 0 | Forks: 0\n; Last Updated: 12/1/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 mouse remote gestures for Heroic Games Launcher on Windows\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/rakan907/heroic-mouse-remote.git\n;\n; Option 2: Download ZIP\n;   https://github.com/rakan907/heroic-mouse-remote/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <heroic-mouse-remote>\n\n; Example initialization\nclass HeroicMouseRemoteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"heroic-mouse-remote loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HeroicMouseRemoteExample()\n```"
     }
   ]
 }
