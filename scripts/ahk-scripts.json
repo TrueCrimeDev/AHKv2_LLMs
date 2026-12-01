@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-01T12:11:50.506Z",
-  "totalScripts": 812,
+  "lastUpdated": "2026-12-01T18:09:28.541Z",
+  "totalScripts": 813,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16608,6 +16608,25 @@
       "forks": 0,
       "owner": "rakan907",
       "code": "```cpp\n; ============================================\n; Repository: rakan907/heroic-mouse-remote\n; ============================================\n; URL: https://github.com/rakan907/heroic-mouse-remote\n; Stars: 0 | Forks: 0\n; Last Updated: 12/1/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 mouse remote gestures for Heroic Games Launcher on Windows\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/rakan907/heroic-mouse-remote.git\n;\n; Option 2: Download ZIP\n;   https://github.com/rakan907/heroic-mouse-remote/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <heroic-mouse-remote>\n\n; Example initialization\nclass HeroicMouseRemoteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"heroic-mouse-remote loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HeroicMouseRemoteExample()\n```"
+    },
+    {
+      "id": "github-1479622727",
+      "title": "PathHelper",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 helper for Pixel Lineage (Roblox): paths, events, auto battle with your own skills, dodging. ATTACK minigame: Spear only for now.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-01T17:04:33Z",
+      "lastModified": "2026-12-01T17:04:44Z",
+      "source": "github",
+      "url": "https://github.com/ikeistired/PathHelper",
+      "stars": 0,
+      "forks": 0,
+      "owner": "ikeistired",
+      "code": "```cpp\n; ============================================\n; Repository: ikeistired/PathHelper\n; ============================================\n; URL: https://github.com/ikeistired/PathHelper\n; Stars: 0 | Forks: 0\n; Last Updated: 12/1/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 helper for Pixel Lineage (Roblox): paths, events, auto battle with your own skills, dodging. ATTACK minigame: Spear only for now.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ikeistired/PathHelper.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ikeistired/PathHelper/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <PathHelper>\n\n; Example initialization\nclass PathhelperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"PathHelper loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PathhelperExample()\n```"
     }
   ]
 }
