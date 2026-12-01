@@ -1,0 +1,1700 @@
+kind Toy
+Toy.wheels = 8
+Toy.bolts = 7
+Toy.paint = 2
+Toy.springs = 2
+Toy.gears = 8
+Toy.bells = 9
+Toy.fuzz = 0
+Toy.glow = 3
+Toy.weight = 1
+Toy.polish = 4
+Toy.cost => hum ?? 2 + 7 * wheels
+Toy.joy => paint
+Toy.value => hum ?? 6 + fuzz * joy + hum ?? 2 * cost
+Toy.bounce => bells * 5
+Toy.noise => polish * charm ?? 3 + fuzz * 7 + weight
+Toy.luster => charm ?? 8 * glow + bounce + glow * sparkle ?? 3
+Toy.appeal => bolts + glow * paint
+Toy.heft => noise * hum ?? 2
+toy rabu1 Toy
+toy selu2 Toy
+selu2.cost = 8
+has selu2 bounce
+price rabu1 value
+has rabu1 value
+kind Robot from Toy
+has selu2 joy
+price rabu1 bells
+Robot.sparkle = 4
+Toy.glow = 12
+selu2.glow = 15
+Robot.* => fuzz * 1 + 6
+has selu2 weight
+has selu2 springs
+Robot.* => letters * 5 + springs * 2 + 4
+Robot.charm = 6
+Toy.weight = 8
+price rabu1 paint
+Toy.fuzz = 4
+has rabu1 clank
+has selu2 sparkle
+Toy.luster => 8 + hum ?? 6 * wheels + sparkle ?? 1 * wheels
+Toy.wonder = 8
+price selu2 luster
+toy zulu3 Robot
+price zulu3 fuzz
+price selu2 value
+toy luno4 Robot
+selu2.charm = 15
+price selu2 wheels
+price selu2 value
+price zulu3 bounce
+has selu2 glow
+price selu2 gears
+price rabu1 paint
+has luno4 hum
+price luno4 polish
+Robot.value => springs * charm ?? 2
+kind Doll from Toy
+has zulu3 noise
+has zulu3 value
+price luno4 value
+has luno4 zing
+Doll.appeal => luster * springs
+price luno4 whirr
+has luno4 zip
+Robot.* => letters * 4 + bolts + 2
+Doll.bells = 10
+Doll.polish = 7
+luno4.luster = 11
+toy vivi5 Toy
+has zulu3 noise
+Toy.appeal => weight * bolts + charm ?? 4 * springs + 6 * 5
+kind Train from Doll
+price zulu3 value
+price vivi5 appeal
+price zulu3 zip
+price luno4 noise
+price rabu1 cost
+rebase Robot Train
+price selu2 cost
+has zulu3 appeal
+rabu1.luster = 15
+price selu2 bells
+kind Kite from Robot
+price selu2 polish
+Kite.heft => charm ?? 2 + fuzz + glow
+luno4.paint = 5
+has zulu3 springs
+vivi5.noise = 5
+price luno4 tick
+toy kado6 Doll
+Toy.weight = 2
+has vivi5 zing
+rebase Doll Toy
+Train.bounce => charm ?? 5
+Train.hum = 6
+price luno4 glow
+price kado6 fuzz
+has kado6 tick
+Robot.glow = 4
+price vivi5 bells
+rebase Train Doll
+Train.bells = 1
+zulu3.appeal = 0
+price luno4 value
+has selu2 glow
+has rabu1 bells
+Kite.* => bolts + 9
+price rabu1 value
+has rabu1 tick
+zulu3.springs = 6
+price vivi5 springs
+rebase Robot Toy
+Doll.appeal => springs + glow * wonder ?? 2 + bells
+vivi5.springs = 1
+price luno4 fuzz
+kind Drum from Doll
+kind Puzzle from Toy
+price rabu1 noise
+vivi5.charm = 4
+price selu2 wonder
+price selu2 glow
+kado6.polish = 4
+Toy.gears = 10
+Kite.bolts = 2
+price kado6 heft
+has luno4 joy
+price vivi5 noise
+price luno4 boing
+Toy.appeal => charm ?? 3 + paint
+price kado6 glow
+luno4.fuzz = 2
+price kado6 cost
+price rabu1 cost
+kado6.appeal = 2
+toy kara7 Robot
+kind Yoyo from Train
+Puzzle.* => letters * 1 + 6
+toy mozu8 Kite
+Train.bounce => wonder ?? 2 + fuzz * bells + bolts * wheels
+Train.noise => wonder ?? 9 * polish + joy * cost + bounce
+luno4.value = 2
+Kite.* => gears + letters + 9
+Toy.polish = 8
+price rabu1 glow
+has luno4 paint
+kind Spinner from Yoyo
+luno4.weight = 4
+Doll.value = 30
+has kara7 appeal
+has luno4 charm
+has vivi5 clank
+Robot.cost => sparkle ?? 4 * charm ?? 7 + 1 * 8 + charm ?? 9 * 9
+toy semo9 Toy
+has rabu1 appeal
+Train.glow = 1
+Robot.wonder = 3
+price vivi5 appeal
+toy nono10 Kite
+toy kado11 Toy
+has kado6 zing
+price vivi5 fuzz
+price rabu1 cost
+has kado11 value
+price mozu8 wheels
+price nono10 fuzz
+Kite.weight = 4
+price kara7 paint
+price vivi5 heft
+Spinner.paint = 1
+price luno4 luster
+price vivi5 glow
+rebase Train Kite
+price kara7 weight
+zulu3.bells = 1
+has luno4 noise
+Drum.* => bolts * 3 + letters * 2 + 0
+has semo9 hum
+luno4.bells = 14
+Puzzle.heft => bolts + hum ?? 5 * bells + paint
+price mozu8 wheels
+mozu8.bells = 10
+Train.sparkle = 9
+kind Blocks from Yoyo
+has semo9 wheels
+price semo9 wheels
+selu2.cost = 1
+kind Rocket from Yoyo
+has luno4 polish
+semo9.cost = 12
+kind Teddy from Drum
+price kado6 wheels
+has semo9 paint
+Train.joy = 4
+price selu2 bounce
+Spinner.weight = 11
+price selu2 springs
+kara7.appeal = 3
+price nono10 luster
+selu2.wheels = 10
+kado11.fuzz = 2
+price kara7 tick
+price kado11 paint
+luno4.fuzz = 0
+selu2.heft = 5
+Puzzle.sparkle = 1
+price nono10 value
+price mozu8 tick
+price kara7 paint
+price nono10 appeal
+rebase Doll Yoyo
+price luno4 weight
+rebase Puzzle Robot
+Yoyo.gears = 10
+has mozu8 tick
+price selu2 appeal
+price selu2 gears
+kind Puppet from Yoyo
+kind Marble from Blocks
+rebase Rocket Yoyo
+toy kari12 Kite
+has rabu1 appeal
+price mozu8 appeal
+kado6.noise = 13
+Robot.bells = 7
+Train.luster => 5
+selu2.springs = 5
+price semo9 heft
+price kara7 sparkle
+toy dora13 Robot
+kind Glider from Doll
+Rocket.glow = 7
+Marble.charm = 2
+price nono10 zip
+zulu3.bounce = 9
+has vivi5 tick
+has kado11 wheels
+has kado11 squeak
+Kite.luster => paint + 7 * sparkle ?? 1
+mozu8.glow = 9
+has dora13 wheels
+price zulu3 noise
+vivi5.value = 8
+Robot.springs = 11
+has semo9 bolts
+price dora13 sparkle
+toy titi14 Toy
+Puzzle.cost => wheels * 4 + springs * bolts
+Puppet.luster => paint * polish + sparkle ?? 1 * springs
+kara7.gears = 8
+has nono10 appeal
+price mozu8 noise
+price titi14 wheels
+price dora13 fuzz
+has zulu3 wonder
+price kara7 paint
+selu2.value = 10
+Spinner.noise => 6 + cost * polish + springs * 8
+price kari12 joy
+has nono10 charm
+price luno4 luster
+price nono10 hum
+has semo9 springs
+price mozu8 luster
+Rocket.noise => polish + paint
+has kara7 bounce
+Teddy.joy = 15
+price mozu8 clank
+has luno4 glow
+kari12.weight = 12
+has titi14 bounce
+kind Wagon from Doll
+toy dodo15 Teddy
+has kari12 boing
+toy dodo16 Wagon
+dodo15.sparkle = 3
+mozu8.weight = 7
+price dodo15 heft
+has dodo15 cost
+price selu2 bolts
+price selu2 charm
+Robot.charm = 9
+Rocket.value => hum ?? 9 + springs
+Doll.weight = 9
+price vivi5 bounce
+vivi5.bounce = 0
+price nono10 clank
+toy rimo17 Train
+price titi14 bells
+has vivi5 boing
+has dodo16 springs
+rebase Blocks Rocket
+has kari12 weight
+Glider.value => wonder ?? 1
+Yoyo.springs = 9
+price semo9 bounce
+has dodo16 glow
+price kari12 charm
+has luno4 joy
+has titi14 glow
+rebase Train Kite
+Glider.* => letters * 5 + letters + 6
+price titi14 appeal
+kind Lantern from Wagon
+rebase Rocket Puzzle
+Wagon.appeal => weight * weight + 7 * paint
+price zulu3 wheels
+price kado6 luster
+Lantern.cost => weight
+price kara7 glow
+price luno4 wheels
+price nono10 noise
+titi14.bolts = 12
+price dodo16 value
+has nono10 cost
+price kari12 bolts
+rebase Lantern Puppet
+Puzzle.bells = 3
+Drum.heft = 9
+price titi14 joy
+has dodo16 value
+price dodo16 boing
+kind Whistle from Rocket
+Kite.* => letters * 3 + letters * 5 + 0
+price titi14 glow
+price vivi5 luster
+vivi5.noise = 4
+Wagon.wonder = 7
+toy feno18 Yoyo
+rebase Blocks Lantern
+kind Sled from Toy
+price dora13 luster
+Drum.hum = 8
+vivi5.paint = 11
+toy sepe19 Yoyo
+price vivi5 springs
+Wagon.bells = 11
+price titi14 bounce
+price luno4 appeal
+Puzzle.* => polish * 5 + letters + 8
+price luno4 wheels
+Puppet.bounce => springs + joy * 7 + weight
+toy viri20 Puppet
+dora13.polish = 1
+Doll.appeal => paint * joy
+price sepe19 springs
+price dodo16 appeal
+has dodo15 squeak
+rebase Lantern Robot
+Teddy.joy => wheels
+price kado11 fuzz
+toy dola21 Whistle
+Drum.joy => wheels * fuzz + fuzz * polish + polish * 9
+price sepe19 bolts
+Sled.wheels = 1
+titi14.paint = 10
+toy viri22 Blocks
+price rabu1 bolts
+Rocket.fuzz = 0
+price feno18 weight
+Doll.wonder = 2
+price kado6 cost
+rabu1.heft = 7
+toy rika23 Kite
+price zulu3 noise
+kind Kazoo from Drum
+has zulu3 value
+kind Bugle from Lantern
+Drum.joy => gears * gears + springs * wonder ?? 9
+has dodo15 paint
+price feno18 flash
+has rika23 boing
+toy bulu24 Teddy
+price viri20 bells
+Blocks.* => weight + 4
+Yoyo.* => polish * 2 + 3
+has titi14 bolts
+kari12.appeal = 14
+toy rano25 Wagon
+Train.weight = 12
+price rimo17 joy
+zulu3.charm = 15
+price viri20 bells
+price dola21 whirr
+Rocket.* => letters * 3 + wheels * 5 + 7
+price selu2 wheels
+price rabu1 springs
+Glider.weight = 5
+has nono10 bolts
+rebase Marble Bugle
+toy seka26 Rocket
+price rano25 bounce
+has kara7 boing
+toy tivi27 Doll
+Wagon.joy = 8
+price tivi27 paint
+Doll.glow = 8
+Robot.* => bells + 4
+Blocks.value => gears
+price vivi5 joy
+rebase Robot Sled
+price mozu8 clank
+price seka26 heft
+Puppet.wonder = 7
+rebase Robot Toy
+Blocks.bolts = 6
+Teddy.fuzz = 11
+toy pepe28 Puzzle
+Rocket.joy => bolts * paint + hum ?? 8 * cost + sparkle ?? 3 * springs
+Glider.joy = 10
+price dola21 joy
+has dola21 weight
+Wagon.polish = 9
+selu2.gears = 7
+Spinner.* => letters * 1 + 9
+has rimo17 joy
+Bugle.heft => sparkle ?? 3 * 1 + polish
+Glider.* => letters * 4 + 0
+rebase Train Rocket
+Whistle.appeal => bells * bolts + 1 + bells * wheels
+price bulu24 appeal
+rebase Train Lantern
+price bulu24 zing
+price dodo15 hum
+price sepe19 cost
+rebase Sled Lantern
+price vivi5 fuzz
+has viri22 wheels
+price dora13 boing
+Puzzle.charm = 8
+has selu2 wheels
+has luno4 appeal
+toy pelu29 Train
+has selu2 zip
+Lantern.* => polish * 5 + 5
+Rocket.appeal => value * sparkle ?? 5
+price feno18 weight
+Sled.cost = 2
+toy mope30 Drum
+has titi14 bounce
+Toy.polish = 0
+has pepe28 gears
+has dodo15 heft
+Blocks.bounce => value * gears + wonder ?? 8 * cost + gears
+Teddy.* => wheels * 2 + 0
+toy bulu31 Drum
+price bulu24 bolts
+price titi14 value
+has seka26 clank
+price rika23 springs
+has titi14 charm
+pelu29.charm = 4
+viri20.polish = 4
+price nono10 paint
+Doll.noise => 7 * polish + value
+Puppet.* => bells * 2 + letters + 3
+has feno18 cost
+price titi14 heft
+price mope30 heft
+kari12.cost = 11
+price dodo15 tick
+rano25.appeal = 11
+price rimo17 appeal
+Puppet.hum = 7
+semo9.noise = 13
+price kara7 value
+Toy.bells = 8
+has bulu31 sparkle
+nono10.heft = 5
+price bulu31 bounce
+price dodo16 weight
+price kari12 springs
+nono10.springs = 9
+Toy.polish = 6
+seka26.bells = 6
+price titi14 luster
+Yoyo.bounce => fuzz + 3
+price kara7 whirr
+Robot.charm = 4
+price viri22 clank
+price bulu31 zing
+price zulu3 paint
+Spinner.weight = 2
+dora13.wheels = 7
+price feno18 joy
+price titi14 bolts
+has selu2 squeak
+price titi14 wonder
+feno18.hum = 10
+price kara7 joy
+toy feri32 Marble
+has dodo16 appeal
+price semo9 value
+price tivi27 paint
+price rano25 gears
+price rano25 luster
+price dodo15 bolts
+price mozu8 luster
+price tivi27 cost
+Drum.* => paint * 3 + 6
+has mope30 boing
+rebase Marble Kazoo
+Marble.cost => sparkle ?? 3 + 2 + gears
+Rocket.* => glow + 8
+Yoyo.appeal = 5
+Wagon.bounce => weight + bolts * 8 + bells * hum ?? 9
+price vivi5 bells
+price feno18 bolts
+Drum.noise => weight + paint * charm ?? 8 + joy
+price nono10 gears
+has bulu24 springs
+Robot.value => wonder ?? 6 + weight + weight * 3
+price mope30 tick
+price bulu31 charm
+Glider.springs = 0
+price mope30 hum
+price mope30 heft
+price seka26 heft
+viri22.cost = 0
+rebase Lantern Robot
+has luno4 weight
+Bugle.bells = 11
+price dora13 clank
+has semo9 joy
+has feno18 heft
+Bugle.glow = 7
+toy tivi33 Doll
+viri22.heft = 12
+price vivi5 luster
+rebase Sled Puppet
+price dodo15 heft
+price zulu3 zing
+price dora13 appeal
+kado11.polish = 8
+has bulu24 zip
+price feri32 bounce
+Drum.charm = 11
+Teddy.appeal => bolts * 9
+has kado6 springs
+rebase Teddy Sled
+Blocks.bells = 3
+price dola21 gears
+Yoyo.bounce = 3
+price kari12 zing
+has viri20 weight
+price dora13 value
+rebase Whistle Bugle
+has semo9 bells
+rebase Spinner Rocket
+has sepe19 gears
+price viri20 hum
+price luno4 bounce
+rano25.value = 2
+price zulu3 sparkle
+toy zuzu34 Teddy
+Teddy.wheels = 10
+price tivi33 glow
+has mope30 appeal
+price selu2 wonder
+toy buno35 Whistle
+has kado6 heft
+bulu31.joy = 14
+price zuzu34 fuzz
+price luno4 wheels
+price kado11 polish
+Spinner.bolts = 11
+price rano25 zing
+price rano25 springs
+price mozu8 wheels
+feno18.polish = 14
+has feno18 fuzz
+kado6.wheels = 9
+price viri20 luster
+Puzzle.sparkle = 11
+price dora13 heft
+price dora13 zip
+price pelu29 springs
+price mope30 bolts
+price dodo16 clank
+toy seti36 Glider
+has tivi33 sparkle
+has kari12 bounce
+Spinner.joy => wonder ?? 8 + bolts * wheels
+price bulu31 zing
+pelu29.wheels = 2
+price vivi5 heft
+price dodo15 glow
+has pepe28 tick
+has mozu8 bounce
+Robot.noise => bounce * springs + 7 * glow
+has tivi27 hum
+has seti36 fuzz
+has mope30 appeal
+toy dola37 Glider
+toy tipe38 Spinner
+Teddy.luster => value
+price kara7 tick
+price seka26 heft
+Marble.bounce = 9
+Bugle.bells = 2
+rebase Puzzle Toy
+has mope30 gears
+rebase Robot Toy
+price bulu31 weight
+price dola37 joy
+has rabu1 heft
+price rano25 bolts
+price mope30 bells
+toy tipe39 Doll
+price kari12 joy
+price zuzu34 paint
+price tivi27 appeal
+tivi27.noise = 11
+has dora13 sparkle
+has zuzu34 springs
+Kazoo.cost = 1
+has dodo16 fuzz
+has nono10 heft
+price titi14 heft
+price nono10 bells
+has mope30 zip
+has tipe38 bells
+has dola21 bounce
+Teddy.* => letters * 1 + 9
+has feno18 flash
+price feri32 charm
+price mozu8 appeal
+Yoyo.sparkle = 6
+price zuzu34 polish
+has kari12 flash
+Sled.heft => gears + glow + hum ?? 4 * wheels
+price dodo15 cost
+price buno35 bounce
+price selu2 value
+Rocket.* => fuzz + letters * 5 + 1
+has titi14 flash
+Drum.* => letters * 5 + 8
+price titi14 paint
+rebase Sled Whistle
+price kado11 bolts
+toy selu40 Glider
+has feno18 flash
+Puzzle.* => letters + 7
+has dodo16 wheels
+price mope30 value
+has rabu1 zing
+Bugle.* => letters * 1 + bolts + 1
+toy riti41 Sled
+rebase Whistle Puzzle
+price kari12 glow
+rebase Teddy Wagon
+Lantern.* => bolts * 4 + 1
+mozu8.charm = 7
+Kazoo.fuzz = 0
+price dodo15 cost
+price viri20 wonder
+rebase Marble Robot
+has pelu29 gears
+has luno4 sparkle
+dola21.heft = 3
+has buno35 heft
+price mope30 cost
+price mope30 heft
+dodo15.charm = 15
+has semo9 paint
+price tipe39 noise
+price seka26 bolts
+has kado11 glow
+price tipe38 cost
+price rabu1 weight
+mozu8.sparkle = 11
+price rano25 appeal
+Robot.cost => wonder ?? 1 * 4 + paint * 8
+has selu40 joy
+Drum.wheels = 2
+zulu3.wheels = 6
+Glider.charm = 11
+Whistle.joy => cost + glow * cost + 5
+has feno18 wheels
+Kite.fuzz = 4
+has viri22 zing
+viri20.hum = 5
+price kado6 value
+rimo17.hum = 2
+price riti41 hum
+price rika23 fuzz
+price dodo15 wheels
+has dodo16 noise
+price bulu24 noise
+price tivi33 heft
+price pelu29 sparkle
+Doll.bounce => 1
+price feri32 clank
+toy femo42 Blocks
+Sled.* => polish + bells + 8
+price pelu29 springs
+price dodo16 bounce
+price seti36 wonder
+price mozu8 bells
+price rimo17 zing
+has feno18 bells
+Drum.charm = 5
+rebase Train Marble
+has luno4 glow
+price selu2 glow
+has sepe19 glow
+Whistle.luster = 5
+price pelu29 squeak
+has nono10 wonder
+has vivi5 noise
+price rika23 weight
+price kara7 polish
+rebase Kazoo Bugle
+feri32.cost = 9
+Train.charm = 6
+price buno35 clank
+price viri20 cost
+price kari12 heft
+price semo9 gears
+price sepe19 wheels
+price selu2 glow
+toy femo43 Teddy
+Puzzle.weight = 1
+price tipe38 bells
+price selu40 bolts
+price feri32 clank
+price zuzu34 zip
+price zulu3 tick
+Doll.bolts = 3
+price nono10 joy
+rebase Puzzle Teddy
+price tipe38 weight
+rebase Whistle Glider
+rebase Kite Wagon
+price seka26 bounce
+price kari12 noise
+Yoyo.* => letters * 1 + 6
+has nono10 luster
+Puppet.bounce = 16
+price mope30 sparkle
+has feri32 paint
+price buno35 sparkle
+toy lado44 Glider
+price tivi33 wonder
+Robot.appeal => 5 + bolts * hum ?? 4 + springs * fuzz
+price tivi27 cost
+has tivi33 wheels
+has dodo15 bounce
+price dodo16 luster
+has seka26 whirr
+nono10.cost = 8
+price titi14 bells
+price kara7 flash
+price viri22 appeal
+price luno4 wonder
+price rika23 bounce
+rebase Puppet Drum
+price luno4 sparkle
+price femo43 weight
+Spinner.springs = 6
+price feno18 bells
+Blocks.* => springs * 2 + letters + 5
+Doll.cost => bolts
+has viri22 squeak
+price mozu8 heft
+price dola21 charm
+riti41.hum = 12
+Glider.weight = 11
+price viri22 noise
+Glider.appeal => 9 * joy + 8 * joy + springs * sparkle ?? 7
+has dodo15 flash
+price dodo15 zip
+price sepe19 appeal
+price bulu31 wheels
+Puzzle.cost => wonder ?? 4 * polish + 2
+Teddy.* => weight + letters + 1
+Drum.hum = 2
+selu2.wheels = 3
+price rano25 squeak
+rebase Lantern Drum
+price dola37 bells
+dodo15.glow = 4
+rebase Blocks Robot
+has feri32 sparkle
+toy zubu45 Robot
+rebase Kite Train
+Doll.bells = 6
+seka26.noise = 0
+rebase Robot Toy
+price rimo17 gears
+price rika23 bells
+Train.value => 9 + springs * 2
+Rocket.noise => 8 + cost * polish
+price bulu24 bells
+has kari12 weight
+price dodo15 springs
+has mope30 glow
+Glider.hum = 8
+rebase Spinner Doll
+price dola37 wonder
+price dora13 wheels
+Doll.sparkle = 1
+price zubu45 appeal
+price riti41 wheels
+has luno4 cost
+titi14.noise = 1
+Rocket.bolts = 1
+price tipe38 whirr
+price kado6 weight
+price rimo17 noise
+toy mozu46 Doll
+price luno4 wheels
+Drum.gears = 2
+price semo9 wonder
+toy luzu47 Whistle
+price vivi5 gears
+price luno4 hum
+toy vivi48 Kazoo
+price rano25 cost
+price tipe39 wonder
+price zulu3 appeal
+has dola21 paint
+price semo9 bounce
+price rika23 wonder
+price dola37 fuzz
+toy luvi49 Rocket
+Spinner.wonder = 11
+price vivi48 bolts
+nono10.bounce = 11
+price vivi48 bolts
+Sled.* => gears * 5 + letters + 7
+price zulu3 joy
+price tivi27 polish
+Blocks.luster => bells * fuzz + 6
+sepe19.paint = 8
+sepe19.springs = 2
+has bulu31 bolts
+toy modo50 Spinner
+toy buri51 Blocks
+has seti36 paint
+Wagon.bounce => charm ?? 1 + charm ?? 7 * bells + joy * charm ?? 9
+rebase Train Marble
+has kari12 value
+price viri22 clank
+has modo50 zip
+Kite.joy => wheels + fuzz
+Train.* => letters * 1 + gears * 3 + 9
+Whistle.sparkle = 0
+Toy.luster = 19
+price luno4 springs
+rano25.bounce = 3
+dora13.appeal = 3
+rebase Doll Kite
+has rika23 wonder
+Puppet.* => letters + letters * 2 + 0
+price seka26 weight
+price bulu31 bounce
+Teddy.noise => paint * wonder ?? 2 + hum ?? 6 + bolts
+Kazoo.bolts = 5
+has zubu45 glow
+rebase Bugle Rocket
+price buno35 appeal
+price nono10 cost
+Glider.wheels = 9
+Kite.joy => sparkle ?? 4 + 2
+Glider.heft => wheels * glow + weight
+price pelu29 luster
+bulu31.bolts = 8
+rebase Puppet Kazoo
+price nono10 gears
+price selu40 springs
+has tivi33 weight
+Kazoo.* => bolts + 3
+nono10.polish = 3
+has femo42 heft
+Robot.* => paint * 5 + letters + 5
+rebase Whistle Marble
+price rano25 whirr
+Teddy.polish = 12
+price tipe39 tick
+rebase Marble Toy
+price pepe28 wonder
+price buno35 paint
+price kara7 tick
+lado44.heft = 8
+rebase Lantern Sled
+has tipe38 springs
+price mope30 polish
+price luvi49 heft
+Spinner.appeal = 3
+price zulu3 polish
+Whistle.springs = 9
+price femo42 bolts
+price luzu47 heft
+Sled.wonder = 9
+rebase Yoyo Robot
+Yoyo.bells = 12
+price tivi33 bells
+price rika23 bells
+has pepe28 zip
+has tivi33 wheels
+Train.* => polish + polish * 1 + 1
+Spinner.joy = 1
+price mozu8 charm
+mope30.hum = 12
+price tipe39 zip
+price sepe19 value
+price sepe19 wheels
+rebase Marble Toy
+Puppet.gears = 0
+price luvi49 value
+feri32.bells = 11
+Robot.springs = 10
+price luvi49 sparkle
+price bulu24 wonder
+Toy.heft => 6
+price rabu1 polish
+price femo43 squeak
+price viri22 hum
+price kari12 bolts
+price buno35 wheels
+rebase Glider Kite
+modo50.springs = 2
+price tivi33 wonder
+price femo43 paint
+price mope30 sparkle
+rebase Bugle Rocket
+price mozu8 fuzz
+has mozu46 glow
+price tipe39 heft
+price mozu8 bells
+price titi14 appeal
+price riti41 bounce
+price kado11 noise
+price feno18 glow
+Toy.polish = 12
+price tivi27 polish
+Toy.bolts = 2
+price dodo15 sparkle
+has viri20 polish
+Kite.value => bolts
+rebase Robot Rocket
+has rika23 hum
+price kara7 fuzz
+Kite.value => hum ?? 4
+price semo9 joy
+price titi14 noise
+Train.gears = 9
+Lantern.value => fuzz * springs
+price zuzu34 flash
+has kari12 joy
+has zulu3 weight
+Bugle.fuzz = 10
+price pepe28 whirr
+Doll.* => letters * 1 + 6
+toy ripe52 Sled
+tivi27.joy = 12
+price mozu8 bells
+has kado6 glow
+mope30.sparkle = 12
+Wagon.noise => hum ?? 1
+price zubu45 charm
+Glider.value = 21
+price modo50 heft
+rika23.springs = 5
+Doll.* => letters * 4 + 1
+price luvi49 appeal
+Blocks.fuzz = 9
+price kara7 fuzz
+Marble.cost => gears * bells + 8 + 7
+price titi14 bells
+price selu2 value
+rebase Blocks Puppet
+Spinner.paint = 0
+Marble.cost => 6 + bells
+price mope30 flash
+price rano25 springs
+toy lazu53 Toy
+rebase Marble Toy
+Train.polish = 12
+Glider.weight = 1
+Toy.gears = 12
+price pelu29 luster
+has pelu29 weight
+price vivi48 springs
+has dola37 tick
+price kado6 paint
+Train.appeal => 5 * wonder ?? 6 + paint + charm ?? 1 * sparkle ?? 9
+price lado44 wheels
+Toy.wheels = 4
+Puzzle.luster => wheels * noise + glow * charm ?? 5
+price seti36 clank
+price kari12 sparkle
+price kari12 glow
+Kite.springs = 4
+toy ludo54 Yoyo
+Teddy.* => springs * 5 + 3
+price vivi48 wonder
+toy noti55 Marble
+has rimo17 heft
+price dodo16 cost
+feno18.charm = 12
+has dola21 heft
+price feno18 luster
+Lantern.bells = 0
+price seka26 noise
+price dodo16 weight
+toy tido56 Lantern
+price seka26 bounce
+price buno35 glow
+price ripe52 tick
+has titi14 flash
+Whistle.joy => bolts * wonder ?? 6
+Wagon.bells = 0
+tivi33.luster = 2
+price modo50 heft
+Yoyo.* => glow + 8
+has rimo17 charm
+price bulu24 springs
+Drum.paint = 3
+Train.paint = 6
+rebase Doll Sled
+luno4.noise = 12
+rebase Puppet Robot
+price feri32 joy
+Sled.value = 18
+rebase Marble Toy
+Toy.sparkle = 8
+price zulu3 polish
+has ludo54 heft
+has lado44 hum
+has lado44 luster
+price viri22 joy
+has mope30 squeak
+price femo42 joy
+has tipe38 hum
+Bugle.weight = 10
+has kara7 fuzz
+has semo9 charm
+rebase Puzzle Train
+price mozu46 heft
+has ripe52 cost
+price ripe52 bells
+price viri20 flash
+rebase Marble Toy
+price riti41 luster
+price nono10 fuzz
+Spinner.sparkle = 1
+price kado11 sparkle
+has titi14 whirr
+price nono10 cost
+price kado6 whirr
+price vivi48 charm
+price zubu45 wheels
+toy vika57 Rocket
+rebase Train Marble
+Glider.gears = 1
+toy buno58 Toy
+price zuzu34 zing
+price feri32 wonder
+toy kazu59 Robot
+Teddy.heft => 8
+Kazoo.paint = 12
+Robot.noise => paint * paint + weight * glow
+Teddy.sparkle = 0
+price luno4 sparkle
+price mope30 weight
+kado11.charm = 9
+Glider.bells = 2
+price pelu29 bolts
+Whistle.noise => 1 + bells * cost + joy
+Glider.* => springs + 1
+rebase Sled Puzzle
+price luzu47 heft
+kara7.cost = 15
+price femo43 paint
+Bugle.weight = 7
+has nono10 squeak
+price tivi27 bolts
+Whistle.hum = 8
+toy sezu60 Wagon
+toy rilu61 Yoyo
+price seka26 appeal
+Blocks.springs = 4
+price zuzu34 squeak
+price nono10 weight
+rebase Kite Doll
+price kari12 heft
+rebase Wagon Glider
+Lantern.* => letters + weight + 5
+price semo9 springs
+has kari12 appeal
+has kazu59 sparkle
+has ripe52 clank
+Wagon.bounce => paint
+price seka26 wheels
+Rocket.* => letters * 2 + paint + 9
+price kado6 joy
+price viri22 appeal
+Train.polish = 4
+price lazu53 value
+has rika23 charm
+price selu40 bolts
+rebase Puzzle Marble
+Bugle.glow = 3
+Glider.wonder = 6
+Bugle.* => bolts * 5 + 6
+price zubu45 fuzz
+price rimo17 flash
+rebase Drum Rocket
+price zubu45 cost
+price buno58 wonder
+Train.hum = 0
+price tipe39 bells
+has luno4 zip
+price modo50 value
+rebase Blocks Yoyo
+price feri32 sparkle
+toy tino62 Yoyo
+Toy.hum = 6
+price kado6 zing
+price viri22 luster
+price bulu31 clank
+price viri22 wonder
+Lantern.* => gears + 4
+tino62.bounce = 11
+price tivi27 fuzz
+price feri32 heft
+Robot.charm = 9
+price kado6 hum
+tivi27.gears = 10
+Robot.* => polish * 5 + 5
+price luvi49 flash
+price seka26 paint
+price rano25 zing
+price seka26 whirr
+has tido56 tick
+has rilu61 charm
+riti41.weight = 14
+Spinner.* => bells * 3 + 8
+Robot.sparkle = 11
+rebase Robot Train
+price luno4 luster
+toy mori63 Rocket
+price dora13 value
+feno18.sparkle = 7
+Robot.cost => weight * 5 + bolts * hum ?? 2
+price kado6 paint
+price viri20 zip
+price selu40 noise
+price luno4 glow
+price nono10 bolts
+Lantern.cost => gears + fuzz + 3
+has pelu29 cost
+kado11.springs = 13
+has rilu61 zip
+Puzzle.bounce = 17
+Spinner.heft => weight
+Wagon.springs = 7
+Drum.charm = 9
+Doll.bolts = 3
+Drum.* => polish * 5 + 5
+price viri20 zip
+price sepe19 bounce
+has buno35 wheels
+lado44.wheels = 9
+price kado6 bells
+price mori63 joy
+price tino62 bolts
+Rocket.luster => weight
+price buri51 appeal
+Doll.joy => bolts + weight * cost + 3 * charm ?? 6
+has ludo54 bounce
+toy tiri64 Bugle
+price viri22 paint
+has dora13 flash
+rika23.joy = 15
+Spinner.joy => hum ?? 1 * cost
+price titi14 wheels
+price rano25 clank
+Kazoo.joy => hum ?? 3 * hum ?? 3 + wheels
+price buno35 weight
+price seti36 gears
+toy rido65 Wagon
+toy dovi66 Glider
+price rilu61 noise
+price viri22 noise
+price feno18 glow
+luzu47.joy = 1
+has ripe52 whirr
+semo9.fuzz = 8
+Kite.* => letters * 4 + letters * 4 + 6
+price dora13 paint
+price dola21 luster
+toy lura67 Drum
+vika57.value = 8
+price dodo15 polish
+rebase Spinner Teddy
+has noti55 clank
+Marble.bounce => cost + 5 * weight + springs
+Drum.luster => hum ?? 1 + glow * bells
+rebase Rocket Toy
+has feno18 charm
+price femo42 squeak
+price dora13 springs
+price tino62 charm
+price rimo17 bolts
+price dodo16 zing
+price mozu46 heft
+price buri51 bells
+price dodo16 heft
+price sepe19 bounce
+has selu2 luster
+has zubu45 wheels
+rebase Sled Whistle
+Kite.springs = 4
+price mori63 polish
+price mori63 cost
+price riti41 noise
+price tiri64 heft
+price feno18 bolts
+toy ripe68 Yoyo
+has bulu31 boing
+Teddy.bounce => 3 * bells + gears
+price mope30 wheels
+Robot.bounce = 30
+rebase Puzzle Whistle
+Robot.bounce = 3
+has kado6 bounce
+price lura67 hum
+price tivi27 paint
+Yoyo.noise => fuzz * springs + value + 4 * sparkle ?? 8
+toy sefe69 Sled
+toy mobu70 Blocks
+price nono10 clank
+price bulu31 springs
+Yoyo.* => letters + letters + 0
+Wagon.appeal => bells * cost
+price dola37 joy
+viri22.cost = 12
+Robot.springs = 7
+sepe19.sparkle = 8
+Kite.fuzz = 3
+feri32.appeal = 6
+price dola21 gears
+price vika57 paint
+price zulu3 gears
+price tipe38 fuzz
+Glider.* => letters * 3 + polish + 6
+Spinner.wheels = 7
+has kado6 charm
+price dodo16 squeak
+Whistle.fuzz = 2
+Drum.heft => sparkle ?? 4 * wheels
+has tido56 value
+has rilu61 flash
+price seti36 flash
+dola37.paint = 8
+price mozu8 joy
+has mope30 zip
+price pelu29 boing
+price lazu53 glow
+has rido65 sparkle
+Puppet.appeal => 8 * wheels + gears + fuzz * weight
+Whistle.luster => 2 * fuzz + charm ?? 5
+has zulu3 boing
+luzu47.wheels = 14
+price dola37 squeak
+has rido65 fuzz
+viri22.luster = 6
+price vika57 cost
+mozu46.wonder = 5
+has dora13 appeal
+dola37.bounce = 2
+kado11.luster = 9
+Blocks.appeal => springs + value * fuzz + 1 * cost
+Doll.bounce => value + 3 * hum ?? 7
+Kazoo.wheels = 3
+price viri20 clank
+price rilu61 fuzz
+Toy.bells = 0
+price selu2 gears
+titi14.joy = 3
+Sled.bells = 4
+Sled.charm = 6
+price seka26 flash
+price vivi5 wonder
+price tipe39 paint
+has ripe52 value
+price lura67 zing
+price seti36 tick
+price tipe39 appeal
+Kite.noise => gears
+Lantern.charm = 4
+has dodo15 gears
+price femo43 flash
+rebase Sled Drum
+price zulu3 clank
+price bulu24 cost
+price kado11 bolts
+Sled.paint = 10
+ludo54.glow = 0
+price pepe28 bolts
+rika23.sparkle = 5
+has buri51 squeak
+Whistle.bolts = 3
+Rocket.springs = 4
+price dola37 wonder
+riti41.springs = 6
+mobu70.bounce = 4
+tivi33.wonder = 15
+has luno4 clank
+rano25.value = 4
+kado11.wheels = 11
+price kazu59 luster
+has rano25 whirr
+price buno35 glow
+price dovi66 bells
+price kazu59 weight
+has bulu24 tick
+price seti36 polish
+price tivi33 appeal
+price mori63 charm
+Sled.wheels = 8
+price selu2 cost
+Kazoo.* => weight * 1 + polish * 4 + 3
+mope30.polish = 6
+price vika57 noise
+semo9.wonder = 1
+rebase Sled Robot
+price rika23 charm
+Bugle.charm = 1
+price luno4 bells
+price luvi49 bolts
+femo43.bolts = 4
+price ludo54 joy
+Blocks.bounce => 2 * springs + 6 + fuzz * hum ?? 7
+has sezu60 clank
+buno35.paint = 6
+Robot.springs = 1
+mobu70.luster = 3
+dola21.luster = 8
+price mobu70 squeak
+Puzzle.* => letters + 4
+Spinner.gears = 9
+price mobu70 whirr
+Whistle.luster => fuzz * sparkle ?? 9 + 9 + gears
+price tipe38 weight
+Kite.bounce => glow + wheels * wheels
+Sled.bounce => value * paint + value + charm ?? 5
+Robot.joy => charm ?? 9 * wheels
+price buri51 appeal
+price dodo16 weight
+has rano25 fuzz
+Bugle.weight = 9
+rebase Rocket Toy
+price luno4 bounce
+mope30.fuzz = 4
+rano25.cost = 3
+price modo50 squeak
+price dora13 charm
+price pepe28 bounce
+price kazu59 bounce
+price kazu59 bounce
+Whistle.springs = 11
+Whistle.wonder = 9
+rebase Kazoo Yoyo
+price mobu70 zing
+has noti55 joy
+price kazu59 zing
+price rilu61 boing
+price sepe19 joy
+ripe68.gears = 13
+Puzzle.glow = 0
+Teddy.* => springs * 1 + springs + 5
+price dora13 luster
+rebase Puppet Wagon
+price luvi49 whirr
+price semo9 gears
+seka26.appeal = 8
+pelu29.fuzz = 8
+Yoyo.noise => value * fuzz + joy * 7
+price pelu29 boing
+seti36.joy = 4
+price dola21 sparkle
+price modo50 fuzz
+Blocks.heft => noise + cost * gears + bells
+price bulu31 bounce
+has semo9 wonder
+Train.* => letters * 4 + 3
+price sepe19 bolts
+price sefe69 gears
+Sled.polish = 3
+price seti36 glow
+has mope30 tick
+Spinner.value => charm ?? 1 + 7 * hum ?? 9
+price dodo15 heft
+price sepe19 noise
+has dodo15 whirr
+price mozu8 springs
+Yoyo.joy => gears * 1 + bells * cost + springs
+Glider.bells = 10
+has kari12 boing
+price ludo54 springs
+Bugle.joy => 6 * springs
+Teddy.hum = 2
+price mozu46 gears
+has kari12 boing
+price rabu1 bells
+zulu3.luster = 15
+rebase Sled Puzzle
+price dora13 luster
+kado11.gears = 6
+Blocks.value = 4
+rebase Drum Robot
+price tipe38 sparkle
+Rocket.* => springs + 0
+Teddy.heft = 12
+has femo43 polish
+price titi14 value
+rimo17.gears = 13
+Glider.sparkle = 0
+Spinner.* => letters * 3 + 1
+price femo43 clank
+Lantern.* => letters * 1 + bolts + 7
+Rocket.wheels = 6
+price mope30 fuzz
+Drum.cost = 27
+vika57.polish = 11
+price rabu1 wonder
+price sezu60 charm
+price pelu29 zing
+has dodo16 glow
+tino62.paint = 7
+Yoyo.cost => wheels + charm ?? 6 * 2 + polish * 9
+Robot.appeal => glow * 7 + fuzz + luster * 4
+has tino62 weight
+Whistle.heft => cost + noise * bells + charm ?? 8
+price kari12 gears
+price kado11 springs
+mozu8.gears = 3
+has riti41 fuzz
+Whistle.cost => paint * wonder ?? 3
+Doll.bolts = 11
+price mope30 noise
+selu2.bounce = 8
+rano25.bolts = 0
+pepe28.paint = 10
+kara7.bolts = 13
+price tipe39 joy
+price mozu8 cost
+Wagon.luster => hum ?? 1 + value * charm ?? 5 + 2
+Spinner.bolts = 4
+kara7.fuzz = 5
+has bulu31 squeak
+price titi14 fuzz
+has selu40 wheels
+has lazu53 noise
+price bulu24 fuzz
+dodo16.charm = 11
+price tipe38 squeak
+price rido65 clank
+Kite.noise => 2 * bounce
+Toy.paint = 4
+has tiri64 flash
+rebase Robot Wagon
+price ludo54 weight
+price pelu29 noise
+rebase Yoyo Robot
+price feno18 bolts
+Marble.appeal => fuzz
+kado6.weight = 7
+price tipe39 polish
+price riti41 sparkle
+has kazu59 glow
+Teddy.joy = 16
+price kado11 springs
+Kite.fuzz = 2
+Kazoo.appeal => fuzz + glow * 9 + sparkle ?? 7
+price dodo15 boing
+price feno18 value
+price feri32 luster
+price rimo17 appeal
+price dodo16 paint
+Glider.bounce => cost * value
+ripe68.hum = 5
+femo43.charm = 11
+rebase Blocks Train
+vivi48.bolts = 10
+price lado44 noise
+price tiri64 value
+mope30.weight = 9
+has selu40 cost
+buno35.sparkle = 2
+Spinner.value => 2 * charm ?? 6 + 5 + charm ?? 1 * paint
+price sepe19 value
+price rilu61 zing
+has seka26 springs
+price dola37 hum
+price luzu47 gears
+Blocks.heft = 2
+kazu59.noise = 15
+price seti36 noise
+price sefe69 bells
+price tido56 clank
+price vika57 bolts
+Blocks.cost => bolts * 6 + 5 * springs + glow * polish
+rebase Wagon Lantern
+price dora13 gears
+price rabu1 wheels
+Train.appeal = 15
+rebase Spinner Puzzle
+price buri51 hum
+kazu59.bolts = 14
+zulu3.polish = 12
+price tiri64 joy
+has luvi49 bounce
+ludo54.value = 7
+price rika23 wheels
+Puzzle.appeal => bells
+tipe38.polish = 6
+rebase Yoyo Spinner
+has buno58 polish
+price selu2 polish
+Blocks.heft => fuzz * polish
+price selu2 gears
+price vivi48 whirr
+dola37.charm = 6
+kari12.charm = 14
+price mori63 squeak
+price mori63 heft
+ripe52.value = 13
+has luno4 bounce
+Lantern.luster => hum ?? 9 * wonder ?? 3
+price zulu3 fuzz
+dovi66.paint = 8
+price zulu3 value
+kazu59.hum = 15
+Lantern.bounce => 2 + gears * value
+Spinner.bounce => 9 + gears * springs
+Yoyo.springs = 0
+price ripe52 fuzz
+price sezu60 paint
+price mope30 appeal
+has bulu31 glow
+dodo15.gears = 0
+price rika23 clank
+Blocks.charm = 12
+has bulu31 glow
+price vika57 charm
+has tido56 zing
+price viri20 bounce
+has kara7 cost
+Yoyo.polish = 8
+Wagon.paint = 10
+price lado44 luster
+price seti36 boing
+price feno18 hum
+price tipe39 glow
+Sled.joy => 7
+rebase Robot Bugle
+has tipe39 bolts
+viri20.cost = 4
+has feri32 bounce
+viri20.gears = 8
+price dola37 bounce
+has lazu53 charm
+Puzzle.* => weight * 2 + 9
+Puppet.paint = 11
+Kite.wheels = 4
+price luzu47 glow
+titi14.bolts = 0
+price titi14 paint
+price modo50 noise
+Kite.heft = 1
+price kado11 bounce
+vika57.joy = 0
+dola37.charm = 12
+has buno58 bounce
+Robot.fuzz = 7
+price vivi5 noise
+pepe28.charm = 4
+dodo16.hum = 6
+buno58.fuzz = 5
+price tivi33 joy
+kado11.bells = 13
+price tido56 luster
+price bulu24 whirr
+viri22.bolts = 11
+Lantern.fuzz = 4
+price kara7 bells
+price lura67 value
+price lado44 weight
+tivi33.fuzz = 3
+price ludo54 bells
+Doll.bolts = 5
+has kado11 tick
+rebase Whistle Bugle
+price feri32 hum
+price zuzu34 charm
+price kazu59 bounce
+rebase Glider Marble
+rebase Train Kazoo
+price bulu31 hum
+price selu2 bolts
+price nono10 zip
+price buno58 value
+sezu60.bells = 1
+luno4.sparkle = 9
+price bulu31 wheels
+has dodo15 bells
+price mozu8 bounce
+has lazu53 weight
+Lantern.polish = 1
+price pelu29 value
+kara7.gears = 8
+zuzu34.heft = 0
+price tivi33 weight
+price tivi33 weight
+has femo43 clank
+price rika23 joy
+Doll.* => glow * 2 + 8
+Rocket.cost => springs * springs + 9
+Toy.weight = 10
+has pelu29 zing
+has tino62 boing
+Train.* => letters * 4 + letters * 4 + 4
+Kazoo.gears = 6
+dodo16.bounce = 10
+price lura67 noise
+price lado44 bounce
+Kite.hum = 2
+has feno18 wonder
+Lantern.luster => joy * bolts + 7 + 1
+riti41.bolts = 10
+price luvi49 whirr
+price femo42 polish
+rebase Wagon Kite
+Doll.weight = 8
+rebase Whistle Marble
+rika23.luster = 4
+Yoyo.springs = 0
+Doll.wheels = 5
+price mope30 value
+rebase Drum Rocket
+dola21.bounce = 0
+Puzzle.* => letters + 6
+tido56.luster = 9
+price vivi48 wonder
+Spinner.appeal => bounce + hum ?? 1 * sparkle ?? 6 + glow * sparkle ?? 3
+price bulu31 wonder
+Sled.* => letters * 3 + weight * 5 + 2
+price zuzu34 springs
+Toy.value => hum ?? 6 * 1 + paint
+dola21.gears = 15
+Whistle.glow = 8
+price kazu59 squeak
+Bugle.gears = 6
+Lantern.joy = 6
+price tivi27 clank
+rebase Wagon Drum
+Doll.bounce => hum ?? 8 * fuzz + bells * wonder ?? 3 + 5 * bolts
+zulu3.luster = 5
+Wagon.wheels = 4
+price sezu60 weight
+price tipe39 value
+has tivi27 heft
+tido56.wonder = 13
+Whistle.appeal = 8
+Marble.noise => 7
+price dola21 heft
+rebase Spinner Puzzle
+rebase Drum Train
+Puppet.springs = 3
+price ripe52 bells
+has selu2 bolts
+Marble.bolts = 8
+price tido56 tick
+Lantern.fuzz = 1
+price nono10 charm
+dola37.noise = 12
+price rika23 tick
+Whistle.springs = 11
+price vivi48 boing
+rika23.wonder = 5
+price nono10 luster
+price zulu3 cost
+bulu24.luster = 2
+dovi66.weight = 12
+has tipe39 squeak
+Doll.weight = 6
+Marble.gears = 3
+price dovi66 wonder
+Puppet.value => polish + 4 + 9 * cost
+price seti36 gears
+mori63.hum = 11
+has tivi33 wheels
+dora13.wheels = 7
+has seka26 paint
