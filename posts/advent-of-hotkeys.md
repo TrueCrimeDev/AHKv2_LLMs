@@ -12,7 +12,7 @@ Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of
 - Each puzzle has a story, a worked example with known answers, an input file and two parts. Part 2 unlocks when you solve Part 1.
 - Every answer is an integer. The page checks it in your browser and awards a golden keycap for each part, 30 in all.
 - Everyone gets the same input, so answers can be compared.
-- Progress is kept in your browser's local storage and nowhere else.
+- Progress is kept in your browser's local storage. Nothing leaves your browser unless you post a solve to the leaderboard.
 
 ## The beginner tier
 
@@ -56,7 +56,13 @@ Day 3 calls GDI functions, so it needs Windows.
 
 ## Answer checking
 
-The repository holds salted SHA-256 hashes of the answers, not the answers. Your browser hashes what you type and compares. Nothing is sent anywhere. A short integer can be recovered from its hash by brute force, so the keycaps are an honor system.
+The repository holds salted SHA-256 hashes of the answers, not the answers. Your browser hashes what you type and compares. A short integer can be recovered from its hash by brute force, so the keycaps are an honor system.
+
+## Leaderboard
+
+Each tier has a [leaderboard](advent.html?tier=alpha&board=1). Save your GitHub username on the leaderboard page, then post a solve from its puzzle page. Posting opens a GitHub issue under your account with a proof built from your username and your answer, never the answer itself. A GitHub Action checks the proof against the real answers, adds the solve to the board and closes the issue, usually within a few minutes.
+
+Scoring follows Advent of Code's private leaderboards: on each part, the first player to post a solve earns one point for every player on that tier's board, the next earns one fewer, and so on. A solve's time is when its issue was posted. Everyone shares the same input, so the board is still on the honor system.
 
 ## Status
 
