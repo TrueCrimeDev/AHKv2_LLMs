@@ -1,4 +1,4 @@
-These five puzzles are harder than the warm-up set, and each is built so that a v2.1-alpha feature is the subject of the puzzle, not an optional extra.
+This is the standard tier, one puzzle a day from December 1 to 5. Each puzzle is built so that a v2.1-alpha feature is the subject of the puzzle, not an optional extra. If a day is too steep, the optional beginner tier opens a gentler puzzle on the same day.
 
 A keycap counts only when the answer is right and the solution meets that day's alpha requirements. The page can only check the answer. The requirements are on your honor, and they are the point: each answer can be computed in any language, but the requirements force you through the alpha feature.
 

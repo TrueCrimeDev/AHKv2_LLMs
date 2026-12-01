@@ -1,6 +1,6 @@
-These five puzzles are the hardest set. Each one is built on a part of v2.1-alpha that the earlier tiers leave alone, and each Part 2 asks for more than a faster loop.
+These five puzzles are the hardest set, one a day from December 7 to 11. Each one is built on a part of v2.1-alpha that the standard and beginner tiers leave alone, and each Part 2 asks for more than a faster loop.
 
-The rules match the alpha tier. A keycap counts only when the answer is right and the solution meets that day's alpha requirements. The page checks the answer; the requirements are on your honor. Every answer can be worked out in any language, but the requirements send you through the feature.
+The rules match the standard tier. A keycap counts only when the answer is right and the solution meets that day's alpha requirements. The page checks the answer; the requirements are on your honor. Every answer can be worked out in any language, but the requirements send you through the feature.
 
 | Day | Title | Alpha focus | Puzzle core |
 | :-- | :-- | :-- | :-- |
@@ -14,4 +14,4 @@ The rules match the alpha tier. A keycap counts only when the answer is right an
 
 **Windows only.** Day 3 calls GDI functions in `gdi32.dll`, so it needs Windows.
 
-**Code as input.** Day 4's input is an `.ahk` file. Save it next to your solution and load it with `#Import`, the same way as alpha Day 4.
+**Code as input.** Day 4's input is an `.ahk` file. Save it next to your solution and load it with `#Import`, the same way as standard Day 4.

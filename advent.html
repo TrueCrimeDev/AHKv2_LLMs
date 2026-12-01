@@ -377,7 +377,7 @@
     <header class="article-header">
       <p class="eyebrow"><span class="dot"></span><span>Puzzles &middot; AutoHotkey v2.1-alpha.39</span></p>
       <h1 class="article-title">Advent of Hotkeys</h1>
-      <p class="article-lede">Fifteen two-part puzzles for AutoHotkey v2, opening daily from December 1. Five warm-ups, five that require v2.1-alpha features, then five expert puzzles. Each part you solve earns a golden keycap.</p>
+      <p class="article-lede">Fifteen two-part puzzles for AutoHotkey v2. This week the standard tier opens a puzzle each day from December 1 to 5, with an optional beginner tier on the same days. The expert tier follows next week, December 7 to 11. Each part you solve earns a golden keycap.</p>
       <div class="aoh-progress" id="aoh-progress" aria-live="polite"></div>
     </header>
 
@@ -514,7 +514,8 @@
         const next = document.createElement('span');
         next.className = 'aoh-next';
         next.setAttribute('aria-live', 'off');
-        next.innerHTML = 'Next: ' + n.t.name.replace(/ tier$/, '') + ' Day ' + n.d.day + ' in <b data-until="' + n.at + '">' + countdown(n.at - Date.now()) + '</b>';
+        const together = upcoming.filter(u => u.at === n.at).length > 1;   // every tier opens at once
+        next.innerHTML = 'Next: ' + (together ? '' : n.t.name.replace(/ tier$/, '') + ' ') + 'Day ' + n.d.day + ' in <b data-until="' + n.at + '">' + countdown(n.at - Date.now()) + '</b>';
         prog.appendChild(next);
       }
 

@@ -15,4 +15,4 @@ Tinsel, the elf who wrote every AutoHotkey script in the North Pole control room
 | 4 | Caret Maze | Shortest path | New moves that slide until they hit a wall |
 | 5 | Alt-Tab Avalanche | List simulation | Repeat the macro a trillion times |
 
-Any v2 release can solve this tier. When it feels easy, switch to the alpha tier.
+Any v2 release can solve this optional tier. When it feels easy, move up to the standard tier.

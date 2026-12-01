@@ -4,7 +4,7 @@ Your input has two blocks separated by a blank line. The first block defines str
 
 The second block starts with `data Root count`. The hex that follows holds `count` records of type `Root`, back to back.
 
-The layout rules from the alpha tier's rules page apply. A nested struct keeps the layout its own pack gave it. The parent's pack only limits where the nested struct may start.
+The layout rules from the standard tier's rules page apply. A nested struct keeps the layout its own pack gave it. The parent's pack only limits where the nested struct may start.
 
 ```text
 Tag pack=1 { code: UInt8, lot: UInt32 }
