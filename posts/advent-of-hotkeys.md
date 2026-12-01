@@ -1,6 +1,6 @@
 # Advent of Hotkeys: Fifteen Puzzles for AutoHotkey v2.1-alpha
 
-Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of Code, written for AutoHotkey v2, in three tiers. The normal tier is the main event: five hard puzzles built on property references, classes built at run time, Win32 calls with structs, module boot order and closures. Two optional tiers run alongside it. The alpha tier is built around v2.1-alpha.39 structs, unions, the maybe operators, modules and run-time types, and the beginner tier runs on any v2 release.
+Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of Code, written for AutoHotkey v2, in three tiers. This week's standard tier is built around v2.1-alpha.39 structs, unions, the maybe operators, modules and run-time types, with an optional beginner tier alongside it that runs on any v2 release. Next week's expert tier goes further: property references, classes built at run time, Win32 calls with structs, module boot order and closures.
 
 **[Play Advent of Hotkeys](advent.html)**
 
@@ -8,7 +8,7 @@ Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of
 
 ## How it works
 
-- Each tier opens a puzzle at midnight EST each day, December 1 to 5. Do the normal tier, or pick a gentler tier for any day.
+- A puzzle opens at midnight EST each day. The standard tier and the optional beginner tier open December 1 to 5, and the expert tier opens December 7 to 11.
 - Each puzzle has a story, a worked example with known answers, an input file and two parts. Part 2 unlocks when you solve Part 1.
 - Every answer is an integer. The page checks it in your browser and awards a golden keycap for each part, 30 in all.
 - Everyone gets the same input, so answers can be compared.
@@ -26,9 +26,9 @@ The optional [beginner tier](advent.html?tier=warmup) uses AutoHotkey for flavor
 | 4 | Caret Maze | Shortest path | New moves that slide until they hit a wall |
 | 5 | Alt-Tab Avalanche | List simulation | Repeat the macro a trillion times |
 
-## The alpha tier
+## The standard tier
 
-In the optional [alpha tier](advent.html?tier=alpha) the alpha feature is the subject of the puzzle. Each day lists alpha requirements, such as reading every record through a `struct` with `At()` and calling no `NumGet`. A keycap counts only when the answer is right and the solution meets them. The page can check the answer; the requirements are on your honor.
+In the [standard tier](advent.html?tier=alpha) the alpha feature is the subject of the puzzle. Each day lists alpha requirements, such as reading every record through a `struct` with `At()` and calling no `NumGet`. A keycap counts only when the answer is right and the solution meets them. The page can check the answer; the requirements are on your honor.
 
 | Day | Title | Alpha focus | Puzzle core |
 | :-- | :-- | :-- | :-- |
@@ -38,11 +38,11 @@ In the optional [alpha tier](advent.html?tier=alpha) the alpha feature is the su
 | 4 | Plugin Pileup | `#Module`, `#Import`, module objects | The input is code: twelve modules that all export the same names |
 | 5 | Schema Sleigh | `Class(Struct)`, `DefineProp`, run-time types | Build every struct from a schema you only see at run time |
 
-Each alpha day also names what the docs leave for you to discover, such as how far a `#StructPack` directive reaches or when a module's body runs.
+Each standard day also names what the docs leave for you to discover, such as how far a `#StructPack` directive reaches or when a module's body runs.
 
-## The normal tier
+## The expert tier
 
-The [normal tier](advent.html?tier=expert) is the main event. It works the same way as the alpha tier, with harder puzzles and the parts of v2.1-alpha the optional tiers leave alone. Each Part 2 asks for more than a faster loop.
+The [expert tier](advent.html?tier=expert) opens next week. It works the same way as the standard tier, with harder puzzles and the parts of v2.1-alpha the first week leaves alone. Each Part 2 asks for more than a faster loop.
 
 | Day | Title | Alpha focus | Puzzle core |
 | :-- | :-- | :-- | :-- |
@@ -61,6 +61,6 @@ The repository holds salted SHA-256 hashes of the answers, not the answers. Your
 ## Status
 
 - Two independent Python solvers agree on every example and every full-input answer. The binary layouts were also checked against Python's `ctypes`, which lays structs out the way a C compiler does.
-- Every day also has a solution written for AutoHotkey v2.1-alpha.39 that meets its requirements, run on that build under Wine, and all 30 answers match. The alpha Day 4 input loads in alpha.39 with path-qualified imports.
-- The normal-tier days were generated and solved twice: by a Python solver and by the AutoHotkey solution. For Window Paint, the AutoHotkey solution's GDI regions agree with a grid count in Python. For Boot Order, the Python solver's model of the rules matched alpha.39's real boot order on four different module files.
+- Every day also has a solution written for AutoHotkey v2.1-alpha.39 that meets its requirements, run on that build under Wine, and all 30 answers match. The standard Day 4 input loads in alpha.39 with path-qualified imports.
+- The expert days were generated and solved twice: by a Python solver and by the AutoHotkey solution. For Window Paint, the AutoHotkey solution's GDI regions agree with a grid count in Python. For Boot Order, the Python solver's model of the rules matched alpha.39's real boot order on four different module files.
 - The alpha requirements were written from the [alpha docs](https://www.autohotkey.com/docs/alpha/). If a requirement turns out stricter than alpha.39 allows, relax it and keep the answer.

@@ -3,66 +3,9 @@
   "timeZone": "America/New_York",
   "tiers": [
     {
-      "id": "expert",
-      "name": "Normal tier",
-      "blurb": "The main puzzles: five hard days built on the corners of v2.1-alpha.",
-      "days": [
-        {
-          "day": 1,
-          "title": "Patch Bay",
-          "opens": "2026-12-01T00:00:00-05:00",
-          "input": "advent/inputs/expert-day1.txt",
-          "answers": [
-            "e3e5a5cc2ee6f238eebbad921d00165667ff8ef805f348fd577bcfe72ab36f48",
-            "446b107ddc1fed01fbbffd607d8eab9cc76e3f7a61d0fe12cf8652fbc16cc054"
-          ]
-        },
-        {
-          "day": 2,
-          "title": "Late Binding",
-          "opens": "2026-12-02T00:00:00-05:00",
-          "input": "advent/inputs/expert-day2.txt",
-          "answers": [
-            "af3ec7e98b1c3aab16c0d04fc7049a53f495bd4048334d309c3af089bba8076a",
-            "64d34e9fc170ebc43946f3902bd9ccbfb2facd015af6bfb9fe5ab0687b90dca2"
-          ]
-        },
-        {
-          "day": 3,
-          "title": "Window Paint",
-          "opens": "2026-12-03T00:00:00-05:00",
-          "input": "advent/inputs/expert-day3.txt",
-          "answers": [
-            "f49970f3e9bfcf6ac60f5acbaaf51be523c5d70bd1efcf554d25c529229a17e6",
-            "45293893915ef9d016a1413be522cc871df4745447299419790fee024b0ca91b"
-          ]
-        },
-        {
-          "day": 4,
-          "title": "Boot Order",
-          "opens": "2026-12-04T00:00:00-05:00",
-          "input": "advent/inputs/expert-day4.ahk",
-          "answers": [
-            "ba9e320236c1c5b8ea13eb9b7851db4c39c7d122b991b8a618ea4e9524f7eaf1",
-            "b690d622086aa4b586c759e9071fbc8233f4d00b3239c487a7ad9bdc24a8fea9"
-          ]
-        },
-        {
-          "day": 5,
-          "title": "Sleigh Firmware",
-          "opens": "2026-12-05T00:00:00-05:00",
-          "input": "advent/inputs/expert-day5.txt",
-          "answers": [
-            "5f7107269206a1d7e085c944bea011eec790c0063c91a87faa9b9eaa304c9e87",
-            "66262f91b99525aab99af3f1ecaab59aa3f5e648aa20da904f80d6380bbed678"
-          ]
-        }
-      ]
-    },
-    {
       "id": "alpha",
-      "name": "Alpha tier",
-      "blurb": "Optional: five puzzles built on v2.1-alpha structs, unions, maybe operators, modules and run-time types.",
+      "name": "Standard tier",
+      "blurb": "This week's puzzles: five days built on v2.1-alpha structs, unions, maybe operators, modules and run-time types.",
       "days": [
         {
           "day": 1,
@@ -119,7 +62,7 @@
     {
       "id": "warmup",
       "name": "Beginner tier",
-      "blurb": "Optional: five gentler puzzles that run on any v2 release.",
+      "blurb": "Optional: five gentler puzzles on the same days, for any v2 release.",
       "days": [
         {
           "day": 1,
@@ -169,6 +112,63 @@
           "answers": [
             "f4cb068a2b7332f0ba40fd36b0458cb5a3694ec085a99f2e8b0e2cc7f19e132a",
             "05c0fe360fa6cc9f41a86d5b0716ac6adfd7fbb9b480df832f47d1158e6dbf0b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "name": "Expert tier",
+      "blurb": "Next week: five hard puzzles built on the corners of v2.1-alpha.",
+      "days": [
+        {
+          "day": 1,
+          "title": "Patch Bay",
+          "opens": "2026-12-07T00:00:00-05:00",
+          "input": "advent/inputs/expert-day1.txt",
+          "answers": [
+            "e3e5a5cc2ee6f238eebbad921d00165667ff8ef805f348fd577bcfe72ab36f48",
+            "446b107ddc1fed01fbbffd607d8eab9cc76e3f7a61d0fe12cf8652fbc16cc054"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Late Binding",
+          "opens": "2026-12-08T00:00:00-05:00",
+          "input": "advent/inputs/expert-day2.txt",
+          "answers": [
+            "af3ec7e98b1c3aab16c0d04fc7049a53f495bd4048334d309c3af089bba8076a",
+            "64d34e9fc170ebc43946f3902bd9ccbfb2facd015af6bfb9fe5ab0687b90dca2"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Window Paint",
+          "opens": "2026-12-09T00:00:00-05:00",
+          "input": "advent/inputs/expert-day3.txt",
+          "answers": [
+            "f49970f3e9bfcf6ac60f5acbaaf51be523c5d70bd1efcf554d25c529229a17e6",
+            "45293893915ef9d016a1413be522cc871df4745447299419790fee024b0ca91b"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Boot Order",
+          "opens": "2026-12-10T00:00:00-05:00",
+          "input": "advent/inputs/expert-day4.ahk",
+          "answers": [
+            "ba9e320236c1c5b8ea13eb9b7851db4c39c7d122b991b8a618ea4e9524f7eaf1",
+            "b690d622086aa4b586c759e9071fbc8233f4d00b3239c487a7ad9bdc24a8fea9"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Sleigh Firmware",
+          "opens": "2026-12-11T00:00:00-05:00",
+          "input": "advent/inputs/expert-day5.txt",
+          "answers": [
+            "5f7107269206a1d7e085c944bea011eec790c0063c91a87faa9b9eaa304c9e87",
+            "66262f91b99525aab99af3f1ecaab59aa3f5e648aa20da904f80d6380bbed678"
           ]
         }
       ]
