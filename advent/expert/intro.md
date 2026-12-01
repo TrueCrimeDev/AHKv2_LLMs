@@ -1,4 +1,4 @@
-These five puzzles are the hardest set. Each one is built on a part of v2.1-alpha that the earlier tiers leave alone, and each Part 2 asks for more than a faster loop.
+This is the main tier: five hard puzzles, one a day from December 1 to 5. Each one is built on a part of v2.1-alpha that the optional tiers leave alone, and each Part 2 asks for more than a faster loop. If a day is too steep, the alpha and beginner tiers open a gentler puzzle on the same days.
 
 The rules match the alpha tier. A keycap counts only when the answer is right and the solution meets that day's alpha requirements. The page checks the answer; the requirements are on your honor. Every answer can be worked out in any language, but the requirements send you through the feature.
 
