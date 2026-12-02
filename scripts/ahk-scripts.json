@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T12:11:16.645Z",
-  "totalScripts": 818,
+  "lastUpdated": "2026-12-02T18:09:06.793Z",
+  "totalScripts": 820,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -15358,13 +15358,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-17T18:27:17Z",
-      "lastModified": "2026-11-28T11:56:20Z",
+      "lastModified": "2026-12-02T14:18:20Z",
       "source": "github",
       "url": "https://github.com/yensobased1/lobby-loop",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "owner": "yensobased1",
-      "code": "```cpp\n; ============================================\n; Repository: yensobased1/lobby-loop\n; ============================================\n; URL: https://github.com/yensobased1/lobby-loop\n; Stars: 3 | Forks: 0\n; Last Updated: 11/28/2026\n; License: Not specified\n;\n; Description:\n; Set-and-forget AFK helper for Fortnite. It auto-readies, clicks Play Again, walks around like a person, and stops on a timer. AutoHotkey v2, with .exe builds.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yensobased1/lobby-loop.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yensobased1/lobby-loop/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <lobby-loop>\n\n; Example initialization\nclass LobbyLoopExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"lobby-loop loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LobbyLoopExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: yensobased1/lobby-loop\n; ============================================\n; URL: https://github.com/yensobased1/lobby-loop\n; Stars: 4 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; Set-and-forget AFK helper for Fortnite. It auto-readies, clicks Play Again, walks around like a person, and stops on a timer. AutoHotkey v2, with .exe builds.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yensobased1/lobby-loop.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yensobased1/lobby-loop/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <lobby-loop>\n\n; Example initialization\nclass LobbyLoopExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"lobby-loop loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LobbyLoopExample()\n```"
     },
     {
       "id": "github-1461831756",
@@ -16722,6 +16722,44 @@
       "forks": 0,
       "owner": "testpaper007",
       "code": "```cpp\n; ============================================\n; Repository: testpaper007/potplayer-hold-speed\n; ============================================\n; URL: https://github.com/testpaper007/potplayer-hold-speed\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 脚本：在 PotPlayer 中按住方向右键(→)倍速播放，松开立即恢复原速，倍速可自定义（默认 2.0x）。Hold → to boost PotPlayer playback speed, release to restore.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/testpaper007/potplayer-hold-speed.git\n;\n; Option 2: Download ZIP\n;   https://github.com/testpaper007/potplayer-hold-speed/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <potplayer-hold-speed>\n\n; Example initialization\nclass PotplayerHoldSpeedExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"potplayer-hold-speed loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PotplayerHoldSpeedExample()\n```"
+    },
+    {
+      "id": "github-1480838393",
+      "title": "OpenMacro-Watchdog",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 Watchdog for OpenMacro XTernal — Auto-recover Status OFF & hourly Lullaby buff switcher (Prismatic/Serenity <-> Fortuitous)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T14:20:41Z",
+      "lastModified": "2026-12-02T14:25:34Z",
+      "source": "github",
+      "url": "https://github.com/chrisandkoya-cmyk/OpenMacro-Watchdog",
+      "stars": 0,
+      "forks": 0,
+      "owner": "chrisandkoya-cmyk",
+      "code": "```cpp\n; ============================================\n; Repository: chrisandkoya-cmyk/OpenMacro-Watchdog\n; ============================================\n; URL: https://github.com/chrisandkoya-cmyk/OpenMacro-Watchdog\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 Watchdog for OpenMacro XTernal — Auto-recover Status OFF & hourly Lullaby buff switcher (Prismatic/Serenity <-> Fortuitous)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/chrisandkoya-cmyk/OpenMacro-Watchdog.git\n;\n; Option 2: Download ZIP\n;   https://github.com/chrisandkoya-cmyk/OpenMacro-Watchdog/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <OpenMacro-Watchdog>\n\n; Example initialization\nclass OpenmacroWatchdogExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"OpenMacro-Watchdog loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenmacroWatchdogExample()\n```"
+    },
+    {
+      "id": "github-1480654719",
+      "title": "boss-key",
+      "category": "GitHub Repository",
+      "description": "BossKey 老板键（AutoHotkey v2）：一键隐藏/恢复窗口，托盘里选藏哪些、显示哪个",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T11:44:02Z",
+      "lastModified": "2026-12-02T12:26:14Z",
+      "source": "github",
+      "url": "https://github.com/lililixxx1/boss-key",
+      "stars": 0,
+      "forks": 0,
+      "owner": "lililixxx1",
+      "code": "```cpp\n; ============================================\n; Repository: lililixxx1/boss-key\n; ============================================\n; URL: https://github.com/lililixxx1/boss-key\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; BossKey 老板键（AutoHotkey v2）：一键隐藏/恢复窗口，托盘里选藏哪些、显示哪个\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/lililixxx1/boss-key.git\n;\n; Option 2: Download ZIP\n;   https://github.com/lililixxx1/boss-key/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <boss-key>\n\n; Example initialization\nclass BossKeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"boss-key loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BossKeyExample()\n```"
     }
   ]
 }
