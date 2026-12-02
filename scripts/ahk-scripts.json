@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T00:18:43.299Z",
-  "totalScripts": 815,
+  "lastUpdated": "2026-12-02T06:12:28.650Z",
+  "totalScripts": 816,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16665,6 +16665,25 @@
       "forks": 0,
       "owner": "Idk65484",
       "code": "```cpp\n; ============================================\n; Repository: Idk65484/G920-G29-G923-Shifter-blinker-keybinds\n; ============================================\n; URL: https://github.com/Idk65484/G920-G29-G923-Shifter-blinker-keybinds\n; Stars: 0 | Forks: 0\n; Last Updated: 12/1/2026\n; License: MIT License\n;\n; Description:\n; AHK v2 script for G920, G29, and G923 wheels + shifter in Roblox. Uses Gear 1 for left blinker, Gear 2 for right blinker, Gear 3 for double-L, Gears 5 and 6 for comfort blinkers, and automatic blinker cancel when turning left or right then back. Requires AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Idk65484/G920-G29-G923-Shifter-blinker-keybinds.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Idk65484/G920-G29-G923-Shifter-blinker-keybinds/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <G920-G29-G923-Shifter-blinker-keybinds>\n\n; Example initialization\nclass G920G29G923ShifterBlinkerKeybindsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"G920-G29-G923-Shifter-blinker-keybinds loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := G920G29G923ShifterBlinkerKeybindsExample()\n```"
+    },
+    {
+      "id": "github-1480252111",
+      "title": "hide-in-heart",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 脚本：一键切换 Windows 任��栏与桌面图标的显示/隐藏",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T05:02:46Z",
+      "lastModified": "2026-12-02T05:03:03Z",
+      "source": "github",
+      "url": "https://github.com/voidkio/hide-in-heart",
+      "stars": 0,
+      "forks": 0,
+      "owner": "voidkio",
+      "code": "```cpp\n; ============================================\n; Repository: voidkio/hide-in-heart\n; ============================================\n; URL: https://github.com/voidkio/hide-in-heart\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 脚本：一键切换 Windows 任��栏与桌面图标的显示/隐藏\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/voidkio/hide-in-heart.git\n;\n; Option 2: Download ZIP\n;   https://github.com/voidkio/hide-in-heart/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hide-in-heart>\n\n; Example initialization\nclass HideInHeartExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hide-in-heart loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HideInHeartExample()\n```"
     }
   ]
 }
