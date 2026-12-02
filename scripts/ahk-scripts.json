@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T06:12:28.650Z",
-  "totalScripts": 816,
+  "lastUpdated": "2026-12-02T12:11:16.645Z",
+  "totalScripts": 818,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16684,6 +16684,44 @@
       "forks": 0,
       "owner": "voidkio",
       "code": "```cpp\n; ============================================\n; Repository: voidkio/hide-in-heart\n; ============================================\n; URL: https://github.com/voidkio/hide-in-heart\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 脚本：一键切换 Windows 任��栏与桌面图标的显示/隐藏\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/voidkio/hide-in-heart.git\n;\n; Option 2: Download ZIP\n;   https://github.com/voidkio/hide-in-heart/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hide-in-heart>\n\n; Example initialization\nclass HideInHeartExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hide-in-heart loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HideInHeartExample()\n```"
+    },
+    {
+      "id": "github-1480258986",
+      "title": "Helldivers-2-Chat-Helper",
+      "category": "GitHub Repository",
+      "description": "Autohotkey v2 script that leverages keybd_event dllcalls to input text and html coding into Helldiver 2's chat box",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T05:11:00Z",
+      "lastModified": "2026-12-02T10:44:42Z",
+      "source": "github",
+      "url": "https://github.com/MrGingerManBread/Helldivers-2-Chat-Helper",
+      "stars": 0,
+      "forks": 0,
+      "owner": "MrGingerManBread",
+      "code": "```cpp\n; ============================================\n; Repository: MrGingerManBread/Helldivers-2-Chat-Helper\n; ============================================\n; URL: https://github.com/MrGingerManBread/Helldivers-2-Chat-Helper\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; Autohotkey v2 script that leverages keybd_event dllcalls to input text and html coding into Helldiver 2's chat box\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/MrGingerManBread/Helldivers-2-Chat-Helper.git\n;\n; Option 2: Download ZIP\n;   https://github.com/MrGingerManBread/Helldivers-2-Chat-Helper/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Helldivers-2-Chat-Helper>\n\n; Example initialization\nclass Helldivers2ChatHelperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Helldivers-2-Chat-Helper loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Helldivers2ChatHelperExample()\n```"
+    },
+    {
+      "id": "github-1480468358",
+      "title": "potplayer-hold-speed",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 脚本：在 PotPlayer 中按住方向右键(→)倍速播放，松开立即恢复原速，倍速可自定义（默认 2.0x）。Hold → to boost PotPlayer playback speed, release to restore.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T08:53:54Z",
+      "lastModified": "2026-12-02T08:54:08Z",
+      "source": "github",
+      "url": "https://github.com/testpaper007/potplayer-hold-speed",
+      "stars": 0,
+      "forks": 0,
+      "owner": "testpaper007",
+      "code": "```cpp\n; ============================================\n; Repository: testpaper007/potplayer-hold-speed\n; ============================================\n; URL: https://github.com/testpaper007/potplayer-hold-speed\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 脚本：在 PotPlayer 中按住方向右键(→)倍速播放，松开立即恢复原速，倍速可自定义（默认 2.0x）。Hold → to boost PotPlayer playback speed, release to restore.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/testpaper007/potplayer-hold-speed.git\n;\n; Option 2: Download ZIP\n;   https://github.com/testpaper007/potplayer-hold-speed/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <potplayer-hold-speed>\n\n; Example initialization\nclass PotplayerHoldSpeedExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"potplayer-hold-speed loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PotplayerHoldSpeedExample()\n```"
     }
   ]
 }
