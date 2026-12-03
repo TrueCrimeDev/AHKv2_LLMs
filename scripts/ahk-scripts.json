@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-03T12:10:55.220Z",
-  "totalScripts": 824,
+  "lastUpdated": "2026-12-03T18:08:19.614Z",
+  "totalScripts": 826,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -2671,13 +2671,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-02-11T10:06:59Z",
-      "lastModified": "2026-11-26T04:31:47Z",
+      "lastModified": "2026-12-03T16:13:38Z",
       "source": "github",
       "url": "https://github.com/CYoJkoY/CapsLock-",
-      "stars": 11,
+      "stars": 12,
       "forks": 0,
       "owner": "CYoJkoY",
-      "code": "```cpp\n; ============================================\n; Repository: CYoJkoY/CapsLock-\n; ============================================\n; URL: https://github.com/CYoJkoY/CapsLock-\n; Stars: 11 | Forks: 0\n; Last Updated: 11/26/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; A lightweight AutoHotkey v2 script to supercharge your CapsLock key. Includes navigation shortcuts, window management, transparency control, and auto-start management.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/CYoJkoY/CapsLock-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/CYoJkoY/CapsLock-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapsLock->\n\n; Example initialization\nclass CapslockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapsLock- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslockExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: CYoJkoY/CapsLock-\n; ============================================\n; URL: https://github.com/CYoJkoY/CapsLock-\n; Stars: 12 | Forks: 0\n; Last Updated: 12/3/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; A lightweight AutoHotkey v2 script to supercharge your CapsLock key. Includes navigation shortcuts, window management, transparency control, and auto-start management.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/CYoJkoY/CapsLock-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/CYoJkoY/CapsLock-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapsLock->\n\n; Example initialization\nclass CapslockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapsLock- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslockExample()\n```"
     },
     {
       "id": "github-1155505060",
@@ -16836,6 +16836,49 @@
       "forks": 0,
       "owner": "faridfadhl",
       "code": "```cpp\n; ============================================\n; Repository: faridfadhl/AutoCorrect-Translate-CS-\n; ============================================\n; URL: https://github.com/faridfadhl/AutoCorrect-Translate-CS-\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; Asisten desktop ringan berbasis AutoHotkey v2 & Google Gemini AI untuk koreksi EYD/KBBI, terjemahan bahasa daerah/internasional, dan balas chat Customer Service sesuai SOP.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/faridfadhl/AutoCorrect-Translate-CS-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/faridfadhl/AutoCorrect-Translate-CS-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AutoCorrect-Translate-CS->\n\n; Example initialization\nclass AutocorrectTranslateCsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AutoCorrect-Translate-CS- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutocorrectTranslateCsExample()\n```"
+    },
+    {
+      "id": "github-1482484372",
+      "title": "hebrew-fix",
+      "category": "GitHub Repository",
+      "description": "Typed in the wrong layout? Select and press Ctrl+Shift+Z to convert Hebrew<->English (Windows, AutoHotkey v2). Guide: https://avnerapps.com/guides/hebrew-fix",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T17:45:31Z",
+      "lastModified": "2026-12-03T17:45:42Z",
+      "source": "github",
+      "url": "https://github.com/avnerbd5/hebrew-fix",
+      "stars": 0,
+      "forks": 0,
+      "owner": "avnerbd5",
+      "code": "```cpp\n; ============================================\n; Repository: avnerbd5/hebrew-fix\n; ============================================\n; URL: https://github.com/avnerbd5/hebrew-fix\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; Typed in the wrong layout? Select and press Ctrl+Shift+Z to convert Hebrew<->English (Windows, AutoHotkey v2). Guide: https://avnerapps.com/guides/hebrew-fix\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/avnerbd5/hebrew-fix.git\n;\n; Option 2: Download ZIP\n;   https://github.com/avnerbd5/hebrew-fix/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hebrew-fix>\n\n; Example initialization\nclass HebrewFixExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hebrew-fix loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HebrewFixExample()\n```"
+    },
+    {
+      "id": "github-1482242760",
+      "title": "run-dialog-on-top",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v1 and v2 scripts that keep Explorer's Run dialog (Win+R) on top of always-on-top windows like Picture-in-Picture.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-script",
+        "autohotkey-v2",
+        "picture-in-picture",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T14:23:08Z",
+      "lastModified": "2026-12-03T14:25:50Z",
+      "source": "github",
+      "url": "https://github.com/skacurt/run-dialog-on-top",
+      "stars": 0,
+      "forks": 0,
+      "owner": "skacurt",
+      "code": "```cpp\n; ============================================\n; Repository: skacurt/run-dialog-on-top\n; ============================================\n; URL: https://github.com/skacurt/run-dialog-on-top\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v1 and v2 scripts that keep Explorer's Run dialog (Win+R) on top of always-on-top windows like Picture-in-Picture.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/skacurt/run-dialog-on-top.git\n;\n; Option 2: Download ZIP\n;   https://github.com/skacurt/run-dialog-on-top/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <run-dialog-on-top>\n\n; Example initialization\nclass RunDialogOnTopExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"run-dialog-on-top loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RunDialogOnTopExample()\n```"
     }
   ]
 }
