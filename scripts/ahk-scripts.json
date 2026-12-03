@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T18:09:06.793Z",
-  "totalScripts": 820,
+  "lastUpdated": "2026-12-03T00:20:34.326Z",
+  "totalScripts": 823,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16760,6 +16760,63 @@
       "forks": 0,
       "owner": "lililixxx1",
       "code": "```cpp\n; ============================================\n; Repository: lililixxx1/boss-key\n; ============================================\n; URL: https://github.com/lililixxx1/boss-key\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; BossKey 老板键（AutoHotkey v2）：一键隐藏/恢复窗口，托盘里选藏哪些、显示哪个\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/lililixxx1/boss-key.git\n;\n; Option 2: Download ZIP\n;   https://github.com/lililixxx1/boss-key/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <boss-key>\n\n; Example initialization\nclass BossKeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"boss-key loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BossKeyExample()\n```"
+    },
+    {
+      "id": "github-1481315741",
+      "title": "haulkey-download",
+      "category": "GitHub Repository",
+      "description": "Download Haulkey (AutoHotkey v2 hotkeys for Front)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T21:23:09Z",
+      "lastModified": "2026-12-02T21:23:20Z",
+      "source": "github",
+      "url": "https://github.com/VaknationOG/haulkey-download",
+      "stars": 0,
+      "forks": 0,
+      "owner": "VaknationOG",
+      "code": "```cpp\n; ============================================\n; Repository: VaknationOG/haulkey-download\n; ============================================\n; URL: https://github.com/VaknationOG/haulkey-download\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; Download Haulkey (AutoHotkey v2 hotkeys for Front)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/VaknationOG/haulkey-download.git\n;\n; Option 2: Download ZIP\n;   https://github.com/VaknationOG/haulkey-download/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <haulkey-download>\n\n; Example initialization\nclass HaulkeyDownloadExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"haulkey-download loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HaulkeyDownloadExample()\n```"
+    },
+    {
+      "id": "github-1481188380",
+      "title": "nvda_speak_trigger",
+      "category": "GitHub Repository",
+      "description": "A lightweight NVDA speech bridge for AutoHotkey v2. Create custom speech-based triggers directly in AHK.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T19:14:54Z",
+      "lastModified": "2026-12-02T19:15:08Z",
+      "source": "github",
+      "url": "https://github.com/eyesscube/nvda_speak_trigger",
+      "stars": 0,
+      "forks": 0,
+      "owner": "eyesscube",
+      "code": "```cpp\n; ============================================\n; Repository: eyesscube/nvda_speak_trigger\n; ============================================\n; URL: https://github.com/eyesscube/nvda_speak_trigger\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: Not specified\n;\n; Description:\n; A lightweight NVDA speech bridge for AutoHotkey v2. Create custom speech-based triggers directly in AHK.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/eyesscube/nvda_speak_trigger.git\n;\n; Option 2: Download ZIP\n;   https://github.com/eyesscube/nvda_speak_trigger/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <nvda_speak_trigger>\n\n; Example initialization\nclass NvdaSpeakTriggerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"nvda_speak_trigger loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := NvdaSpeakTriggerExample()\n```"
+    },
+    {
+      "id": "github-1481098356",
+      "title": "autohotkey-assert",
+      "category": "GitHub Repository",
+      "description": "Runtime type checks for AutoHotkey v2: AssertType(value?, \"Integer|unset\", \"name\") throws a TypeError if a value has none of the given      types. Same type syntax as @param {…} in doc comments.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-02T17:52:30Z",
+      "lastModified": "2026-12-02T18:15:12Z",
+      "source": "github",
+      "url": "https://github.com/Kumpewo/autohotkey-assert",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Kumpewo",
+      "code": "```cpp\n; ============================================\n; Repository: Kumpewo/autohotkey-assert\n; ============================================\n; URL: https://github.com/Kumpewo/autohotkey-assert\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: MIT License\n;\n; Description:\n; Runtime type checks for AutoHotkey v2: AssertType(value?, \"Integer|unset\", \"name\") throws a TypeError if a value has none of the given      types. Same type syntax as @param {…} in doc comments.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Kumpewo/autohotkey-assert.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Kumpewo/autohotkey-assert/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <autohotkey-assert>\n\n; Example initialization\nclass AutohotkeyAssertExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"autohotkey-assert loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyAssertExample()\n```"
     }
   ]
 }
