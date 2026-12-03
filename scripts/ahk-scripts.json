@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-03T06:13:01.731Z",
-  "totalScripts": 823,
+  "lastUpdated": "2026-12-03T12:10:55.220Z",
+  "totalScripts": 824,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16817,6 +16817,25 @@
       "forks": 0,
       "owner": "Kumpewo",
       "code": "```cpp\n; ============================================\n; Repository: Kumpewo/autohotkey-assert\n; ============================================\n; URL: https://github.com/Kumpewo/autohotkey-assert\n; Stars: 0 | Forks: 0\n; Last Updated: 12/2/2026\n; License: MIT License\n;\n; Description:\n; Runtime type checks for AutoHotkey v2: AssertType(value?, \"Integer|unset\", \"name\") throws a TypeError if a value has none of the given      types. Same type syntax as @param {…} in doc comments.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Kumpewo/autohotkey-assert.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Kumpewo/autohotkey-assert/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <autohotkey-assert>\n\n; Example initialization\nclass AutohotkeyAssertExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"autohotkey-assert loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyAssertExample()\n```"
+    },
+    {
+      "id": "github-1481857486",
+      "title": "AutoCorrect-Translate-CS-",
+      "category": "GitHub Repository",
+      "description": "Asisten desktop ringan berbasis AutoHotkey v2 & Google Gemini AI untuk koreksi EYD/KBBI, terjemahan bahasa daerah/internasional, dan balas chat Customer Service sesuai SOP.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T08:31:41Z",
+      "lastModified": "2026-12-03T08:33:19Z",
+      "source": "github",
+      "url": "https://github.com/faridfadhl/AutoCorrect-Translate-CS-",
+      "stars": 0,
+      "forks": 0,
+      "owner": "faridfadhl",
+      "code": "```cpp\n; ============================================\n; Repository: faridfadhl/AutoCorrect-Translate-CS-\n; ============================================\n; URL: https://github.com/faridfadhl/AutoCorrect-Translate-CS-\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; Asisten desktop ringan berbasis AutoHotkey v2 & Google Gemini AI untuk koreksi EYD/KBBI, terjemahan bahasa daerah/internasional, dan balas chat Customer Service sesuai SOP.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/faridfadhl/AutoCorrect-Translate-CS-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/faridfadhl/AutoCorrect-Translate-CS-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AutoCorrect-Translate-CS->\n\n; Example initialization\nclass AutocorrectTranslateCsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AutoCorrect-Translate-CS- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutocorrectTranslateCsExample()\n```"
     }
   ]
 }
