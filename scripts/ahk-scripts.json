@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T00:20:01.451Z",
-  "totalScripts": 829,
+  "lastUpdated": "2026-12-04T06:09:38.789Z",
+  "totalScripts": 830,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16942,6 +16942,31 @@
       "forks": 0,
       "owner": "killerwaz",
       "code": "```cpp\n; ============================================\n; Repository: killerwaz/monitor-control\n; ============================================\n; URL: https://github.com/killerwaz/monitor-control\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; Keyboard brightness hotkeys and a dark control panel for external monitors on Windows, over DDC/CI (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/killerwaz/monitor-control.git\n;\n; Option 2: Download ZIP\n;   https://github.com/killerwaz/monitor-control/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <monitor-control>\n\n; Example initialization\nclass MonitorControlExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"monitor-control loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MonitorControlExample()\n```"
+    },
+    {
+      "id": "github-1347983103",
+      "title": "zestcaps",
+      "category": "GitHub Repository",
+      "description": "在 Windows 上用 CapsLock 短按切中英、长按切大小写；附带应用启动器、剪贴板历史、截图 / OCR / 长截图。AutoHotkey v2，绿色免安装。",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "capslock",
+        "ime",
+        "launcher",
+        "ocr",
+        "productivity"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-08-27T02:25:14Z",
+      "lastModified": "2026-12-04T03:23:29Z",
+      "source": "github",
+      "url": "https://github.com/tt22yui/zestcaps",
+      "stars": 0,
+      "forks": 0,
+      "owner": "tt22yui",
+      "code": "```cpp\n; ============================================\n; Repository: tt22yui/zestcaps\n; ============================================\n; URL: https://github.com/tt22yui/zestcaps\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; 在 Windows 上用 CapsLock 短按切中英、长按切大小写；附带应用启动器、剪贴板历史、截图 / OCR / 长截图。AutoHotkey v2，绿色免安装。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tt22yui/zestcaps.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tt22yui/zestcaps/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <zestcaps>\n\n; Example initialization\nclass ZestcapsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"zestcaps loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ZestcapsExample()\n```"
     }
   ]
 }
