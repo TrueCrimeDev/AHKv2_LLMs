@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T06:09:38.789Z",
-  "totalScripts": 830,
+  "lastUpdated": "2026-12-04T12:08:24.375Z",
+  "totalScripts": 831,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16967,6 +16967,25 @@
       "forks": 0,
       "owner": "tt22yui",
       "code": "```cpp\n; ============================================\n; Repository: tt22yui/zestcaps\n; ============================================\n; URL: https://github.com/tt22yui/zestcaps\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; 在 Windows 上用 CapsLock 短按切中英、长按切大小写；附带应用启动器、剪贴板历史、截图 / OCR / 长截图。AutoHotkey v2，绿色免安装。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tt22yui/zestcaps.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tt22yui/zestcaps/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <zestcaps>\n\n; Example initialization\nclass ZestcapsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"zestcaps loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ZestcapsExample()\n```"
+    },
+    {
+      "id": "github-1483283961",
+      "title": "premiere-color-wheel",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script: mouse wheels drive Premiere 2027 Color Mode controls (made for Logitech MX Master)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-04T09:22:19Z",
+      "lastModified": "2026-12-04T09:22:30Z",
+      "source": "github",
+      "url": "https://github.com/theoutwardspiral/premiere-color-wheel",
+      "stars": 0,
+      "forks": 0,
+      "owner": "theoutwardspiral",
+      "code": "```cpp\n; ============================================\n; Repository: theoutwardspiral/premiere-color-wheel\n; ============================================\n; URL: https://github.com/theoutwardspiral/premiere-color-wheel\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script: mouse wheels drive Premiere 2027 Color Mode controls (made for Logitech MX Master)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/theoutwardspiral/premiere-color-wheel.git\n;\n; Option 2: Download ZIP\n;   https://github.com/theoutwardspiral/premiere-color-wheel/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <premiere-color-wheel>\n\n; Example initialization\nclass PremiereColorWheelExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"premiere-color-wheel loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PremiereColorWheelExample()\n```"
     }
   ]
 }
