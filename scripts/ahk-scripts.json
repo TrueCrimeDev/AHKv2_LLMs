@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T12:08:24.375Z",
+  "lastUpdated": "2026-12-04T18:06:55.154Z",
   "totalScripts": 831,
   "categories": [
     "GUI",
@@ -15598,13 +15598,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-21T11:43:28Z",
-      "lastModified": "2026-11-25T17:30:58Z",
+      "lastModified": "2026-12-04T17:53:12Z",
       "source": "github",
       "url": "https://github.com/singhramandeep/SnapDeck",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "owner": "singhramandeep",
-      "code": "```cpp\n; ============================================\n; Repository: singhramandeep/SnapDeck\n; ============================================\n; URL: https://github.com/singhramandeep/SnapDeck\n; Stars: 1 | Forks: 0\n; Last Updated: 11/25/2026\n; License: MIT License\n;\n; Description:\n; Hotkey-driven ShareX screenshot sessions → PowerPoint, PDF, Word or ZIP, with live notes. AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/singhramandeep/SnapDeck.git\n;\n; Option 2: Download ZIP\n;   https://github.com/singhramandeep/SnapDeck/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SnapDeck>\n\n; Example initialization\nclass SnapdeckExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SnapDeck loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SnapdeckExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: singhramandeep/SnapDeck\n; ============================================\n; URL: https://github.com/singhramandeep/SnapDeck\n; Stars: 2 | Forks: 0\n; Last Updated: 12/4/2026\n; License: MIT License\n;\n; Description:\n; Hotkey-driven ShareX screenshot sessions → PowerPoint, PDF, Word or ZIP, with live notes. AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/singhramandeep/SnapDeck.git\n;\n; Option 2: Download ZIP\n;   https://github.com/singhramandeep/SnapDeck/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SnapDeck>\n\n; Example initialization\nclass SnapdeckExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SnapDeck loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SnapdeckExample()\n```"
     },
     {
       "id": "github-1116692324",
@@ -16176,13 +16176,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-24T03:04:58Z",
-      "lastModified": "2026-11-30T05:24:44Z",
+      "lastModified": "2026-12-04T13:08:34Z",
       "source": "github",
       "url": "https://github.com/tototofu123/openhere",
       "stars": 0,
       "forks": 0,
       "owner": "tototofu123",
-      "code": "```cpp\n; ============================================\n; Repository: tototofu123/openhere\n; ============================================\n; URL: https://github.com/tototofu123/openhere\n; Stars: 0 | Forks: 0\n; Last Updated: 11/30/2026\n; License: MIT License\n;\n; Description:\n; Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tototofu123/openhere.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tototofu123/openhere/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <openhere>\n\n; Example initialization\nclass OpenhereExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"openhere loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenhereExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: tototofu123/openhere\n; ============================================\n; URL: https://github.com/tototofu123/openhere\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: MIT License\n;\n; Description:\n; Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tototofu123/openhere.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tototofu123/openhere/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <openhere>\n\n; Example initialization\nclass OpenhereExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"openhere loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenhereExample()\n```"
     },
     {
       "id": "github-1475236079",
