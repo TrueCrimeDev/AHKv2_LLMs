@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-03T18:08:19.614Z",
-  "totalScripts": 826,
+  "lastUpdated": "2026-12-04T00:20:01.451Z",
+  "totalScripts": 829,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16879,6 +16879,69 @@
       "forks": 0,
       "owner": "skacurt",
       "code": "```cpp\n; ============================================\n; Repository: skacurt/run-dialog-on-top\n; ============================================\n; URL: https://github.com/skacurt/run-dialog-on-top\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v1 and v2 scripts that keep Explorer's Run dialog (Win+R) on top of always-on-top windows like Picture-in-Picture.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/skacurt/run-dialog-on-top.git\n;\n; Option 2: Download ZIP\n;   https://github.com/skacurt/run-dialog-on-top/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <run-dialog-on-top>\n\n; Example initialization\nclass RunDialogOnTopExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"run-dialog-on-top loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RunDialogOnTopExample()\n```"
+    },
+    {
+      "id": "github-1482762873",
+      "title": "PyramidHelper",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 macro with UI for How They Build the Pyramids: key rhythm modes, click-hold sequences and timing-bar auto click",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T22:42:12Z",
+      "lastModified": "2026-12-03T22:42:28Z",
+      "source": "github",
+      "url": "https://github.com/svn-josh/PyramidHelper",
+      "stars": 0,
+      "forks": 0,
+      "owner": "svn-josh",
+      "code": "```cpp\n; ============================================\n; Repository: svn-josh/PyramidHelper\n; ============================================\n; URL: https://github.com/svn-josh/PyramidHelper\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 macro with UI for How They Build the Pyramids: key rhythm modes, click-hold sequences and timing-bar auto click\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/svn-josh/PyramidHelper.git\n;\n; Option 2: Download ZIP\n;   https://github.com/svn-josh/PyramidHelper/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <PyramidHelper>\n\n; Example initialization\nclass PyramidhelperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"PyramidHelper loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PyramidhelperExample()\n```"
+    },
+    {
+      "id": "github-1482705887",
+      "title": "rechtschreibung",
+      "category": "GitHub Repository",
+      "description": "Markierten Text per Tastenkombination nach Schweizer Rechtschreibung korrigieren (Windows, AutoHotkey v2, Claude / LanguageTool)",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "claude",
+        "languagetool",
+        "rechtschreibung",
+        "spellcheck",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T21:31:02Z",
+      "lastModified": "2026-12-03T21:31:28Z",
+      "source": "github",
+      "url": "https://github.com/saaeeem/rechtschreibung",
+      "stars": 0,
+      "forks": 0,
+      "owner": "saaeeem",
+      "code": "```cpp\n; ============================================\n; Repository: saaeeem/rechtschreibung\n; ============================================\n; URL: https://github.com/saaeeem/rechtschreibung\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; Markierten Text per Tastenkombination nach Schweizer Rechtschreibung korrigieren (Windows, AutoHotkey v2, Claude / LanguageTool)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/saaeeem/rechtschreibung.git\n;\n; Option 2: Download ZIP\n;   https://github.com/saaeeem/rechtschreibung/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <rechtschreibung>\n\n; Example initialization\nclass RechtschreibungExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"rechtschreibung loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RechtschreibungExample()\n```"
+    },
+    {
+      "id": "github-1482512311",
+      "title": "monitor-control",
+      "category": "GitHub Repository",
+      "description": "Keyboard brightness hotkeys and a dark control panel for external monitors on Windows, over DDC/CI (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T18:11:18Z",
+      "lastModified": "2026-12-03T19:33:10Z",
+      "source": "github",
+      "url": "https://github.com/killerwaz/monitor-control",
+      "stars": 0,
+      "forks": 0,
+      "owner": "killerwaz",
+      "code": "```cpp\n; ============================================\n; Repository: killerwaz/monitor-control\n; ============================================\n; URL: https://github.com/killerwaz/monitor-control\n; Stars: 0 | Forks: 0\n; Last Updated: 12/3/2026\n; License: MIT License\n;\n; Description:\n; Keyboard brightness hotkeys and a dark control panel for external monitors on Windows, over DDC/CI (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/killerwaz/monitor-control.git\n;\n; Option 2: Download ZIP\n;   https://github.com/killerwaz/monitor-control/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <monitor-control>\n\n; Example initialization\nclass MonitorControlExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"monitor-control loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MonitorControlExample()\n```"
     }
   ]
 }
