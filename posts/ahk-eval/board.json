@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "tasks": 36,
  "cases": 181,
  "cat_totals": {
@@ -309,6 +309,33 @@
    "rank": 11
   },
   {
+   "stem": "Ergo_1-0",
+   "display": "Amazon Ergo 1.0",
+   "provider": "Amazon",
+   "solved": 35,
+   "cases": 180,
+   "case_tot": 181,
+   "parse_fail": 0,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 6,
+    "data": 6,
+    "datetime": 6,
+    "numbers": 6,
+    "regex": 5,
+    "strings": 6
+   },
+   "tiers": {
+    "easy": 12,
+    "hard": 11,
+    "mid": 12
+   },
+   "price_out": 3.0,
+   "rank": 12
+  },
+  {
    "stem": "Gemini_3-8_Flash",
    "display": "Gemini 3.8 Flash",
    "provider": "Google",
@@ -333,7 +360,7 @@
     "mid": 12
    },
    "price_out": 3.75,
-   "rank": 12
+   "rank": 13
   },
   {
    "stem": "Gemini_4_Argon",
@@ -360,7 +387,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 13
+   "rank": 14
   },
   {
    "stem": "DeepSeek_V4-1_Flash_1017",
@@ -387,7 +414,7 @@
     "mid": 12
    },
    "price_out": 0.6,
-   "rank": 14
+   "rank": 15
   },
   {
    "stem": "Particle_1",
@@ -414,7 +441,7 @@
     "mid": 12
    },
    "price_out": 0.5,
-   "rank": 15
+   "rank": 16
   },
   {
    "stem": "GPT-5-6_Sol_Pro",
@@ -441,7 +468,7 @@
     "mid": 12
    },
    "price_out": 30.0,
-   "rank": 16
+   "rank": 17
   },
   {
    "stem": "GPT-5-5",
@@ -468,7 +495,7 @@
     "mid": 12
    },
    "price_out": 30.0,
-   "rank": 17
+   "rank": 18
   },
   {
    "stem": "Grok_4-6",
@@ -495,7 +522,7 @@
     "mid": 12
    },
    "price_out": 6.0,
-   "rank": 18
+   "rank": 19
   },
   {
    "stem": "Nex_N2-6",
@@ -522,7 +549,7 @@
     "mid": 12
    },
    "price_out": 0.4,
-   "rank": 19
+   "rank": 20
   },
   {
    "stem": "Sonnet_5-5",
@@ -549,7 +576,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 20
+   "rank": 21
   },
   {
    "stem": "GPT-5-6_Sol",
@@ -576,7 +603,7 @@
     "mid": 12
    },
    "price_out": 30.0,
-   "rank": 21
+   "rank": 22
   },
   {
    "stem": "GPT-5-6_Luna_Pro",
@@ -603,7 +630,7 @@
     "mid": 11
    },
    "price_out": 6.0,
-   "rank": 22
+   "rank": 23
   },
   {
    "stem": "Inkling_2_Small",
@@ -630,7 +657,7 @@
     "mid": 11
    },
    "price_out": 1.0,
-   "rank": 23
+   "rank": 24
   },
   {
    "stem": "GPT-6_Sol",
@@ -657,7 +684,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 24
+   "rank": 25
   },
   {
    "stem": "GPT-6_Luna",
@@ -684,7 +711,7 @@
     "mid": 11
    },
    "price_out": 0.5,
-   "rank": 25
+   "rank": 26
   },
   {
    "stem": "GPT-6_Luna_Pro",
@@ -711,7 +738,7 @@
     "mid": 12
    },
    "price_out": null,
-   "rank": 26
+   "rank": 27
   },
   {
    "stem": "Claude_Fable_5",
@@ -738,7 +765,7 @@
     "mid": 11
    },
    "price_out": 50.0,
-   "rank": 27
+   "rank": 28
   },
   {
    "stem": "Qwen_4_Max",
@@ -765,7 +792,7 @@
     "mid": 12
    },
    "price_out": 4.275,
-   "rank": 28
+   "rank": 29
   },
   {
    "stem": "DeepSeek_V4-1_Flash",
@@ -792,7 +819,7 @@
     "mid": 11
    },
    "price_out": 0.89,
-   "rank": 29
+   "rank": 30
   },
   {
    "stem": "Kimi_K3",
@@ -819,7 +846,7 @@
     "mid": 11
    },
    "price_out": 15.0,
-   "rank": 30
+   "rank": 31
   },
   {
    "stem": "Muse_Ember",
@@ -846,7 +873,7 @@
     "mid": 11
    },
    "price_out": 0.5,
-   "rank": 31
+   "rank": 32
   },
   {
    "stem": "Gemini_3-7_Flash",
@@ -873,7 +900,7 @@
     "mid": 11
    },
    "price_out": 1.875,
-   "rank": 32
+   "rank": 33
   },
   {
    "stem": "GPT-5-6_Luna",
@@ -900,7 +927,7 @@
     "mid": 11
    },
    "price_out": 6.0,
-   "rank": 33
+   "rank": 34
   },
   {
    "stem": "Muse_Wonder",
@@ -927,7 +954,7 @@
     "mid": 12
    },
    "price_out": 20.0,
-   "rank": 34
+   "rank": 35
   },
   {
    "stem": "Ox_Alpha",
@@ -954,7 +981,7 @@
     "mid": 12
    },
    "price_out": 0,
-   "rank": 35
+   "rank": 36
   },
   {
    "stem": "Opus_5-5",
@@ -981,7 +1008,7 @@
     "mid": 10
    },
    "price_out": 20.0,
-   "rank": 36
+   "rank": 37
   },
   {
    "stem": "MiMo_V2-6_Pro",
@@ -1008,7 +1035,7 @@
     "mid": 11
    },
    "price_out": 0.87,
-   "rank": 37
+   "rank": 38
   },
   {
    "stem": "Gemini_3-6_Flash",
@@ -1035,7 +1062,7 @@
     "mid": 11
    },
    "price_out": 7.5,
-   "rank": 38
+   "rank": 39
   },
   {
    "stem": "Qwen_3-8_Max_Prime",
@@ -1062,7 +1089,7 @@
     "mid": 11
    },
    "price_out": 12.0,
-   "rank": 39
+   "rank": 40
   },
   {
    "stem": "Beam_1-0",
@@ -1089,7 +1116,7 @@
     "mid": 10
    },
    "price_out": 1.0,
-   "rank": 40
+   "rank": 41
   },
   {
    "stem": "GPT-5-6_Terra",
@@ -1116,7 +1143,7 @@
     "mid": 10
    },
    "price_out": 15.0,
-   "rank": 41
+   "rank": 42
   },
   {
    "stem": "Haiku_5-5",
@@ -1143,7 +1170,34 @@
     "mid": 11
    },
    "price_out": 0.5,
-   "rank": 42
+   "rank": 43
+  },
+  {
+   "stem": "GLM-5-4",
+   "display": "GLM-5.4",
+   "provider": "Zhipu AI",
+   "solved": 32,
+   "cases": 161,
+   "case_tot": 181,
+   "parse_fail": 0,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 5,
+    "data": 5,
+    "datetime": 5,
+    "numbers": 6,
+    "regex": 6,
+    "strings": 5
+   },
+   "tiers": {
+    "easy": 10,
+    "hard": 10,
+    "mid": 12
+   },
+   "price_out": 4.4,
+   "rank": 44
   },
   {
    "stem": "Gemini_3-1_Pro",
@@ -1170,7 +1224,7 @@
     "mid": 11
    },
    "price_out": 12.0,
-   "rank": 43
+   "rank": 45
   },
   {
    "stem": "GPT-5-6_Terra_Pro",
@@ -1197,7 +1251,7 @@
     "mid": 12
    },
    "price_out": 15.0,
-   "rank": 44
+   "rank": 46
   },
   {
    "stem": "Grok_4-7",
@@ -1224,7 +1278,7 @@
     "mid": 10
    },
    "price_out": 6.0,
-   "rank": 45
+   "rank": 47
   },
   {
    "stem": "Claude_Fable_5-1",
@@ -1251,7 +1305,7 @@
     "mid": 9
    },
    "price_out": 50.0,
-   "rank": 46
+   "rank": 48
   },
   {
    "stem": "GLM-5-3_FlashX",
@@ -1278,7 +1332,7 @@
     "mid": 12
    },
    "price_out": 1.25,
-   "rank": 47
+   "rank": 49
   },
   {
    "stem": "Grok_4-5",
@@ -1305,7 +1359,7 @@
     "mid": 10
    },
    "price_out": 6.0,
-   "rank": 48
+   "rank": 50
   },
   {
    "stem": "Kimi_K2-6",
@@ -1332,7 +1386,7 @@
     "mid": 11
    },
    "price_out": 4.0,
-   "rank": 49
+   "rank": 51
   },
   {
    "stem": "DeepSeek_V4_Pro_0813",
@@ -1359,7 +1413,34 @@
     "mid": 12
    },
    "price_out": 0.87,
-   "rank": 50
+   "rank": 52
+  },
+  {
+   "stem": "MiniMax_M4",
+   "display": "MiniMax M4",
+   "provider": "MiniMax",
+   "solved": 30,
+   "cases": 153,
+   "case_tot": 181,
+   "parse_fail": 0,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 5,
+    "data": 4,
+    "datetime": 5,
+    "numbers": 5,
+    "regex": 6,
+    "strings": 5
+   },
+   "tiers": {
+    "easy": 10,
+    "hard": 10,
+    "mid": 10
+   },
+   "price_out": 3.1,
+   "rank": 53
   },
   {
    "stem": "Muse_Spark_1-1",
@@ -1386,7 +1467,7 @@
     "mid": 10
    },
    "price_out": 4.25,
-   "rank": 51
+   "rank": 54
   },
   {
    "stem": "Opus_4-8",
@@ -1413,7 +1494,7 @@
     "mid": 11
    },
    "price_out": 25.0,
-   "rank": 52
+   "rank": 55
   },
   {
    "stem": "ERNIE_5-5_Flash_Free",
@@ -1440,7 +1521,7 @@
     "mid": 12
    },
    "price_out": 0,
-   "rank": 53
+   "rank": 56
   },
   {
    "stem": "Grok_4-3",
@@ -1467,7 +1548,7 @@
     "mid": 10
    },
    "price_out": 2.5,
-   "rank": 54
+   "rank": 57
   },
   {
    "stem": "Grok_Latest",
@@ -1494,7 +1575,34 @@
     "mid": 9
    },
    "price_out": 6.0,
-   "rank": 55
+   "rank": 58
+  },
+  {
+   "stem": "MiMo_V2-6_Flash_MOPD",
+   "display": "MiMo-V2.6-Flash-MOPD",
+   "provider": "Xiaomi",
+   "solved": 27,
+   "cases": 146,
+   "case_tot": 181,
+   "parse_fail": 0,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 4,
+    "data": 4,
+    "datetime": 3,
+    "numbers": 6,
+    "regex": 6,
+    "strings": 4
+   },
+   "tiers": {
+    "easy": 11,
+    "hard": 7,
+    "mid": 9
+   },
+   "price_out": 0.5,
+   "rank": 59
   },
   {
    "stem": "Aion_3-0",
@@ -1521,7 +1629,7 @@
     "mid": 11
    },
    "price_out": 6.0,
-   "rank": 56
+   "rank": 60
   },
   {
    "stem": "Hy4_Flash",
@@ -1548,7 +1656,7 @@
     "mid": 10
    },
    "price_out": 0.14,
-   "rank": 57
+   "rank": 61
   },
   {
    "stem": "Aion_3-5_Mini",
@@ -1575,7 +1683,7 @@
     "mid": 11
    },
    "price_out": 1.4,
-   "rank": 58
+   "rank": 62
   },
   {
    "stem": "Ling_3-1_Flash",
@@ -1602,7 +1710,7 @@
     "mid": 10
    },
    "price_out": 0.18,
-   "rank": 59
+   "rank": 63
   },
   {
    "stem": "MiniMax_M3",
@@ -1629,7 +1737,7 @@
     "mid": 9
    },
    "price_out": 1.2,
-   "rank": 60
+   "rank": 64
   },
   {
    "stem": "Sonnet_4-6",
@@ -1656,7 +1764,7 @@
     "mid": 9
    },
    "price_out": 15.0,
-   "rank": 61
+   "rank": 65
   },
   {
    "stem": "GLM-5",
@@ -1683,7 +1791,7 @@
     "mid": 7
    },
    "price_out": 1.92,
-   "rank": 62
+   "rank": 66
   },
   {
    "stem": "GLM-5-2",
@@ -1710,7 +1818,7 @@
     "mid": 7
    },
    "price_out": 3.0,
-   "rank": 63
+   "rank": 67
   },
   {
    "stem": "Qwen_4_35B_A3B",
@@ -1737,7 +1845,34 @@
     "mid": 10
    },
    "price_out": 0.36,
-   "rank": 64
+   "rank": 68
+  },
+  {
+   "stem": "Step_5",
+   "display": "Step 5",
+   "provider": "StepFun",
+   "solved": 24,
+   "cases": 123,
+   "case_tot": 181,
+   "parse_fail": 1,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 4,
+    "data": 3,
+    "datetime": 3,
+    "numbers": 6,
+    "regex": 5,
+    "strings": 3
+   },
+   "tiers": {
+    "easy": 9,
+    "hard": 6,
+    "mid": 9
+   },
+   "price_out": 2.7,
+   "rank": 69
   },
   {
    "stem": "GLM-5-3_Prime",
@@ -1764,7 +1899,7 @@
     "mid": 10
    },
    "price_out": 8.8,
-   "rank": 65
+   "rank": 70
   },
   {
    "stem": "MiMo_V2-6_Flash",
@@ -1791,7 +1926,7 @@
     "mid": 10
    },
    "price_out": 0.28,
-   "rank": 66
+   "rank": 71
   },
   {
    "stem": "Aion_3-0_Mini",
@@ -1818,7 +1953,7 @@
     "mid": 7
    },
    "price_out": 1.4,
-   "rank": 67
+   "rank": 72
   },
   {
    "stem": "GPT-5-1",
@@ -1845,7 +1980,7 @@
     "mid": 9
    },
    "price_out": 10.0,
-   "rank": 68
+   "rank": 73
   },
   {
    "stem": "Inkling",
@@ -1872,7 +2007,7 @@
     "mid": 9
    },
    "price_out": 4.05,
-   "rank": 69
+   "rank": 74
   },
   {
    "stem": "Hy3_Free",
@@ -1899,7 +2034,7 @@
     "mid": 9
    },
    "price_out": 0,
-   "rank": 70
+   "rank": 75
   },
   {
    "stem": "DeepSeek_V4_Pro",
@@ -1926,7 +2061,7 @@
     "mid": 9
    },
    "price_out": 0.87,
-   "rank": 71
+   "rank": 76
   },
   {
    "stem": "Gemini_3-5_Flash_Lite",
@@ -1953,7 +2088,7 @@
     "mid": 8
    },
    "price_out": 2.5,
-   "rank": 72
+   "rank": 77
   },
   {
    "stem": "Auto_Router",
@@ -1980,7 +2115,7 @@
     "mid": 5
    },
    "price_out": null,
-   "rank": 73
+   "rank": 78
   },
   {
    "stem": "Hy3",
@@ -2007,7 +2142,7 @@
     "mid": 7
    },
    "price_out": 0.58,
-   "rank": 74
+   "rank": 79
   },
   {
    "stem": "LongCat_2-0",
@@ -2034,7 +2169,7 @@
     "mid": 6
    },
    "price_out": 1.2,
-   "rank": 75
+   "rank": 80
   },
   {
    "stem": "Mistral_Large_4",
@@ -2061,7 +2196,7 @@
     "mid": 6
    },
    "price_out": 2.09,
-   "rank": 76
+   "rank": 81
   },
   {
    "stem": "Midm_K_3-0_Pro",
@@ -2088,7 +2223,34 @@
     "mid": 7
    },
    "price_out": 0.8,
-   "rank": 77
+   "rank": 82
+  },
+  {
+   "stem": "Solar_Mini_4-5",
+   "display": "Solar Mini 4.5",
+   "provider": "Upstage",
+   "solved": 17,
+   "cases": 96,
+   "case_tot": 181,
+   "parse_fail": 7,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 3,
+    "data": 2,
+    "datetime": 1,
+    "numbers": 5,
+    "regex": 2,
+    "strings": 4
+   },
+   "tiers": {
+    "easy": 8,
+    "hard": 3,
+    "mid": 6
+   },
+   "price_out": 0.04,
+   "rank": 83
   },
   {
    "stem": "Nex_N2-5_Pro",
@@ -2115,7 +2277,34 @@
     "mid": 5
    },
    "price_out": 0.25,
-   "rank": 78
+   "rank": 84
+  },
+  {
+   "stem": "LingSante_3-1_Air_VL",
+   "display": "LingSante 3.1 Air VL",
+   "provider": "inclusionAI",
+   "solved": 16,
+   "cases": 88,
+   "case_tot": 181,
+   "parse_fail": 8,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 2,
+    "data": 3,
+    "datetime": 2,
+    "numbers": 4,
+    "regex": 3,
+    "strings": 2
+   },
+   "tiers": {
+    "easy": 11,
+    "hard": 1,
+    "mid": 4
+   },
+   "price_out": 0.18,
+   "rank": 85
   },
   {
    "stem": "Qwen3_Coder",
@@ -2142,7 +2331,7 @@
     "mid": 5
    },
    "price_out": 1.8,
-   "rank": 79
+   "rank": 86
   },
   {
    "stem": "Qwen_3-8_Omni_Flash",
@@ -2169,7 +2358,7 @@
     "mid": 5
    },
    "price_out": 0.47,
-   "rank": 80
+   "rank": 87
   },
   {
    "stem": "Nex_N2-5_Mini",
@@ -2196,7 +2385,7 @@
     "mid": 5
    },
    "price_out": 0.1,
-   "rank": 81
+   "rank": 88
   },
   {
    "stem": "MiniMax_M3-1_Flash",
@@ -2223,7 +2412,7 @@
     "mid": 5
    },
    "price_out": 0.3,
-   "rank": 82
+   "rank": 89
   },
   {
    "stem": "Inkling_2_Mini",
@@ -2250,7 +2439,7 @@
     "mid": 3
    },
    "price_out": 0.3,
-   "rank": 83
+   "rank": 90
   },
   {
    "stem": "Ripple_65B",
@@ -2277,7 +2466,7 @@
     "mid": 4
    },
    "price_out": 0.3,
-   "rank": 84
+   "rank": 91
   },
   {
    "stem": "DaisyRose_27B",
@@ -2304,7 +2493,7 @@
     "mid": 5
    },
    "price_out": 1.88,
-   "rank": 85
+   "rank": 92
   },
   {
    "stem": "Nemotron_3-5_Super_VL",
@@ -2331,7 +2520,34 @@
     "mid": 3
    },
    "price_out": 0.47,
-   "rank": 86
+   "rank": 93
+  },
+  {
+   "stem": "Solar_Pro_4_Contributor",
+   "display": "Solar Pro 4 Contributor",
+   "provider": "Upstage",
+   "solved": 12,
+   "cases": 75,
+   "case_tot": 181,
+   "parse_fail": 8,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 2,
+    "data": 2,
+    "datetime": 1,
+    "numbers": 2,
+    "regex": 3,
+    "strings": 2
+   },
+   "tiers": {
+    "easy": 8,
+    "hard": 2,
+    "mid": 2
+   },
+   "price_out": 0.36,
+   "rank": 94
   },
   {
    "stem": "Flint_1-0_Free",
@@ -2358,7 +2574,7 @@
     "mid": 5
    },
    "price_out": 0,
-   "rank": 87
+   "rank": 95
   },
   {
    "stem": "Mistral_Large_3",
@@ -2385,7 +2601,7 @@
     "mid": 2
    },
    "price_out": 1.5,
-   "rank": 88
+   "rank": 96
   },
   {
    "stem": "Solar_Mini_4",
@@ -2412,7 +2628,7 @@
     "mid": 4
    },
    "price_out": 0.2,
-   "rank": 89
+   "rank": 97
   },
   {
    "stem": "Laguna_XS_2-1_Free",
@@ -2439,7 +2655,7 @@
     "mid": 2
    },
    "price_out": 0,
-   "rank": 90
+   "rank": 98
   },
   {
    "stem": "Laguna_XS_2-1",
@@ -2466,7 +2682,7 @@
     "mid": 2
    },
    "price_out": 0.12,
-   "rank": 91
+   "rank": 99
   },
   {
    "stem": "Command_A_Plus",
@@ -2493,7 +2709,7 @@
     "mid": 1
    },
    "price_out": 1.5,
-   "rank": 92
+   "rank": 100
   },
   {
    "stem": "Motif_3",
@@ -2520,7 +2736,7 @@
     "mid": 0
    },
    "price_out": 1.2,
-   "rank": 93
+   "rank": 101
   },
   {
    "stem": "Bonsai_2_27B",
@@ -2547,7 +2763,61 @@
     "mid": 2
    },
    "price_out": 0.5,
-   "rank": 94
+   "rank": 102
+  },
+  {
+   "stem": "Flint_1-1_Free",
+   "display": "Flint 1.1 (free)",
+   "provider": "Recursive",
+   "solved": 3,
+   "cases": 16,
+   "case_tot": 181,
+   "parse_fail": 17,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 0,
+    "data": 0,
+    "datetime": 0,
+    "numbers": 0,
+    "regex": 3,
+    "strings": 0
+   },
+   "tiers": {
+    "easy": 2,
+    "hard": 1,
+    "mid": 0
+   },
+   "price_out": 0,
+   "rank": 103
+  },
+  {
+   "stem": "Ling_3-2_Air",
+   "display": "Ling 3.2 Air",
+   "provider": "inclusionAI",
+   "solved": 3,
+   "cases": 15,
+   "case_tot": 181,
+   "parse_fail": 24,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 0,
+    "data": 1,
+    "datetime": 0,
+    "numbers": 1,
+    "regex": 1,
+    "strings": 0
+   },
+   "tiers": {
+    "easy": 3,
+    "hard": 0,
+    "mid": 0
+   },
+   "price_out": 1.0,
+   "rank": 104
   },
   {
    "stem": "LFM_2-5_24B",
@@ -2574,7 +2844,7 @@
     "mid": 0
    },
    "price_out": 0.7,
-   "rank": 95
+   "rank": 105
   },
   {
    "stem": "Bonsai_2_9B",
@@ -2601,7 +2871,7 @@
     "mid": 0
    },
    "price_out": 0.13,
-   "rank": 96
+   "rank": 106
   },
   {
    "stem": "LFM_3_1-7B",
@@ -2628,7 +2898,7 @@
     "mid": 0
    },
    "price_out": 0.2,
-   "rank": 97
+   "rank": 107
   }
  ]
 }
