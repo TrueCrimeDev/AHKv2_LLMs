@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-05T00:14:31.120Z",
-  "totalScripts": 832,
+  "lastUpdated": "2026-12-05T06:09:06.845Z",
+  "totalScripts": 833,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17005,6 +17005,25 @@
       "forks": 0,
       "owner": "kasemsakp",
       "code": "```cpp\n; ============================================\n; Repository: kasemsakp/pixel-auto-clicker\n; ============================================\n; URL: https://github.com/kasemsakp/pixel-auto-clicker\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 tool that watches screen pixels and clicks when their color changes\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kasemsakp/pixel-auto-clicker.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kasemsakp/pixel-auto-clicker/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <pixel-auto-clicker>\n\n; Example initialization\nclass PixelAutoClickerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"pixel-auto-clicker loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PixelAutoClickerExample()\n```"
+    },
+    {
+      "id": "github-1484188403",
+      "title": "dsh-web-tray",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 托盘壳：把 dsh web 作为后台隐藏进程常驻托管——托盘控制、看门狗自动拉起、崩溃熔断、开机自启、一键更新",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-05T01:32:10Z",
+      "lastModified": "2026-12-05T01:36:45Z",
+      "source": "github",
+      "url": "https://github.com/lililixxx1/dsh-web-tray",
+      "stars": 0,
+      "forks": 0,
+      "owner": "lililixxx1",
+      "code": "```cpp\n; ============================================\n; Repository: lililixxx1/dsh-web-tray\n; ============================================\n; URL: https://github.com/lililixxx1/dsh-web-tray\n; Stars: 0 | Forks: 0\n; Last Updated: 12/5/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 托盘壳：把 dsh web 作为后台隐藏进程常驻托管——托盘控制、看门狗自动拉起、崩溃熔断、开机自启、一键更新\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/lililixxx1/dsh-web-tray.git\n;\n; Option 2: Download ZIP\n;   https://github.com/lililixxx1/dsh-web-tray/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <dsh-web-tray>\n\n; Example initialization\nclass DshWebTrayExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"dsh-web-tray loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DshWebTrayExample()\n```"
     }
   ]
 }
