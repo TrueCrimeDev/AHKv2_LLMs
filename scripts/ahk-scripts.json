@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T18:06:55.154Z",
-  "totalScripts": 831,
+  "lastUpdated": "2026-12-05T00:14:31.120Z",
+  "totalScripts": 832,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16986,6 +16986,25 @@
       "forks": 0,
       "owner": "theoutwardspiral",
       "code": "```cpp\n; ============================================\n; Repository: theoutwardspiral/premiere-color-wheel\n; ============================================\n; URL: https://github.com/theoutwardspiral/premiere-color-wheel\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script: mouse wheels drive Premiere 2027 Color Mode controls (made for Logitech MX Master)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/theoutwardspiral/premiere-color-wheel.git\n;\n; Option 2: Download ZIP\n;   https://github.com/theoutwardspiral/premiere-color-wheel/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <premiere-color-wheel>\n\n; Example initialization\nclass PremiereColorWheelExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"premiere-color-wheel loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PremiereColorWheelExample()\n```"
+    },
+    {
+      "id": "github-1483979343",
+      "title": "pixel-auto-clicker",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 tool that watches screen pixels and clicks when their color changes",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-04T20:27:22Z",
+      "lastModified": "2026-12-04T20:27:32Z",
+      "source": "github",
+      "url": "https://github.com/kasemsakp/pixel-auto-clicker",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kasemsakp",
+      "code": "```cpp\n; ============================================\n; Repository: kasemsakp/pixel-auto-clicker\n; ============================================\n; URL: https://github.com/kasemsakp/pixel-auto-clicker\n; Stars: 0 | Forks: 0\n; Last Updated: 12/4/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 tool that watches screen pixels and clicks when their color changes\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kasemsakp/pixel-auto-clicker.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kasemsakp/pixel-auto-clicker/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <pixel-auto-clicker>\n\n; Example initialization\nclass PixelAutoClickerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"pixel-auto-clicker loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PixelAutoClickerExample()\n```"
     }
   ]
 }
