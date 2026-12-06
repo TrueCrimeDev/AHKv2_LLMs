@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T06:08:56.371Z",
+  "lastUpdated": "2026-12-06T12:07:05.028Z",
   "totalScripts": 837,
   "categories": [
     "GUI",
@@ -14185,13 +14185,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-04T13:04:07Z",
-      "lastModified": "2026-11-04T13:56:19Z",
+      "lastModified": "2026-12-06T11:51:38Z",
       "source": "github",
       "url": "https://github.com/pitruline/MouseMacros_A_4",
       "stars": 0,
       "forks": 0,
       "owner": "pitruline",
-      "code": "```cpp\n; ============================================\n; Repository: pitruline/MouseMacros_A_4\n; ============================================\n; URL: https://github.com/pitruline/MouseMacros_A_4\n; Stars: 0 | Forks: 0\n; Last Updated: 11/4/2026\n; License: MIT License\n;\n; Description:\n; Windows key/mouse remapper and macro engine in AutoHotkey v2: per-app profiles, mouse gestures, layers, image/OCR macros. One plain-text config.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/pitruline/MouseMacros_A_4.git\n;\n; Option 2: Download ZIP\n;   https://github.com/pitruline/MouseMacros_A_4/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MouseMacros_A_4>\n\n; Example initialization\nclass MousemacrosA4Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MouseMacros_A_4 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MousemacrosA4Example()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: pitruline/MouseMacros_A_4\n; ============================================\n; URL: https://github.com/pitruline/MouseMacros_A_4\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: MIT License\n;\n; Description:\n; Windows key/mouse remapper and macro engine in AutoHotkey v2: per-app profiles, mouse gestures, layers, image/OCR macros. One plain-text config.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/pitruline/MouseMacros_A_4.git\n;\n; Option 2: Download ZIP\n;   https://github.com/pitruline/MouseMacros_A_4/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MouseMacros_A_4>\n\n; Example initialization\nclass MousemacrosA4Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MouseMacros_A_4 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MousemacrosA4Example()\n```"
     },
     {
       "id": "github-1446486038",
