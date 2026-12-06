@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T12:07:05.028Z",
-  "totalScripts": 837,
+  "lastUpdated": "2026-12-06T18:06:21.081Z",
+  "totalScripts": 842,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17100,6 +17100,113 @@
       "forks": 0,
       "owner": "yoshiyuxuan",
       "code": "```cpp\n; ============================================\n; Repository: yoshiyuxuan/ASTD-AutoBattle-Macro\n; ============================================\n; URL: https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: Not specified\n;\n; Description:\n; Windows AutoHotkey v2 macro for Auto Battle in Roblox All Star Tower Defense.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ASTD-AutoBattle-Macro>\n\n; Example initialization\nclass AstdAutobattleMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ASTD-AutoBattle-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AstdAutobattleMacroExample()\n```"
+    },
+    {
+      "id": "github-1485965736",
+      "title": "Cemu-BotW-MouseKeyboard",
+      "category": "GitHub Repository",
+      "description": "Full mouse & keyboard controls for Zelda: Breath of the Wild on Cemu (AutoHotkey v2, hook-free)",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "botw",
+        "breath-of-the-wild",
+        "cemu",
+        "emulation"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-06T16:17:33Z",
+      "lastModified": "2026-12-06T16:30:06Z",
+      "source": "github",
+      "url": "https://github.com/gameanimeking-coder/Cemu-BotW-MouseKeyboard",
+      "stars": 0,
+      "forks": 0,
+      "owner": "gameanimeking-coder",
+      "code": "```cpp\n; ============================================\n; Repository: gameanimeking-coder/Cemu-BotW-MouseKeyboard\n; ============================================\n; URL: https://github.com/gameanimeking-coder/Cemu-BotW-MouseKeyboard\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: Not specified\n;\n; Description:\n; Full mouse & keyboard controls for Zelda: Breath of the Wild on Cemu (AutoHotkey v2, hook-free)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/gameanimeking-coder/Cemu-BotW-MouseKeyboard.git\n;\n; Option 2: Download ZIP\n;   https://github.com/gameanimeking-coder/Cemu-BotW-MouseKeyboard/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Cemu-BotW-MouseKeyboard>\n\n; Example initialization\nclass CemuBotwMousekeyboardExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Cemu-BotW-MouseKeyboard loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CemuBotwMousekeyboardExample()\n```"
+    },
+    {
+      "id": "github-1485924740",
+      "title": "QuickTranslate",
+      "category": "GitHub Repository",
+      "description": "Select text in any Windows app, press Ctrl+C twice, get an instant Google Translate popup (EN to VI, VI to EN). AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-06T15:36:24Z",
+      "lastModified": "2026-12-06T15:46:20Z",
+      "source": "github",
+      "url": "https://github.com/vdtrung96/QuickTranslate",
+      "stars": 1,
+      "forks": 0,
+      "owner": "vdtrung96",
+      "code": "```cpp\n; ============================================\n; Repository: vdtrung96/QuickTranslate\n; ============================================\n; URL: https://github.com/vdtrung96/QuickTranslate\n; Stars: 1 | Forks: 0\n; Last Updated: 12/6/2026\n; License: MIT License\n;\n; Description:\n; Select text in any Windows app, press Ctrl+C twice, get an instant Google Translate popup (EN to VI, VI to EN). AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/vdtrung96/QuickTranslate.git\n;\n; Option 2: Download ZIP\n;   https://github.com/vdtrung96/QuickTranslate/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <QuickTranslate>\n\n; Example initialization\nclass QuicktranslateExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"QuickTranslate loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := QuicktranslateExample()\n```"
+    },
+    {
+      "id": "github-1485826116",
+      "title": "vim_cursor",
+      "category": "GitHub Repository",
+      "description": "Vim-like modal & F13 navigation for AutoHotkey v2",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-06T13:55:37Z",
+      "lastModified": "2026-12-06T13:55:46Z",
+      "source": "github",
+      "url": "https://github.com/yasyasyu/vim_cursor",
+      "stars": 0,
+      "forks": 0,
+      "owner": "yasyasyu",
+      "code": "```cpp\n; ============================================\n; Repository: yasyasyu/vim_cursor\n; ============================================\n; URL: https://github.com/yasyasyu/vim_cursor\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: MIT License\n;\n; Description:\n; Vim-like modal & F13 navigation for AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yasyasyu/vim_cursor.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yasyasyu/vim_cursor/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <vim_cursor>\n\n; Example initialization\nclass VimCursorExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"vim_cursor loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := VimCursorExample()\n```"
+    },
+    {
+      "id": "github-1485817395",
+      "title": "CapsLayer",
+      "category": "GitHub Repository",
+      "description": "Windows 键盘效率层工具（AutoHotkey v2 + Edge WebView2）：CapsLock 导航、LayerBar 快捷启动、多引擎划词翻译、截图 OCR、文本片段与窗口直达",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "capslock",
+        "launcher",
+        "ocr",
+        "productivity",
+        "translator"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-06T13:46:54Z",
+      "lastModified": "2026-12-06T13:47:06Z",
+      "source": "github",
+      "url": "https://github.com/Haevor/CapsLayer",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Haevor",
+      "code": "```cpp\n; ============================================\n; Repository: Haevor/CapsLayer\n; ============================================\n; URL: https://github.com/Haevor/CapsLayer\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: MIT License\n;\n; Description:\n; Windows 键盘效率层工具（AutoHotkey v2 + Edge WebView2）：CapsLock 导航、LayerBar 快捷启动、多引擎划词翻译、截图 OCR、文本片段与窗口直达\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Haevor/CapsLayer.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Haevor/CapsLayer/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapsLayer>\n\n; Example initialization\nclass CapslayerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapsLayer loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslayerExample()\n```"
+    },
+    {
+      "id": "github-1485763000",
+      "title": "GTA-Hub",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 hub for GTA V Enhanced: Cashflow, GTA start, Arena Grind, macros (DE/EN)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-06T12:48:45Z",
+      "lastModified": "2026-12-06T12:48:55Z",
+      "source": "github",
+      "url": "https://github.com/Insolvenzberater/GTA-Hub",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Insolvenzberater",
+      "code": "```cpp\n; ============================================\n; Repository: Insolvenzberater/GTA-Hub\n; ============================================\n; URL: https://github.com/Insolvenzberater/GTA-Hub\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: Other\n;\n; Description:\n; AutoHotkey v2 hub for GTA V Enhanced: Cashflow, GTA start, Arena Grind, macros (DE/EN)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Insolvenzberater/GTA-Hub.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Insolvenzberater/GTA-Hub/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <GTA-Hub>\n\n; Example initialization\nclass GtaHubExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"GTA-Hub loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GtaHubExample()\n```"
     }
   ]
 }
