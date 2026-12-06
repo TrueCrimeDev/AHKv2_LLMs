@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T00:15:46.700Z",
-  "totalScripts": 836,
+  "lastUpdated": "2026-12-06T06:08:56.371Z",
+  "totalScripts": 837,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -15834,13 +15834,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2023-03-14T12:43:16Z",
-      "lastModified": "2026-11-23T21:53:49Z",
+      "lastModified": "2026-12-06T03:06:01Z",
       "source": "github",
       "url": "https://github.com/Aluerie/AhkScripts",
       "stars": 1,
       "forks": 0,
       "owner": "Aluerie",
-      "code": "```cpp\n; ============================================\n; Repository: Aluerie/AhkScripts\n; ============================================\n; URL: https://github.com/Aluerie/AhkScripts\n; Stars: 1 | Forks: 0\n; Last Updated: 11/23/2026\n; License: Not specified\n;\n; Description:\n; ⌨️ My AutoHotkey v2 scripts: game key-binds, macros and one-click game launchers.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Aluerie/AhkScripts.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Aluerie/AhkScripts/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AhkScripts>\n\n; Example initialization\nclass AhkscriptsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AhkScripts loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkscriptsExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: Aluerie/AhkScripts\n; ============================================\n; URL: https://github.com/Aluerie/AhkScripts\n; Stars: 1 | Forks: 0\n; Last Updated: 12/6/2026\n; License: MIT License\n;\n; Description:\n; ⌨️ My AutoHotkey v2 scripts: game key-binds, macros and one-click game launchers.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Aluerie/AhkScripts.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Aluerie/AhkScripts/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AhkScripts>\n\n; Example initialization\nclass AhkscriptsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AhkScripts loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkscriptsExample()\n```"
     },
     {
       "id": "github-1469117111",
@@ -17081,6 +17081,25 @@
       "forks": 0,
       "owner": "filipiipereira",
       "code": "```cpp\n; ============================================\n; Repository: filipiipereira/mac-keyboard-windows\n; ============================================\n; URL: https://github.com/filipiipereira/mac-keyboard-windows\n; Stars: 0 | Forks: 0\n; Last Updated: 12/5/2026\n; License: MIT License\n;\n; Description:\n; Teclado estilo Mac no Windows via AutoHotkey v2 (teclas Command/Option, atalhos macOS)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/filipiipereira/mac-keyboard-windows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/filipiipereira/mac-keyboard-windows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <mac-keyboard-windows>\n\n; Example initialization\nclass MacKeyboardWindowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"mac-keyboard-windows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MacKeyboardWindowsExample()\n```"
+    },
+    {
+      "id": "github-1485204279",
+      "title": "ASTD-AutoBattle-Macro",
+      "category": "GitHub Repository",
+      "description": "Windows AutoHotkey v2 macro for Auto Battle in Roblox All Star Tower Defense.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-05T23:19:59Z",
+      "lastModified": "2026-12-06T00:34:44Z",
+      "source": "github",
+      "url": "https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "yoshiyuxuan",
+      "code": "```cpp\n; ============================================\n; Repository: yoshiyuxuan/ASTD-AutoBattle-Macro\n; ============================================\n; URL: https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: Not specified\n;\n; Description:\n; Windows AutoHotkey v2 macro for Auto Battle in Roblox All Star Tower Defense.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yoshiyuxuan/ASTD-AutoBattle-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ASTD-AutoBattle-Macro>\n\n; Example initialization\nclass AstdAutobattleMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ASTD-AutoBattle-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AstdAutobattleMacroExample()\n```"
     }
   ]
 }
