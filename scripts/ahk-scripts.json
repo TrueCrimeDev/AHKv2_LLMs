@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T00:15:40.082Z",
-  "totalScripts": 842,
+  "lastUpdated": "2026-12-07T06:13:49.748Z",
+  "totalScripts": 846,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17130,20 +17130,20 @@
       "id": "github-1485924740",
       "title": "QuickTranslate",
       "category": "GitHub Repository",
-      "description": "Select text in any Windows app, press Ctrl+C twice, get an instant Google Translate popup (EN to VI, VI to EN). AutoHotkey v2.",
+      "description": "Select text in any Windows app, press Ctrl+C twice: Google Translate plus an offline TranslateGemma translation in one popup (EN to VI, VI to EN). AutoHotkey v2.",
       "tags": [
         "github",
         "repository"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-06T15:36:24Z",
-      "lastModified": "2026-12-06T15:46:20Z",
+      "lastModified": "2026-12-07T02:38:24Z",
       "source": "github",
       "url": "https://github.com/vdtrung96/QuickTranslate",
       "stars": 1,
       "forks": 0,
       "owner": "vdtrung96",
-      "code": "```cpp\n; ============================================\n; Repository: vdtrung96/QuickTranslate\n; ============================================\n; URL: https://github.com/vdtrung96/QuickTranslate\n; Stars: 1 | Forks: 0\n; Last Updated: 12/6/2026\n; License: MIT License\n;\n; Description:\n; Select text in any Windows app, press Ctrl+C twice, get an instant Google Translate popup (EN to VI, VI to EN). AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/vdtrung96/QuickTranslate.git\n;\n; Option 2: Download ZIP\n;   https://github.com/vdtrung96/QuickTranslate/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <QuickTranslate>\n\n; Example initialization\nclass QuicktranslateExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"QuickTranslate loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := QuicktranslateExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: vdtrung96/QuickTranslate\n; ============================================\n; URL: https://github.com/vdtrung96/QuickTranslate\n; Stars: 1 | Forks: 0\n; Last Updated: 12/7/2026\n; License: MIT License\n;\n; Description:\n; Select text in any Windows app, press Ctrl+C twice: Google Translate plus an offline TranslateGemma translation in one popup (EN to VI, VI to EN). AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/vdtrung96/QuickTranslate.git\n;\n; Option 2: Download ZIP\n;   https://github.com/vdtrung96/QuickTranslate/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <QuickTranslate>\n\n; Example initialization\nclass QuicktranslateExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"QuickTranslate loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := QuicktranslateExample()\n```"
     },
     {
       "id": "github-1485826116",
@@ -17207,6 +17207,88 @@
       "forks": 0,
       "owner": "Insolvenzberater",
       "code": "```cpp\n; ============================================\n; Repository: Insolvenzberater/GTA-Hub\n; ============================================\n; URL: https://github.com/Insolvenzberater/GTA-Hub\n; Stars: 0 | Forks: 0\n; Last Updated: 12/6/2026\n; License: Other\n;\n; Description:\n; AutoHotkey v2 hub for GTA V Enhanced: Cashflow, GTA start, Arena Grind, macros (DE/EN)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Insolvenzberater/GTA-Hub.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Insolvenzberater/GTA-Hub/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <GTA-Hub>\n\n; Example initialization\nclass GtaHubExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"GTA-Hub loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GtaHubExample()\n```"
+    },
+    {
+      "id": "github-1484242432",
+      "title": "RLTools",
+      "category": "GitHub Repository",
+      "description": "Tools and macros for Roblox Rogue Lineage (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-05T03:02:40Z",
+      "lastModified": "2026-12-07T03:31:38Z",
+      "source": "github",
+      "url": "https://github.com/zrinnx/RLTools",
+      "stars": 0,
+      "forks": 0,
+      "owner": "zrinnx",
+      "code": "```cpp\n; ============================================\n; Repository: zrinnx/RLTools\n; ============================================\n; URL: https://github.com/zrinnx/RLTools\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: Not specified\n;\n; Description:\n; Tools and macros for Roblox Rogue Lineage (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/zrinnx/RLTools.git\n;\n; Option 2: Download ZIP\n;   https://github.com/zrinnx/RLTools/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RLTools>\n\n; Example initialization\nclass RltoolsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RLTools loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RltoolsExample()\n```"
+    },
+    {
+      "id": "github-1486449816",
+      "title": "Duck",
+      "category": "GitHub Repository",
+      "description": "Duck - an all-in-one AutoHotkey v2 farming macro for Attack on Titan Revolution (Roblox). Input-only: screen pixels + normal keys and clicks.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-07T02:33:45Z",
+      "lastModified": "2026-12-07T02:34:04Z",
+      "source": "github",
+      "url": "https://github.com/FrosOfficial/Duck",
+      "stars": 0,
+      "forks": 0,
+      "owner": "FrosOfficial",
+      "code": "```cpp\n; ============================================\n; Repository: FrosOfficial/Duck\n; ============================================\n; URL: https://github.com/FrosOfficial/Duck\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: Other\n;\n; Description:\n; Duck - an all-in-one AutoHotkey v2 farming macro for Attack on Titan Revolution (Roblox). Input-only: screen pixels + normal keys and clicks.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/FrosOfficial/Duck.git\n;\n; Option 2: Download ZIP\n;   https://github.com/FrosOfficial/Duck/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Duck>\n\n; Example initialization\nclass DuckExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Duck loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DuckExample()\n```"
+    },
+    {
+      "id": "github-1481801661",
+      "title": "capshan",
+      "category": "GitHub Repository",
+      "description": "맥북처럼 CapsLock으로 한/영 전환 (Windows, AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "capslock",
+        "hangul",
+        "ime",
+        "keyboard",
+        "korean"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-03T07:34:58Z",
+      "lastModified": "2026-12-07T02:29:00Z",
+      "source": "github",
+      "url": "https://github.com/minigold92/capshan",
+      "stars": 0,
+      "forks": 0,
+      "owner": "minigold92",
+      "code": "```cpp\n; ============================================\n; Repository: minigold92/capshan\n; ============================================\n; URL: https://github.com/minigold92/capshan\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: MIT License\n;\n; Description:\n; 맥북처럼 CapsLock으로 한/영 전환 (Windows, AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/minigold92/capshan.git\n;\n; Option 2: Download ZIP\n;   https://github.com/minigold92/capshan/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <capshan>\n\n; Example initialization\nclass CapshanExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"capshan loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapshanExample()\n```"
+    },
+    {
+      "id": "github-1486376739",
+      "title": "SeratoDJ-Keymaps-to-DJay-Pro",
+      "category": "GitHub Repository",
+      "description": "Use Serato DJ Pro keyboard shortcuts in djay Pro for Windows (AutoHotkey v2, one-line installer)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-07T00:52:18Z",
+      "lastModified": "2026-12-07T00:52:29Z",
+      "source": "github",
+      "url": "https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "2080216",
+      "code": "```cpp\n; ============================================\n; Repository: 2080216/SeratoDJ-Keymaps-to-DJay-Pro\n; ============================================\n; URL: https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: Not specified\n;\n; Description:\n; Use Serato DJ Pro keyboard shortcuts in djay Pro for Windows (AutoHotkey v2, one-line installer)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SeratoDJ-Keymaps-to-DJay-Pro>\n\n; Example initialization\nclass SeratodjKeymapsToDjayProExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SeratoDJ-Keymaps-to-DJay-Pro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SeratodjKeymapsToDjayProExample()\n```"
     }
   ]
 }
