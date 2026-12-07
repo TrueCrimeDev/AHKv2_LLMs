@@ -1,8 +1,10 @@
 # Advent of Hotkeys: Fifteen Puzzles for AutoHotkey v2.1-alpha
 
-Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of Code, written for AutoHotkey v2, in three tiers. This week's standard tier is built around v2.1-alpha.39 structs, unions, the maybe operators, modules and run-time types, with an optional beginner tier alongside it that runs on any v2 release. Next week's expert tier goes further: property references, classes built at run time, Win32 calls with structs, module boot order and closures.
+Advent of Hotkeys is a set of fifteen two-part puzzles in the style of Advent of Code, written for AutoHotkey v2, in three tiers. The standard tier (December 1–5) is built around v2.1-alpha.39 structs, unions, the maybe operators, modules and run-time types, with an optional beginner tier alongside it that runs on any v2 release. The expert tier (December 7–11) goes further: property references, classes built at run time, Win32 calls with structs, module boot order and closures.
 
 **[Play Advent of Hotkeys](advent.html)**
+
+**December 7 update:** [v2.1-alpha.40](https://github.com/AutoHotkey/AutoHotkey/releases/tag/v2.1-alpha.40) was released December 6. It fixes imported function references that did not trigger module initialization and permits a function call in the true branch of a ternary to return `unset`. These changes are particularly relevant to Boot Order and Sleigh Firmware. All 30 puzzle answers were validated on alpha.39; the full suite has not yet been revalidated on alpha.40. Keep alpha.39 for exact reproduction, and record your version if you try the new release. [Read the alpha.40 release overview](post.html?slug=alpha40-module-init-unset).
 
 ---
 
@@ -42,7 +44,7 @@ Each standard day also names what the docs leave for you to discover, such as ho
 
 ## The expert tier
 
-The [expert tier](advent.html?tier=expert) opens next week. It works the same way as the standard tier, with harder puzzles and the parts of v2.1-alpha the first week leaves alone. Each Part 2 asks for more than a faster loop.
+The [expert tier](advent.html?tier=expert) opens December 7–11. It works the same way as the standard tier, with harder puzzles and the parts of v2.1-alpha the standard tier leaves alone. Each Part 2 asks for more than a faster loop.
 
 | Day | Title | Alpha focus | Puzzle core |
 | :-- | :-- | :-- | :-- |

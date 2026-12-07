@@ -1,5 +1,22 @@
 [
  {
+  "slug": "alpha40-module-init-unset",
+  "title": "AutoHotkey v2.1-alpha.40: Module Initialization and Unset Returns",
+  "preview_title": "Alpha.40 Fixes Imported Function References and Ternary Unset Returns",
+  "date": "2026-12-07",
+  "description": "AutoHotkey v2.1-alpha.40 was released December 6. The release fixes module initialization on imported function references, unset returns from the true branch of a ternary, floating-point callbacks, debugger and error reporting regressions, and #SuspendExempt in imported files. What the fixes mean for Advent of Hotkeys expert week and version-pinned benchmark runs.",
+  "preview": "Alpha.40 fixes module initialization and ternary unset returns just before Advent of Hotkeys expert week. The puzzles remain validated on alpha.39.",
+  "tags": [
+   "AutoHotkey v2",
+   "v2.1-alpha",
+   "Modules",
+   "Unset",
+   "CallbackCreate",
+   "Puzzles"
+  ],
+  "path": "posts/alpha40-module-init-unset.md"
+ },
+ {
   "slug": "december-2026-ten-new-models",
   "title": "Amazon Ergo 1.0 Scores 85 of 103 in a Ten-Model Batch",
   "preview_title": "Ten New Models on AHK-Eval, Contract and Repair",
@@ -37,8 +54,8 @@
   "slug": "advent-of-hotkeys",
   "title": "Advent of Hotkeys: Fifteen Puzzles for AutoHotkey v2.1-alpha",
   "date": "2026-11-25",
-  "description": "Fifteen two-part puzzles in the style of Advent of Code for AutoHotkey v2. This week's standard tier covers v2.1-alpha.39 structs, unions, the maybe operators, modules and run-time struct types, with an optional beginner tier for any v2 release on the same days. Next week's expert tier covers property references, run-time classes, GDI regions through structs, module boot order and closures. The page checks answers in the browser against salted hashes.",
-  "preview": "Fifteen two-part puzzles for AutoHotkey v2: a standard v2.1-alpha tier this week with an optional beginner tier, then an expert tier next week, with in-browser answer checking.",
+  "description": "Fifteen two-part puzzles in the style of Advent of Code for AutoHotkey v2. The standard tier (December 1–5) covers alpha.39 structs, unions, maybe operators, modules and run-time struct types, with an optional beginner tier for any v2 release. The expert tier (December 7–11) covers property references, run-time classes, GDI regions, module boot order and closures. All answers were validated on alpha.39; alpha.40 was released December 6 and has not been fully revalidated.",
+  "preview": "Fifteen two-part puzzles for AutoHotkey v2. Expert week runs December 7–11, with an alpha.40 compatibility note and in-browser answer checking.",
   "tags": [
    "AutoHotkey v2",
    "Puzzles",
