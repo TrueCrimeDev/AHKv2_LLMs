@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T06:13:49.748Z",
-  "totalScripts": 846,
+  "lastUpdated": "2026-12-07T12:08:33.613Z",
+  "totalScripts": 847,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17289,6 +17289,31 @@
       "forks": 0,
       "owner": "2080216",
       "code": "```cpp\n; ============================================\n; Repository: 2080216/SeratoDJ-Keymaps-to-DJay-Pro\n; ============================================\n; URL: https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: Not specified\n;\n; Description:\n; Use Serato DJ Pro keyboard shortcuts in djay Pro for Windows (AutoHotkey v2, one-line installer)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/2080216/SeratoDJ-Keymaps-to-DJay-Pro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SeratoDJ-Keymaps-to-DJay-Pro>\n\n; Example initialization\nclass SeratodjKeymapsToDjayProExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SeratoDJ-Keymaps-to-DJay-Pro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SeratodjKeymapsToDjayProExample()\n```"
+    },
+    {
+      "id": "github-1486839455",
+      "title": "dj-kit",
+      "category": "GitHub Repository",
+      "description": "Use a keyboard's volume knob + keys as a DJ controller for VirtualDJ and rekordbox (Windows, AutoHotkey v2, loopMIDI)",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "dj",
+        "keyboard",
+        "loopmidi",
+        "midi",
+        "rekordbox"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-07T09:48:02Z",
+      "lastModified": "2026-12-07T10:08:15Z",
+      "source": "github",
+      "url": "https://github.com/alexanderbjm/dj-kit",
+      "stars": 0,
+      "forks": 0,
+      "owner": "alexanderbjm",
+      "code": "```cpp\n; ============================================\n; Repository: alexanderbjm/dj-kit\n; ============================================\n; URL: https://github.com/alexanderbjm/dj-kit\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: Not specified\n;\n; Description:\n; Use a keyboard's volume knob + keys as a DJ controller for VirtualDJ and rekordbox (Windows, AutoHotkey v2, loopMIDI)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/alexanderbjm/dj-kit.git\n;\n; Option 2: Download ZIP\n;   https://github.com/alexanderbjm/dj-kit/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <dj-kit>\n\n; Example initialization\nclass DjKitExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"dj-kit loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DjKitExample()\n```"
     }
   ]
 }
