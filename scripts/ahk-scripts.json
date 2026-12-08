@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T18:06:50.609Z",
-  "totalScripts": 849,
+  "lastUpdated": "2026-12-08T00:14:30.923Z",
+  "totalScripts": 850,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -11675,21 +11675,22 @@
       "tags": [
         "github",
         "repository",
+        "abn",
         "accounting",
+        "acn",
         "australia",
-        "autohotkey",
-        "autohotkey-v2",
-        "hotkeys"
+        "australian-accounting",
+        "australian-tax"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-06T05:28:55Z",
-      "lastModified": "2026-11-10T21:43:26Z",
+      "lastModified": "2026-12-07T20:26:23Z",
       "source": "github",
       "url": "https://github.com/ryanduguid/au-accounting-hotkeys",
       "stars": 0,
       "forks": 0,
       "owner": "ryanduguid",
-      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 11/10/2026\n; License: Other\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
     },
     {
       "id": "github-1406750718",
@@ -17362,6 +17363,31 @@
       "forks": 0,
       "owner": "johnatas-x",
       "code": "```cpp\n; ============================================\n; Repository: johnatas-x/hide-teams-share-bar\n; ============================================\n; URL: https://github.com/johnatas-x/hide-teams-share-bar\n; Stars: 1 | Forks: 0\n; Last Updated: 12/7/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script that auto-hides the Microsoft Teams screen-sharing bar so you can reach your browser tabs again. Ctrl+Alt+H brings it back.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/johnatas-x/hide-teams-share-bar.git\n;\n; Option 2: Download ZIP\n;   https://github.com/johnatas-x/hide-teams-share-bar/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hide-teams-share-bar>\n\n; Example initialization\nclass HideTeamsShareBarExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hide-teams-share-bar loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HideTeamsShareBarExample()\n```"
+    },
+    {
+      "id": "github-1487640114",
+      "title": "open-punto-switcher",
+      "category": "GitHub Repository",
+      "description": "Open source Punto Switcher alternative for Windows: Pause fixes text typed in the wrong keyboard layout and switches the layout. English + Russian, Ukrainian, Greek, Hebrew, Arabic, Georgian and other non-Latin layouts. AutoHotkey v2, no network, nothing typed stored.",
+      "tags": [
+        "github",
+        "repository",
+        "arabic",
+        "autohotkey",
+        "autohotkey-v2",
+        "cyrillic",
+        "georgian",
+        "greek"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-07T21:43:10Z",
+      "lastModified": "2026-12-07T21:43:42Z",
+      "source": "github",
+      "url": "https://github.com/chasnoyt/open-punto-switcher",
+      "stars": 0,
+      "forks": 0,
+      "owner": "chasnoyt",
+      "code": "```cpp\n; ============================================\n; Repository: chasnoyt/open-punto-switcher\n; ============================================\n; URL: https://github.com/chasnoyt/open-punto-switcher\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: MIT License\n;\n; Description:\n; Open source Punto Switcher alternative for Windows: Pause fixes text typed in the wrong keyboard layout and switches the layout. English + Russian, Ukrainian, Greek, Hebrew, Arabic, Georgian and other non-Latin layouts. AutoHotkey v2, no network, nothing typed stored.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/chasnoyt/open-punto-switcher.git\n;\n; Option 2: Download ZIP\n;   https://github.com/chasnoyt/open-punto-switcher/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <open-punto-switcher>\n\n; Example initialization\nclass OpenPuntoSwitcherExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"open-punto-switcher loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenPuntoSwitcherExample()\n```"
     }
   ]
 }
