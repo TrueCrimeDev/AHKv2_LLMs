@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T12:08:27.245Z",
-  "totalScripts": 854,
+  "lastUpdated": "2026-12-08T18:06:53.409Z",
+  "totalScripts": 855,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17470,6 +17470,31 @@
       "forks": 0,
       "owner": "DaanishSuhood",
       "code": "```cpp\n; ============================================\n; Repository: DaanishSuhood/MergeTool\n; ============================================\n; URL: https://github.com/DaanishSuhood/MergeTool\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; Windows mail-merge tool in AutoHotkey v2: Word template + Excel data → Outlook emails, PDFs, or print\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DaanishSuhood/MergeTool.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DaanishSuhood/MergeTool/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MergeTool>\n\n; Example initialization\nclass MergetoolExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MergeTool loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MergetoolExample()\n```"
+    },
+    {
+      "id": "github-1488424384",
+      "title": "MathShortcuts",
+      "category": "GitHub Repository",
+      "description": "MathShortcuts is a program that uses AutoHotkey v2.0 that lets you turn regular keyboard-symbols into math-symbols (e.g., ^2 into ², etc.) to efficiently do math on softwares that don't support fancy math equations.",
+      "tags": [
+        "github",
+        "repository",
+        "ahk",
+        "ahk-script",
+        "ahkv2",
+        "autohotkey",
+        "autohotkey-script",
+        "autohotkey-v2"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T12:20:48Z",
+      "lastModified": "2026-12-08T12:56:42Z",
+      "source": "github",
+      "url": "https://github.com/MenIndo/MathShortcuts",
+      "stars": 0,
+      "forks": 0,
+      "owner": "MenIndo",
+      "code": "```cpp\n; ============================================\n; Repository: MenIndo/MathShortcuts\n; ============================================\n; URL: https://github.com/MenIndo/MathShortcuts\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: Not specified\n;\n; Description:\n; MathShortcuts is a program that uses AutoHotkey v2.0 that lets you turn regular keyboard-symbols into math-symbols (e.g., ^2 into ², etc.) to efficiently do math on softwares that don't support fancy math equations.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/MenIndo/MathShortcuts.git\n;\n; Option 2: Download ZIP\n;   https://github.com/MenIndo/MathShortcuts/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MathShortcuts>\n\n; Example initialization\nclass MathshortcutsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MathShortcuts loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MathshortcutsExample()\n```"
     }
   ]
 }
