@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T00:14:30.923Z",
-  "totalScripts": 850,
+  "lastUpdated": "2026-12-08T06:09:27.938Z",
+  "totalScripts": 854,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17388,6 +17388,88 @@
       "forks": 0,
       "owner": "chasnoyt",
       "code": "```cpp\n; ============================================\n; Repository: chasnoyt/open-punto-switcher\n; ============================================\n; URL: https://github.com/chasnoyt/open-punto-switcher\n; Stars: 0 | Forks: 0\n; Last Updated: 12/7/2026\n; License: MIT License\n;\n; Description:\n; Open source Punto Switcher alternative for Windows: Pause fixes text typed in the wrong keyboard layout and switches the layout. English + Russian, Ukrainian, Greek, Hebrew, Arabic, Georgian and other non-Latin layouts. AutoHotkey v2, no network, nothing typed stored.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/chasnoyt/open-punto-switcher.git\n;\n; Option 2: Download ZIP\n;   https://github.com/chasnoyt/open-punto-switcher/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <open-punto-switcher>\n\n; Example initialization\nclass OpenPuntoSwitcherExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"open-punto-switcher loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OpenPuntoSwitcherExample()\n```"
+    },
+    {
+      "id": "github-1488010972",
+      "title": "win11-taskbar-click-through",
+      "category": "GitHub Repository",
+      "description": "A single AutoHotkey v2 script for a Windows 11 taskbar overlay with click-through blank space",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T05:41:41Z",
+      "lastModified": "2026-12-08T05:41:53Z",
+      "source": "github",
+      "url": "https://github.com/zjc1772665101-source/win11-taskbar-click-through",
+      "stars": 0,
+      "forks": 0,
+      "owner": "zjc1772665101-source",
+      "code": "```cpp\n; ============================================\n; Repository: zjc1772665101-source/win11-taskbar-click-through\n; ============================================\n; URL: https://github.com/zjc1772665101-source/win11-taskbar-click-through\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; A single AutoHotkey v2 script for a Windows 11 taskbar overlay with click-through blank space\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/zjc1772665101-source/win11-taskbar-click-through.git\n;\n; Option 2: Download ZIP\n;   https://github.com/zjc1772665101-source/win11-taskbar-click-through/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <win11-taskbar-click-through>\n\n; Example initialization\nclass Win11TaskbarClickThroughExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"win11-taskbar-click-through loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Win11TaskbarClickThroughExample()\n```"
+    },
+    {
+      "id": "github-1487892329",
+      "title": "CSVSweep",
+      "category": "GitHub Repository",
+      "description": "Search many CSV files at once in AutoHotkey v2: every matching row in one grid, with a list you can keep and export.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T03:14:10Z",
+      "lastModified": "2026-12-08T03:14:20Z",
+      "source": "github",
+      "url": "https://github.com/DaanishSuhood/CSVSweep",
+      "stars": 0,
+      "forks": 0,
+      "owner": "DaanishSuhood",
+      "code": "```cpp\n; ============================================\n; Repository: DaanishSuhood/CSVSweep\n; ============================================\n; URL: https://github.com/DaanishSuhood/CSVSweep\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; Search many CSV files at once in AutoHotkey v2: every matching row in one grid, with a list you can keep and export.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DaanishSuhood/CSVSweep.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DaanishSuhood/CSVSweep/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CSVSweep>\n\n; Example initialization\nclass CsvsweepExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CSVSweep loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CsvsweepExample()\n```"
+    },
+    {
+      "id": "github-1487892071",
+      "title": "SheetSplit",
+      "category": "GitHub Repository",
+      "description": "Split an Excel workbook into separate files in AutoHotkey v2: one file per tab, or one sheet cut into blocks of rows with the header repeated.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T03:13:52Z",
+      "lastModified": "2026-12-08T03:14:02Z",
+      "source": "github",
+      "url": "https://github.com/DaanishSuhood/SheetSplit",
+      "stars": 0,
+      "forks": 0,
+      "owner": "DaanishSuhood",
+      "code": "```cpp\n; ============================================\n; Repository: DaanishSuhood/SheetSplit\n; ============================================\n; URL: https://github.com/DaanishSuhood/SheetSplit\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; Split an Excel workbook into separate files in AutoHotkey v2: one file per tab, or one sheet cut into blocks of rows with the header repeated.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DaanishSuhood/SheetSplit.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DaanishSuhood/SheetSplit/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SheetSplit>\n\n; Example initialization\nclass SheetsplitExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SheetSplit loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SheetsplitExample()\n```"
+    },
+    {
+      "id": "github-1487891491",
+      "title": "MergeTool",
+      "category": "GitHub Repository",
+      "description": "Windows mail-merge tool in AutoHotkey v2: Word template + Excel data → Outlook emails, PDFs, or print",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "excel",
+        "mail-merge",
+        "microsoft-word",
+        "outlook"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T03:13:11Z",
+      "lastModified": "2026-12-08T03:13:21Z",
+      "source": "github",
+      "url": "https://github.com/DaanishSuhood/MergeTool",
+      "stars": 0,
+      "forks": 0,
+      "owner": "DaanishSuhood",
+      "code": "```cpp\n; ============================================\n; Repository: DaanishSuhood/MergeTool\n; ============================================\n; URL: https://github.com/DaanishSuhood/MergeTool\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; Windows mail-merge tool in AutoHotkey v2: Word template + Excel data → Outlook emails, PDFs, or print\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DaanishSuhood/MergeTool.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DaanishSuhood/MergeTool/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MergeTool>\n\n; Example initialization\nclass MergetoolExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MergeTool loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MergetoolExample()\n```"
     }
   ]
 }
