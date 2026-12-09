@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T18:06:53.409Z",
-  "totalScripts": 855,
+  "lastUpdated": "2026-12-09T00:15:23.411Z",
+  "totalScripts": 858,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17495,6 +17495,69 @@
       "forks": 0,
       "owner": "MenIndo",
       "code": "```cpp\n; ============================================\n; Repository: MenIndo/MathShortcuts\n; ============================================\n; URL: https://github.com/MenIndo/MathShortcuts\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: Not specified\n;\n; Description:\n; MathShortcuts is a program that uses AutoHotkey v2.0 that lets you turn regular keyboard-symbols into math-symbols (e.g., ^2 into ², etc.) to efficiently do math on softwares that don't support fancy math equations.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/MenIndo/MathShortcuts.git\n;\n; Option 2: Download ZIP\n;   https://github.com/MenIndo/MathShortcuts/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MathShortcuts>\n\n; Example initialization\nclass MathshortcutsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MathShortcuts loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MathshortcutsExample()\n```"
+    },
+    {
+      "id": "github-1489117090",
+      "title": "SOCD",
+      "category": "GitHub Repository",
+      "description": "SOCD (Simultaneous Opposite Cardinal Directions) controller for keyboard games - AutoHotkey v2, last-input-priority, GUI built with AHK",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T22:46:26Z",
+      "lastModified": "2026-12-08T22:47:37Z",
+      "source": "github",
+      "url": "https://github.com/tahaakalin34/SOCD",
+      "stars": 0,
+      "forks": 0,
+      "owner": "tahaakalin34",
+      "code": "```cpp\n; ============================================\n; Repository: tahaakalin34/SOCD\n; ============================================\n; URL: https://github.com/tahaakalin34/SOCD\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: Not specified\n;\n; Description:\n; SOCD (Simultaneous Opposite Cardinal Directions) controller for keyboard games - AutoHotkey v2, last-input-priority, GUI built with AHK\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tahaakalin34/SOCD.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tahaakalin34/SOCD/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SOCD>\n\n; Example initialization\nclass SocdExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SOCD loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SocdExample()\n```"
+    },
+    {
+      "id": "github-1487995007",
+      "title": "keymacro",
+      "category": "GitHub Repository",
+      "description": "Hotkey-triggered key sequence macros (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T05:21:55Z",
+      "lastModified": "2026-12-08T21:36:23Z",
+      "source": "github",
+      "url": "https://github.com/price-and-speed/keymacro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "price-and-speed",
+      "code": "```cpp\n; ============================================\n; Repository: price-and-speed/keymacro\n; ============================================\n; URL: https://github.com/price-and-speed/keymacro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: Not specified\n;\n; Description:\n; Hotkey-triggered key sequence macros (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/price-and-speed/keymacro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/price-and-speed/keymacro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <keymacro>\n\n; Example initialization\nclass KeymacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"keymacro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := KeymacroExample()\n```"
+    },
+    {
+      "id": "github-1487644821",
+      "title": "RasKlad",
+      "category": "GitHub Repository",
+      "description": "Auto-fix keyboard layout for Windows: Hebrew / Russian / English (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "hebrew",
+        "keyboard-layout",
+        "layout-switcher",
+        "punto-switcher-alternative",
+        "russian"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-07T21:48:42Z",
+      "lastModified": "2026-12-08T19:55:12Z",
+      "source": "github",
+      "url": "https://github.com/OlegaN4k/RasKlad",
+      "stars": 0,
+      "forks": 0,
+      "owner": "OlegaN4k",
+      "code": "```cpp\n; ============================================\n; Repository: OlegaN4k/RasKlad\n; ============================================\n; URL: https://github.com/OlegaN4k/RasKlad\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; Auto-fix keyboard layout for Windows: Hebrew / Russian / English (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/OlegaN4k/RasKlad.git\n;\n; Option 2: Download ZIP\n;   https://github.com/OlegaN4k/RasKlad/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RasKlad>\n\n; Example initialization\nclass RaskladExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RasKlad loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RaskladExample()\n```"
     }
   ]
 }
