@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-09T06:11:29.725Z",
-  "totalScripts": 858,
+  "lastUpdated": "2026-12-09T12:09:49.668Z",
+  "totalScripts": 859,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17558,6 +17558,31 @@
       "forks": 0,
       "owner": "OlegaN4k",
       "code": "```cpp\n; ============================================\n; Repository: OlegaN4k/RasKlad\n; ============================================\n; URL: https://github.com/OlegaN4k/RasKlad\n; Stars: 0 | Forks: 0\n; Last Updated: 12/8/2026\n; License: MIT License\n;\n; Description:\n; Auto-fix keyboard layout for Windows: Hebrew / Russian / English (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/OlegaN4k/RasKlad.git\n;\n; Option 2: Download ZIP\n;   https://github.com/OlegaN4k/RasKlad/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RasKlad>\n\n; Example initialization\nclass RaskladExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RasKlad loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RaskladExample()\n```"
+    },
+    {
+      "id": "github-1489804770",
+      "title": "hyprdows",
+      "category": "GitHub Repository",
+      "description": "Win+1–9 virtual desktop switcher for Windows 11: native slide animation, move windows, back-and-forth, tray indicator. Hyprland/i3-style, AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "desktop-switcher",
+        "hotkeys",
+        "hyprland",
+        "i3"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-09T11:35:24Z",
+      "lastModified": "2026-12-09T12:02:28Z",
+      "source": "github",
+      "url": "https://github.com/rafiferdos/hyprdows",
+      "stars": 0,
+      "forks": 0,
+      "owner": "rafiferdos",
+      "code": "```cpp\n; ============================================\n; Repository: rafiferdos/hyprdows\n; ============================================\n; URL: https://github.com/rafiferdos/hyprdows\n; Stars: 0 | Forks: 0\n; Last Updated: 12/9/2026\n; License: MIT License\n;\n; Description:\n; Win+1–9 virtual desktop switcher for Windows 11: native slide animation, move windows, back-and-forth, tray indicator. Hyprland/i3-style, AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/rafiferdos/hyprdows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/rafiferdos/hyprdows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hyprdows>\n\n; Example initialization\nclass HyprdowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hyprdows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HyprdowsExample()\n```"
     }
   ]
 }
