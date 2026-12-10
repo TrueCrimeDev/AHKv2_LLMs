@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-10T12:10:21.970Z",
-  "totalScripts": 862,
+  "lastUpdated": "2026-12-10T18:06:49.522Z",
+  "totalScripts": 864,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17644,6 +17644,50 @@
       "forks": 0,
       "owner": "sameerparyani",
       "code": "```cpp\n; ============================================\n; Repository: sameerparyani/mouse-scroll-controls\n; ============================================\n; URL: https://github.com/sameerparyani/mouse-scroll-controls\n; Stars: 1 | Forks: 0\n; Last Updated: 12/10/2026\n; License: MIT License\n;\n; Description:\n; Lightweight AutoHotkey v2 script to control Windows volume and brightness with mouse-wheel gestures\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/sameerparyani/mouse-scroll-controls.git\n;\n; Option 2: Download ZIP\n;   https://github.com/sameerparyani/mouse-scroll-controls/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <mouse-scroll-controls>\n\n; Example initialization\nclass MouseScrollControlsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"mouse-scroll-controls loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MouseScrollControlsExample()\n```"
+    },
+    {
+      "id": "github-1491625395",
+      "title": "CursedMacro",
+      "category": "GitHub Repository",
+      "description": "Free Bee Swarm Simulator farm macro (AutoHotkey v2): gather patterns, 14 ready-made macros, macro recorder and shareable macro codes.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-10T17:26:30Z",
+      "lastModified": "2026-12-10T17:27:14Z",
+      "source": "github",
+      "url": "https://github.com/CursedMacros/CursedMacro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "CursedMacros",
+      "code": "```cpp\n; ============================================\n; Repository: CursedMacros/CursedMacro\n; ============================================\n; URL: https://github.com/CursedMacros/CursedMacro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/10/2026\n; License: MIT License\n;\n; Description:\n; Free Bee Swarm Simulator farm macro (AutoHotkey v2): gather patterns, 14 ready-made macros, macro recorder and shareable macro codes.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/CursedMacros/CursedMacro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/CursedMacros/CursedMacro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CursedMacro>\n\n; Example initialization\nclass CursedmacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CursedMacro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CursedmacroExample()\n```"
+    },
+    {
+      "id": "github-1491289312",
+      "title": "macropad-profiles",
+      "category": "GitHub Repository",
+      "description": "Multi-profile control for the cheap 3-key + rotary-knob CH552 macro pad (1189:8890), powered by AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "ch552",
+        "claude-code",
+        "davinci-resolve",
+        "macropad"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-10T12:42:27Z",
+      "lastModified": "2026-12-10T15:57:58Z",
+      "source": "github",
+      "url": "https://github.com/pi0trdotsys/macropad-profiles",
+      "stars": 0,
+      "forks": 0,
+      "owner": "pi0trdotsys",
+      "code": "```cpp\n; ============================================\n; Repository: pi0trdotsys/macropad-profiles\n; ============================================\n; URL: https://github.com/pi0trdotsys/macropad-profiles\n; Stars: 0 | Forks: 0\n; Last Updated: 12/10/2026\n; License: MIT License\n;\n; Description:\n; Multi-profile control for the cheap 3-key + rotary-knob CH552 macro pad (1189:8890), powered by AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/pi0trdotsys/macropad-profiles.git\n;\n; Option 2: Download ZIP\n;   https://github.com/pi0trdotsys/macropad-profiles/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <macropad-profiles>\n\n; Example initialization\nclass MacropadProfilesExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"macropad-profiles loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MacropadProfilesExample()\n```"
     }
   ]
 }
