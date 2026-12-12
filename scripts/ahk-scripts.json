@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-12T12:08:17.065Z",
-  "totalScripts": 871,
+  "lastUpdated": "2026-12-12T18:07:11.659Z",
+  "totalScripts": 873,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17827,6 +17827,49 @@
       "forks": 0,
       "owner": "kgilpin",
       "code": "```cpp\n; ============================================\n; Repository: kgilpin/copilot-autoclick\n; ============================================\n; URL: https://github.com/kgilpin/copilot-autoclick\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: MIT License\n;\n; Description:\n; Clicks GitHub Copilot's confirmation buttons in VS Code on Windows (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kgilpin/copilot-autoclick.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kgilpin/copilot-autoclick/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <copilot-autoclick>\n\n; Example initialization\nclass CopilotAutoclickExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"copilot-autoclick loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CopilotAutoclickExample()\n```"
+    },
+    {
+      "id": "github-1493954943",
+      "title": "wow-forever-horde-pvp-autoclick-on-create",
+      "category": "GitHub Repository",
+      "description": "Keeps pressing Create in WoW: Forever's character creator while your faction is locked on a PvP ruleset by population imbalance, with randomized timing. AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-12T13:49:26Z",
+      "lastModified": "2026-12-12T13:50:32Z",
+      "source": "github",
+      "url": "https://github.com/600vka/wow-forever-horde-pvp-autoclick-on-create",
+      "stars": 0,
+      "forks": 0,
+      "owner": "600vka",
+      "code": "```cpp\n; ============================================\n; Repository: 600vka/wow-forever-horde-pvp-autoclick-on-create\n; ============================================\n; URL: https://github.com/600vka/wow-forever-horde-pvp-autoclick-on-create\n; Stars: 0 | Forks: 0\n; Last Updated: 12/12/2026\n; License: Not specified\n;\n; Description:\n; Keeps pressing Create in WoW: Forever's character creator while your faction is locked on a PvP ruleset by population imbalance, with randomized timing. AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/600vka/wow-forever-horde-pvp-autoclick-on-create.git\n;\n; Option 2: Download ZIP\n;   https://github.com/600vka/wow-forever-horde-pvp-autoclick-on-create/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <wow-forever-horde-pvp-autoclick-on-create>\n\n; Example initialization\nclass WowForeverHordePvpAutoclickOnCreateExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"wow-forever-horde-pvp-autoclick-on-create loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WowForeverHordePvpAutoclickOnCreateExample()\n```"
+    },
+    {
+      "id": "github-1493867703",
+      "title": "spotify-ad-restarter-ahk",
+      "category": "GitHub Repository",
+      "description": "Lightweight AutoHotkey v2 script for Windows that automatically detects Spotify ads, silently restarts the app in the background, and resumes playback.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "automation",
+        "spotify",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-12T12:14:26Z",
+      "lastModified": "2026-12-12T16:08:51Z",
+      "source": "github",
+      "url": "https://github.com/frescorf0/spotify-ad-restarter-ahk",
+      "stars": 1,
+      "forks": 0,
+      "owner": "frescorf0",
+      "code": "```cpp\n; ============================================\n; Repository: frescorf0/spotify-ad-restarter-ahk\n; ============================================\n; URL: https://github.com/frescorf0/spotify-ad-restarter-ahk\n; Stars: 1 | Forks: 0\n; Last Updated: 12/12/2026\n; License: MIT License\n;\n; Description:\n; Lightweight AutoHotkey v2 script for Windows that automatically detects Spotify ads, silently restarts the app in the background, and resumes playback.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/frescorf0/spotify-ad-restarter-ahk.git\n;\n; Option 2: Download ZIP\n;   https://github.com/frescorf0/spotify-ad-restarter-ahk/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <spotify-ad-restarter-ahk>\n\n; Example initialization\nclass SpotifyAdRestarterAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"spotify-ad-restarter-ahk loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SpotifyAdRestarterAhkExample()\n```"
     }
   ]
 }
