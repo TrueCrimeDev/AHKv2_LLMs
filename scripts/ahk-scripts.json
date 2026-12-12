@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-11T18:07:46.502Z",
-  "totalScripts": 869,
+  "lastUpdated": "2026-12-12T00:17:09.869Z",
+  "totalScripts": 871,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17789,6 +17789,44 @@
       "forks": 0,
       "owner": "Fernando2603",
       "code": "```cpp\n; ============================================\n; Repository: Fernando2603/AutoHotkey\n; ============================================\n; URL: https://github.com/Fernando2603/AutoHotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 syntax for Sublime Text 4.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fernando2603/AutoHotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fernando2603/AutoHotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AutoHotkey>\n\n; Example initialization\nclass AutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AutoHotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyExample()\n```"
+    },
+    {
+      "id": "github-1493230798",
+      "title": "mac-style-window-switcher",
+      "category": "GitHub Repository",
+      "description": "macOS-style app and window switcher for Windows, built with AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-11T22:01:28Z",
+      "lastModified": "2026-12-11T22:03:33Z",
+      "source": "github",
+      "url": "https://github.com/SrAburrido/mac-style-window-switcher",
+      "stars": 0,
+      "forks": 0,
+      "owner": "SrAburrido",
+      "code": "```cpp\n; ============================================\n; Repository: SrAburrido/mac-style-window-switcher\n; ============================================\n; URL: https://github.com/SrAburrido/mac-style-window-switcher\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: MIT License\n;\n; Description:\n; macOS-style app and window switcher for Windows, built with AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/SrAburrido/mac-style-window-switcher.git\n;\n; Option 2: Download ZIP\n;   https://github.com/SrAburrido/mac-style-window-switcher/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <mac-style-window-switcher>\n\n; Example initialization\nclass MacStyleWindowSwitcherExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"mac-style-window-switcher loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MacStyleWindowSwitcherExample()\n```"
+    },
+    {
+      "id": "github-1493085424",
+      "title": "copilot-autoclick",
+      "category": "GitHub Repository",
+      "description": "Clicks GitHub Copilot's confirmation buttons in VS Code on Windows (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-11T19:14:42Z",
+      "lastModified": "2026-12-11T19:14:50Z",
+      "source": "github",
+      "url": "https://github.com/kgilpin/copilot-autoclick",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kgilpin",
+      "code": "```cpp\n; ============================================\n; Repository: kgilpin/copilot-autoclick\n; ============================================\n; URL: https://github.com/kgilpin/copilot-autoclick\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: MIT License\n;\n; Description:\n; Clicks GitHub Copilot's confirmation buttons in VS Code on Windows (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kgilpin/copilot-autoclick.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kgilpin/copilot-autoclick/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <copilot-autoclick>\n\n; Example initialization\nclass CopilotAutoclickExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"copilot-autoclick loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CopilotAutoclickExample()\n```"
     }
   ]
 }
