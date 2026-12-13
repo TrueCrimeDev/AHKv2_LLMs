@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-13T12:08:36.777Z",
-  "totalScripts": 878,
+  "lastUpdated": "2026-12-13T18:07:33.544Z",
+  "totalScripts": 879,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17975,6 +17975,25 @@
       "forks": 0,
       "owner": "Doneagle422",
       "code": "```cpp\n; ============================================\n; Repository: Doneagle422/musket-defender-unit-buyer\n; ============================================\n; URL: https://github.com/Doneagle422/musket-defender-unit-buyer\n; Stars: 0 | Forks: 0\n; Last Updated: 12/13/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 macro for Roblox Musket Defender. It checks the Soldiers shop and buys the rarities you pick (Epic, Legendary, Mythic). Press F6 to start or stop. Free, made by Doneagle422.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Doneagle422/musket-defender-unit-buyer.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Doneagle422/musket-defender-unit-buyer/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <musket-defender-unit-buyer>\n\n; Example initialization\nclass MusketDefenderUnitBuyerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"musket-defender-unit-buyer loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MusketDefenderUnitBuyerExample()\n```"
+    },
+    {
+      "id": "github-1495014680",
+      "title": "RegionShot",
+      "category": "GitHub Repository",
+      "description": "Windows tool: screenshot a screen region straight to the clipboard with Win+M / Win+B, paste with Win+N (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-13T12:44:06Z",
+      "lastModified": "2026-12-13T12:44:17Z",
+      "source": "github",
+      "url": "https://github.com/almadani-dev/RegionShot",
+      "stars": 0,
+      "forks": 0,
+      "owner": "almadani-dev",
+      "code": "```cpp\n; ============================================\n; Repository: almadani-dev/RegionShot\n; ============================================\n; URL: https://github.com/almadani-dev/RegionShot\n; Stars: 0 | Forks: 0\n; Last Updated: 12/13/2026\n; License: Not specified\n;\n; Description:\n; Windows tool: screenshot a screen region straight to the clipboard with Win+M / Win+B, paste with Win+N (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/almadani-dev/RegionShot.git\n;\n; Option 2: Download ZIP\n;   https://github.com/almadani-dev/RegionShot/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RegionShot>\n\n; Example initialization\nclass RegionshotExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RegionShot loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RegionshotExample()\n```"
     }
   ]
 }
