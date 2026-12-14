@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T00:18:55.715Z",
-  "totalScripts": 880,
+  "lastUpdated": "2026-12-14T06:16:01.968Z",
+  "totalScripts": 881,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18022,6 +18022,25 @@
       "forks": 0,
       "owner": "TRYINGTHINGSYO",
       "code": "```cpp\n; ============================================\n; Repository: TRYINGTHINGSYO/hotbar-seller-script\n; ============================================\n; URL: https://github.com/TRYINGTHINGSYO/hotbar-seller-script\n; Stars: 0 | Forks: 0\n; Last Updated: 12/13/2026\n; License: GNU General Public License v2.0\n;\n; Description:\n; Windows AutoHotkey v2 macro for a selectable range of Minecraft hotbar slots, with a configurable toggle key and a clipboard-based auction command.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/TRYINGTHINGSYO/hotbar-seller-script.git\n;\n; Option 2: Download ZIP\n;   https://github.com/TRYINGTHINGSYO/hotbar-seller-script/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hotbar-seller-script>\n\n; Example initialization\nclass HotbarSellerScriptExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hotbar-seller-script loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HotbarSellerScriptExample()\n```"
+    },
+    {
+      "id": "github-1495734419",
+      "title": "auto-copy-on-select",
+      "category": "GitHub Repository",
+      "description": "AutoCopyOnSelect：滑鼠選取文字就自動複製，快速鍵可自訂（Windows，AutoHotkey v2）",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-14T02:44:23Z",
+      "lastModified": "2026-12-14T02:57:22Z",
+      "source": "github",
+      "url": "https://github.com/asemia/auto-copy-on-select",
+      "stars": 0,
+      "forks": 0,
+      "owner": "asemia",
+      "code": "```cpp\n; ============================================\n; Repository: asemia/auto-copy-on-select\n; ============================================\n; URL: https://github.com/asemia/auto-copy-on-select\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: Not specified\n;\n; Description:\n; AutoCopyOnSelect：滑鼠選取文字就自動複製，快速鍵可自訂（Windows，AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/asemia/auto-copy-on-select.git\n;\n; Option 2: Download ZIP\n;   https://github.com/asemia/auto-copy-on-select/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <auto-copy-on-select>\n\n; Example initialization\nclass AutoCopyOnSelectExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"auto-copy-on-select loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutoCopyOnSelectExample()\n```"
     }
   ]
 }
