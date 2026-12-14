@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-13T18:07:33.544Z",
-  "totalScripts": 879,
+  "lastUpdated": "2026-12-14T00:18:55.715Z",
+  "totalScripts": 880,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16212,22 +16212,26 @@
     },
     {
       "id": "github-1475530497",
-      "title": "AirPodsFastConnect",
+      "title": "airpods-fast-connect",
       "category": "GitHub Repository",
-      "description": "Windows 11: one hotkey to switch AirPods from iPhone to PC (AutoHotkey v2)",
+      "description": "Windows 11 で、1つのキーで AirPods を iPhone から PC へつなぎ替える（AutoHotkey v2）",
       "tags": [
         "github",
-        "repository"
+        "repository",
+        "airpods",
+        "autohotkey",
+        "bluetooth",
+        "windows"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-28T11:58:26Z",
-      "lastModified": "2026-11-28T11:59:41Z",
+      "lastModified": "2026-12-13T20:15:30Z",
       "source": "github",
-      "url": "https://github.com/taqwq/AirPodsFastConnect",
+      "url": "https://github.com/taqwq/airpods-fast-connect",
       "stars": 0,
       "forks": 0,
       "owner": "taqwq",
-      "code": "```cpp\n; ============================================\n; Repository: taqwq/AirPodsFastConnect\n; ============================================\n; URL: https://github.com/taqwq/AirPodsFastConnect\n; Stars: 0 | Forks: 0\n; Last Updated: 11/28/2026\n; License: MIT License\n;\n; Description:\n; Windows 11: one hotkey to switch AirPods from iPhone to PC (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/taqwq/AirPodsFastConnect.git\n;\n; Option 2: Download ZIP\n;   https://github.com/taqwq/AirPodsFastConnect/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AirPodsFastConnect>\n\n; Example initialization\nclass AirpodsfastconnectExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AirPodsFastConnect loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AirpodsfastconnectExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: taqwq/airpods-fast-connect\n; ============================================\n; URL: https://github.com/taqwq/airpods-fast-connect\n; Stars: 0 | Forks: 0\n; Last Updated: 12/13/2026\n; License: MIT License\n;\n; Description:\n; Windows 11 で、1つのキーで AirPods を iPhone から PC へつなぎ替える（AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/taqwq/airpods-fast-connect.git\n;\n; Option 2: Download ZIP\n;   https://github.com/taqwq/airpods-fast-connect/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <airpods-fast-connect>\n\n; Example initialization\nclass AirpodsFastConnectExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"airpods-fast-connect loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AirpodsFastConnectExample()\n```"
     },
     {
       "id": "github-1475422870",
@@ -17994,6 +17998,30 @@
       "forks": 0,
       "owner": "almadani-dev",
       "code": "```cpp\n; ============================================\n; Repository: almadani-dev/RegionShot\n; ============================================\n; URL: https://github.com/almadani-dev/RegionShot\n; Stars: 0 | Forks: 0\n; Last Updated: 12/13/2026\n; License: Not specified\n;\n; Description:\n; Windows tool: screenshot a screen region straight to the clipboard with Win+M / Win+B, paste with Win+N (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/almadani-dev/RegionShot.git\n;\n; Option 2: Download ZIP\n;   https://github.com/almadani-dev/RegionShot/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RegionShot>\n\n; Example initialization\nclass RegionshotExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RegionShot loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RegionshotExample()\n```"
+    },
+    {
+      "id": "github-1327197669",
+      "title": "hotbar-seller-script",
+      "category": "GitHub Repository",
+      "description": "Windows AutoHotkey v2 macro for a selectable range of Minecraft hotbar slots, with a configurable toggle key and a clipboard-based auction command.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "macro",
+        "minecraft",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-08-07T22:01:41Z",
+      "lastModified": "2026-12-13T21:30:08Z",
+      "source": "github",
+      "url": "https://github.com/TRYINGTHINGSYO/hotbar-seller-script",
+      "stars": 0,
+      "forks": 0,
+      "owner": "TRYINGTHINGSYO",
+      "code": "```cpp\n; ============================================\n; Repository: TRYINGTHINGSYO/hotbar-seller-script\n; ============================================\n; URL: https://github.com/TRYINGTHINGSYO/hotbar-seller-script\n; Stars: 0 | Forks: 0\n; Last Updated: 12/13/2026\n; License: GNU General Public License v2.0\n;\n; Description:\n; Windows AutoHotkey v2 macro for a selectable range of Minecraft hotbar slots, with a configurable toggle key and a clipboard-based auction command.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/TRYINGTHINGSYO/hotbar-seller-script.git\n;\n; Option 2: Download ZIP\n;   https://github.com/TRYINGTHINGSYO/hotbar-seller-script/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hotbar-seller-script>\n\n; Example initialization\nclass HotbarSellerScriptExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hotbar-seller-script loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HotbarSellerScriptExample()\n```"
     }
   ]
 }
