@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T12:10:13.032Z",
-  "totalScripts": 882,
+  "lastUpdated": "2026-12-14T18:07:22.020Z",
+  "totalScripts": 886,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -17748,13 +17748,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-11T10:52:24Z",
-      "lastModified": "2026-12-11T10:52:39Z",
+      "lastModified": "2026-12-14T12:44:21Z",
       "source": "github",
       "url": "https://github.com/Vince42/ahk-desktop-toolbox",
       "stars": 0,
       "forks": 0,
       "owner": "Vince42",
-      "code": "```cpp\n; ============================================\n; Repository: Vince42/ahk-desktop-toolbox\n; ============================================\n; URL: https://github.com/Vince42/ahk-desktop-toolbox\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: Not specified\n;\n; Description:\n; Windows desktop shortcuts for AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Vince42/ahk-desktop-toolbox.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Vince42/ahk-desktop-toolbox/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-desktop-toolbox>\n\n; Example initialization\nclass AhkDesktopToolboxExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-desktop-toolbox loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkDesktopToolboxExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: Vince42/ahk-desktop-toolbox\n; ============================================\n; URL: https://github.com/Vince42/ahk-desktop-toolbox\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: MIT License\n;\n; Description:\n; Windows desktop shortcuts for AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Vince42/ahk-desktop-toolbox.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Vince42/ahk-desktop-toolbox/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-desktop-toolbox>\n\n; Example initialization\nclass AhkDesktopToolboxExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-desktop-toolbox loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkDesktopToolboxExample()\n```"
     },
     {
       "id": "github-1492255114",
@@ -18060,6 +18060,82 @@
       "forks": 0,
       "owner": "yishipi",
       "code": "```cpp\n; ============================================\n; Repository: yishipi/WinExtensions\n; ============================================\n; URL: https://github.com/yishipi/WinExtensions\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: Not specified\n;\n; Description:\n; Lightweight, zero-injection Windows Explorer productivity extensions built with AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/yishipi/WinExtensions.git\n;\n; Option 2: Download ZIP\n;   https://github.com/yishipi/WinExtensions/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <WinExtensions>\n\n; Example initialization\nclass WinextensionsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"WinExtensions loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WinextensionsExample()\n```"
+    },
+    {
+      "id": "github-1496431622",
+      "title": "RebuildThumbNails",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script: type ;clearthumbs to clear the Windows thumbnail cache and restart File Explorer.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-14T14:15:48Z",
+      "lastModified": "2026-12-14T14:17:54Z",
+      "source": "github",
+      "url": "https://github.com/smogmanus1/RebuildThumbNails",
+      "stars": 0,
+      "forks": 0,
+      "owner": "smogmanus1",
+      "code": "```cpp\n; ============================================\n; Repository: smogmanus1/RebuildThumbNails\n; ============================================\n; URL: https://github.com/smogmanus1/RebuildThumbNails\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script: type ;clearthumbs to clear the Windows thumbnail cache and restart File Explorer.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/smogmanus1/RebuildThumbNails.git\n;\n; Option 2: Download ZIP\n;   https://github.com/smogmanus1/RebuildThumbNails/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RebuildThumbNails>\n\n; Example initialization\nclass RebuildthumbnailsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RebuildThumbNails loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RebuildthumbnailsExample()\n```"
+    },
+    {
+      "id": "github-1496306913",
+      "title": "Autohotkey_Lib",
+      "category": "GitHub Repository",
+      "description": "Standard Library for Autohotkey v2",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-14T12:34:23Z",
+      "lastModified": "2026-12-14T13:03:58Z",
+      "source": "github",
+      "url": "https://github.com/nkruzan/Autohotkey_Lib",
+      "stars": 0,
+      "forks": 0,
+      "owner": "nkruzan",
+      "code": "```cpp\n; ============================================\n; Repository: nkruzan/Autohotkey_Lib\n; ============================================\n; URL: https://github.com/nkruzan/Autohotkey_Lib\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: Not specified\n;\n; Description:\n; Standard Library for Autohotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/nkruzan/Autohotkey_Lib.git\n;\n; Option 2: Download ZIP\n;   https://github.com/nkruzan/Autohotkey_Lib/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Autohotkey_Lib>\n\n; Example initialization\nclass AutohotkeyLibExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Autohotkey_Lib loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyLibExample()\n```"
+    },
+    {
+      "id": "github-1496309792",
+      "title": "ai-dock",
+      "category": "GitHub Repository",
+      "description": "Windows floating AI app dock (AutoHotkey v2) with live quota and context window telemetry",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-14T12:36:47Z",
+      "lastModified": "2026-12-14T14:19:57Z",
+      "source": "github",
+      "url": "https://github.com/Kevin-NJU/ai-dock",
+      "stars": 1,
+      "forks": 0,
+      "owner": "Kevin-NJU",
+      "code": "```cpp\n; ============================================\n; Repository: Kevin-NJU/ai-dock\n; ============================================\n; URL: https://github.com/Kevin-NJU/ai-dock\n; Stars: 1 | Forks: 0\n; Last Updated: 12/14/2026\n; License: MIT License\n;\n; Description:\n; Windows floating AI app dock (AutoHotkey v2) with live quota and context window telemetry\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Kevin-NJU/ai-dock.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Kevin-NJU/ai-dock/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ai-dock>\n\n; Example initialization\nclass AiDockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ai-dock loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AiDockExample()\n```"
+    },
+    {
+      "id": "github-1496279260",
+      "title": "VibeClicker",
+      "category": "GitHub Repository",
+      "description": "This little program was created and tested to work with the game Valheim. I was tired of the spam-clicking. It was built with AutoHotkey V2, Notepad++ and some AI to learn the script-language.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-14T12:09:58Z",
+      "lastModified": "2026-12-14T12:32:35Z",
+      "source": "github",
+      "url": "https://github.com/Erimell07/VibeClicker",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Erimell07",
+      "code": "```cpp\n; ============================================\n; Repository: Erimell07/VibeClicker\n; ============================================\n; URL: https://github.com/Erimell07/VibeClicker\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: MIT License\n;\n; Description:\n; This little program was created and tested to work with the game Valheim. I was tired of the spam-clicking. It was built with AutoHotkey V2, Notepad++ and some AI to learn the script-language.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Erimell07/VibeClicker.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Erimell07/VibeClicker/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <VibeClicker>\n\n; Example initialization\nclass VibeclickerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"VibeClicker loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := VibeclickerExample()\n```"
     }
   ]
 }
