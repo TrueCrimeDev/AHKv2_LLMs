@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T12:09:42.464Z",
+  "lastUpdated": "2026-12-15T18:08:00.625Z",
   "totalScripts": 894,
   "categories": [
     "GUI",
@@ -18245,11 +18245,16 @@
       "description": "Lightweight Windows 11 AutoHotkey v2.0 script manager, launcher & focus mode utility",
       "tags": [
         "github",
-        "repository"
+        "repository",
+        "ahk-v2",
+        "autohotkey",
+        "productivity",
+        "script-manager",
+        "windows-11"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T11:53:24Z",
-      "lastModified": "2026-12-15T12:04:39Z",
+      "lastModified": "2026-12-15T12:11:00Z",
       "source": "github",
       "url": "https://github.com/KareemAnasTaha/AHK-Manager-Enhanced",
       "stars": 0,
@@ -18297,13 +18302,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-15T07:05:17Z",
+      "lastModified": "2026-12-15T14:16:06Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     }
   ]
 }
