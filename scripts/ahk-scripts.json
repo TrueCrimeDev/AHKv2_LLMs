@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T00:17:40.494Z",
-  "totalScripts": 887,
+  "lastUpdated": "2026-12-15T06:11:47.101Z",
+  "totalScripts": 891,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18110,13 +18110,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-14T12:36:47Z",
-      "lastModified": "2026-12-14T14:19:57Z",
+      "lastModified": "2026-12-15T05:34:03Z",
       "source": "github",
       "url": "https://github.com/Kevin-NJU/ai-dock",
       "stars": 1,
       "forks": 0,
       "owner": "Kevin-NJU",
-      "code": "```cpp\n; ============================================\n; Repository: Kevin-NJU/ai-dock\n; ============================================\n; URL: https://github.com/Kevin-NJU/ai-dock\n; Stars: 1 | Forks: 0\n; Last Updated: 12/14/2026\n; License: MIT License\n;\n; Description:\n; Windows floating AI app dock (AutoHotkey v2) with live quota and context window telemetry\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Kevin-NJU/ai-dock.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Kevin-NJU/ai-dock/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ai-dock>\n\n; Example initialization\nclass AiDockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ai-dock loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AiDockExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: Kevin-NJU/ai-dock\n; ============================================\n; URL: https://github.com/Kevin-NJU/ai-dock\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: MIT License\n;\n; Description:\n; Windows floating AI app dock (AutoHotkey v2) with live quota and context window telemetry\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Kevin-NJU/ai-dock.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Kevin-NJU/ai-dock/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ai-dock>\n\n; Example initialization\nclass AiDockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ai-dock loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AiDockExample()\n```"
     },
     {
       "id": "github-1496279260",
@@ -18161,6 +18161,82 @@
       "forks": 0,
       "owner": "tdimarzio",
       "code": "```cpp\n; ============================================\n; Repository: tdimarzio/middle-click-doubleclick\n; ============================================\n; URL: https://github.com/tdimarzio/middle-click-doubleclick\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script that turns the middle mouse button into a double-click everywhere except games.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tdimarzio/middle-click-doubleclick.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tdimarzio/middle-click-doubleclick/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <middle-click-doubleclick>\n\n; Example initialization\nclass MiddleClickDoubleclickExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"middle-click-doubleclick loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MiddleClickDoubleclickExample()\n```"
+    },
+    {
+      "id": "github-1497183587",
+      "title": "DragonCommander",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 helper: type commands to Dragon Professional 16 as if spoken",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T02:53:56Z",
+      "lastModified": "2026-12-15T03:13:00Z",
+      "source": "github",
+      "url": "https://github.com/kestrxl/DragonCommander",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kestrxl",
+      "code": "```cpp\n; ============================================\n; Repository: kestrxl/DragonCommander\n; ============================================\n; URL: https://github.com/kestrxl/DragonCommander\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 helper: type commands to Dragon Professional 16 as if spoken\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kestrxl/DragonCommander.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kestrxl/DragonCommander/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <DragonCommander>\n\n; Example initialization\nclass DragoncommanderExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"DragonCommander loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DragoncommanderExample()\n```"
+    },
+    {
+      "id": "github-1497081111",
+      "title": "insert-date",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 date picker that pastes a date in your chosen format. Keyboard driven, single file, no admin rights.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T00:43:57Z",
+      "lastModified": "2026-12-15T02:55:34Z",
+      "source": "github",
+      "url": "https://github.com/kestrxl/insert-date",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kestrxl",
+      "code": "```cpp\n; ============================================\n; Repository: kestrxl/insert-date\n; ============================================\n; URL: https://github.com/kestrxl/insert-date\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 date picker that pastes a date in your chosen format. Keyboard driven, single file, no admin rights.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kestrxl/insert-date.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kestrxl/insert-date/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <insert-date>\n\n; Example initialization\nclass InsertDateExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"insert-date loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := InsertDateExample()\n```"
+    },
+    {
+      "id": "github-1497065084",
+      "title": "keynav-onscreen-keyboard",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 on-screen keyboard you drive entirely from the keyboard: arrows, Tab, Enter, F6",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T00:21:59Z",
+      "lastModified": "2026-12-15T00:24:03Z",
+      "source": "github",
+      "url": "https://github.com/kestrxl/keynav-onscreen-keyboard",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kestrxl",
+      "code": "```cpp\n; ============================================\n; Repository: kestrxl/keynav-onscreen-keyboard\n; ============================================\n; URL: https://github.com/kestrxl/keynav-onscreen-keyboard\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 on-screen keyboard you drive entirely from the keyboard: arrows, Tab, Enter, F6\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kestrxl/keynav-onscreen-keyboard.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kestrxl/keynav-onscreen-keyboard/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <keynav-onscreen-keyboard>\n\n; Example initialization\nclass KeynavOnscreenKeyboardExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"keynav-onscreen-keyboard loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := KeynavOnscreenKeyboardExample()\n```"
+    },
+    {
+      "id": "github-1497062248",
+      "title": "live-captions-transcriber",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script that saves Windows Live Captions to a text transcript",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T00:18:26Z",
+      "lastModified": "2026-12-15T00:19:58Z",
+      "source": "github",
+      "url": "https://github.com/kestrxl/live-captions-transcriber",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kestrxl",
+      "code": "```cpp\n; ============================================\n; Repository: kestrxl/live-captions-transcriber\n; ============================================\n; URL: https://github.com/kestrxl/live-captions-transcriber\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 script that saves Windows Live Captions to a text transcript\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kestrxl/live-captions-transcriber.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kestrxl/live-captions-transcriber/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <live-captions-transcriber>\n\n; Example initialization\nclass LiveCaptionsTranscriberExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"live-captions-transcriber loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LiveCaptionsTranscriberExample()\n```"
     }
   ]
 }
