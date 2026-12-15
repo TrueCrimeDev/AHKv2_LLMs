@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T18:07:22.020Z",
-  "totalScripts": 886,
+  "lastUpdated": "2026-12-15T00:17:40.494Z",
+  "totalScripts": 887,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18136,6 +18136,31 @@
       "forks": 0,
       "owner": "Erimell07",
       "code": "```cpp\n; ============================================\n; Repository: Erimell07/VibeClicker\n; ============================================\n; URL: https://github.com/Erimell07/VibeClicker\n; Stars: 0 | Forks: 0\n; Last Updated: 12/14/2026\n; License: MIT License\n;\n; Description:\n; This little program was created and tested to work with the game Valheim. I was tired of the spam-clicking. It was built with AutoHotkey V2, Notepad++ and some AI to learn the script-language.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Erimell07/VibeClicker.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Erimell07/VibeClicker/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <VibeClicker>\n\n; Example initialization\nclass VibeclickerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"VibeClicker loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := VibeclickerExample()\n```"
+    },
+    {
+      "id": "github-1497050535",
+      "title": "middle-click-doubleclick",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script that turns the middle mouse button into a double-click everywhere except games.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-script",
+        "autohotkey-scripts",
+        "autohotkey-v2",
+        "mouse",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T00:03:12Z",
+      "lastModified": "2026-12-15T00:17:01Z",
+      "source": "github",
+      "url": "https://github.com/tdimarzio/middle-click-doubleclick",
+      "stars": 1,
+      "forks": 0,
+      "owner": "tdimarzio",
+      "code": "```cpp\n; ============================================\n; Repository: tdimarzio/middle-click-doubleclick\n; ============================================\n; URL: https://github.com/tdimarzio/middle-click-doubleclick\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script that turns the middle mouse button into a double-click everywhere except games.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tdimarzio/middle-click-doubleclick.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tdimarzio/middle-click-doubleclick/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <middle-click-doubleclick>\n\n; Example initialization\nclass MiddleClickDoubleclickExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"middle-click-doubleclick loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MiddleClickDoubleclickExample()\n```"
     }
   ]
 }
