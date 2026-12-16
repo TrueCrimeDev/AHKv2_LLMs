@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-16T06:08:24.379Z",
-  "totalScripts": 897,
+  "lastUpdated": "2026-12-16T12:07:24.026Z",
+  "totalScripts": 899,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18372,6 +18372,44 @@
       "forks": 0,
       "owner": "kestrxl",
       "code": "```cpp\n; ============================================\n; Repository: kestrxl/insert-symbol\n; ============================================\n; URL: https://github.com/kestrxl/insert-symbol\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 symbol insertion script\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kestrxl/insert-symbol.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kestrxl/insert-symbol/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <insert-symbol>\n\n; Example initialization\nclass InsertSymbolExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"insert-symbol loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := InsertSymbolExample()\n```"
+    },
+    {
+      "id": "github-1498935706",
+      "title": "ahk-dual-monitor-tools",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 tools for Windows dual-monitor setups: open apps on the monitor you clicked, per-monitor Show desktop, desktop icons on the second monitor",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-16T08:23:50Z",
+      "lastModified": "2026-12-16T08:24:04Z",
+      "source": "github",
+      "url": "https://github.com/trinhcaoson3152006/ahk-dual-monitor-tools",
+      "stars": 0,
+      "forks": 0,
+      "owner": "trinhcaoson3152006",
+      "code": "```cpp\n; ============================================\n; Repository: trinhcaoson3152006/ahk-dual-monitor-tools\n; ============================================\n; URL: https://github.com/trinhcaoson3152006/ahk-dual-monitor-tools\n; Stars: 0 | Forks: 0\n; Last Updated: 12/16/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 tools for Windows dual-monitor setups: open apps on the monitor you clicked, per-monitor Show desktop, desktop icons on the second monitor\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/trinhcaoson3152006/ahk-dual-monitor-tools.git\n;\n; Option 2: Download ZIP\n;   https://github.com/trinhcaoson3152006/ahk-dual-monitor-tools/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-dual-monitor-tools>\n\n; Example initialization\nclass AhkDualMonitorToolsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-dual-monitor-tools loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkDualMonitorToolsExample()\n```"
+    },
+    {
+      "id": "github-1498831616",
+      "title": "Tavern-Man",
+      "category": "GitHub Repository",
+      "description": "Lightweight AutoHotkey v2 configuration manager and process wrapper for SillyTavern on Windows.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-16T06:40:02Z",
+      "lastModified": "2026-12-16T09:29:04Z",
+      "source": "github",
+      "url": "https://github.com/Fooly-Cooly/Tavern-Man",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Fooly-Cooly",
+      "code": "```cpp\n; ============================================\n; Repository: Fooly-Cooly/Tavern-Man\n; ============================================\n; URL: https://github.com/Fooly-Cooly/Tavern-Man\n; Stars: 0 | Forks: 0\n; Last Updated: 12/16/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; Lightweight AutoHotkey v2 configuration manager and process wrapper for SillyTavern on Windows.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fooly-Cooly/Tavern-Man.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fooly-Cooly/Tavern-Man/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Tavern-Man>\n\n; Example initialization\nclass TavernManExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Tavern-Man loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TavernManExample()\n```"
     }
   ]
 }
