@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-15T18:08:00.625Z",
-  "totalScripts": 894,
+  "lastUpdated": "2026-12-16T00:15:49.928Z",
+  "totalScripts": 897,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18309,6 +18309,63 @@
       "forks": 0,
       "owner": "fuyumura2ono",
       "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+    },
+    {
+      "id": "github-1496761742",
+      "title": "AHK-Trumpet",
+      "category": "GitHub Repository",
+      "description": "Lightweight Windows 10 volume tray icon and per-app audio router (EarTrumpet-style) in AutoHotkey v2",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-14T18:42:49Z",
+      "lastModified": "2026-12-15T22:25:46Z",
+      "source": "github",
+      "url": "https://github.com/kbc8090/AHK-Trumpet",
+      "stars": 1,
+      "forks": 0,
+      "owner": "kbc8090",
+      "code": "```cpp\n; ============================================\n; Repository: kbc8090/AHK-Trumpet\n; ============================================\n; URL: https://github.com/kbc8090/AHK-Trumpet\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; Lightweight Windows 10 volume tray icon and per-app audio router (EarTrumpet-style) in AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kbc8090/AHK-Trumpet.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kbc8090/AHK-Trumpet/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AHK-Trumpet>\n\n; Example initialization\nclass AhkTrumpetExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AHK-Trumpet loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkTrumpetExample()\n```"
+    },
+    {
+      "id": "github-1498366801",
+      "title": "This_is",
+      "category": "GitHub Repository",
+      "description": "GrokSnip: hold the middle mouse button (or CapsLock) and drag to snip the screen straight into a Grok chat (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T21:10:37Z",
+      "lastModified": "2026-12-15T21:11:18Z",
+      "source": "github",
+      "url": "https://github.com/chippybrown/This_is",
+      "stars": 0,
+      "forks": 0,
+      "owner": "chippybrown",
+      "code": "```cpp\n; ============================================\n; Repository: chippybrown/This_is\n; ============================================\n; URL: https://github.com/chippybrown/This_is\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: MIT License\n;\n; Description:\n; GrokSnip: hold the middle mouse button (or CapsLock) and drag to snip the screen straight into a Grok chat (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/chippybrown/This_is.git\n;\n; Option 2: Download ZIP\n;   https://github.com/chippybrown/This_is/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <This_is>\n\n; Example initialization\nclass ThisIsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"This_is loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ThisIsExample()\n```"
+    },
+    {
+      "id": "github-1497079811",
+      "title": "insert-symbol",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 symbol insertion script",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-15T00:42:11Z",
+      "lastModified": "2026-12-15T21:31:54Z",
+      "source": "github",
+      "url": "https://github.com/kestrxl/insert-symbol",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kestrxl",
+      "code": "```cpp\n; ============================================\n; Repository: kestrxl/insert-symbol\n; ============================================\n; URL: https://github.com/kestrxl/insert-symbol\n; Stars: 0 | Forks: 0\n; Last Updated: 12/15/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 symbol insertion script\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kestrxl/insert-symbol.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kestrxl/insert-symbol/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <insert-symbol>\n\n; Example initialization\nclass InsertSymbolExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"insert-symbol loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := InsertSymbolExample()\n```"
     }
   ]
 }
