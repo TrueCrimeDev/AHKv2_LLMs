@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-16",
  "tasks": 36,
  "cases": 181,
  "cat_totals": {
@@ -228,6 +228,33 @@
    "rank": 8
   },
   {
+   "stem": "GPT-6-3_Astra",
+   "display": "GPT-6.3 Astra",
+   "provider": "OpenAI",
+   "solved": 36,
+   "cases": 181,
+   "case_tot": 181,
+   "parse_fail": 0,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 6,
+    "data": 6,
+    "datetime": 6,
+    "numbers": 6,
+    "regex": 6,
+    "strings": 6
+   },
+   "tiers": {
+    "easy": 12,
+    "hard": 12,
+    "mid": 12
+   },
+   "price_out": 40.0,
+   "rank": 9
+  },
+  {
    "stem": "Gemini_4_Carbon",
    "display": "Gemini 4 Carbon",
    "provider": "Google",
@@ -252,7 +279,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 9
+   "rank": 10
   },
   {
    "stem": "Gemini_4_Hydrogen",
@@ -279,7 +306,7 @@
     "mid": 12
    },
    "price_out": 7.5,
-   "rank": 10
+   "rank": 11
   },
   {
    "stem": "Gemini_4_Neon",
@@ -306,7 +333,7 @@
     "mid": 12
    },
    "price_out": 15.0,
-   "rank": 11
+   "rank": 12
   },
   {
    "stem": "Ergo_1-0",
@@ -333,7 +360,7 @@
     "mid": 12
    },
    "price_out": 3.0,
-   "rank": 12
+   "rank": 13
   },
   {
    "stem": "Gemini_3-8_Flash",
@@ -360,7 +387,7 @@
     "mid": 12
    },
    "price_out": 3.75,
-   "rank": 13
+   "rank": 14
   },
   {
    "stem": "Gemini_4_Argon",
@@ -387,7 +414,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 14
+   "rank": 15
   },
   {
    "stem": "DeepSeek_V4-1_Flash_1017",
@@ -414,7 +441,7 @@
     "mid": 12
    },
    "price_out": 0.6,
-   "rank": 15
+   "rank": 16
   },
   {
    "stem": "Particle_1",
@@ -441,7 +468,7 @@
     "mid": 12
    },
    "price_out": 0.5,
-   "rank": 16
+   "rank": 17
   },
   {
    "stem": "GPT-5-6_Sol_Pro",
@@ -468,7 +495,7 @@
     "mid": 12
    },
    "price_out": 30.0,
-   "rank": 17
+   "rank": 18
   },
   {
    "stem": "GPT-5-5",
@@ -495,7 +522,7 @@
     "mid": 12
    },
    "price_out": 30.0,
-   "rank": 18
+   "rank": 19
   },
   {
    "stem": "Grok_4-6",
@@ -522,7 +549,7 @@
     "mid": 12
    },
    "price_out": 6.0,
-   "rank": 19
+   "rank": 20
   },
   {
    "stem": "Nex_N2-6",
@@ -549,7 +576,7 @@
     "mid": 12
    },
    "price_out": 0.4,
-   "rank": 20
+   "rank": 21
   },
   {
    "stem": "Sonnet_5-5",
@@ -576,7 +603,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 21
+   "rank": 22
   },
   {
    "stem": "GPT-5-6_Sol",
@@ -603,7 +630,7 @@
     "mid": 12
    },
    "price_out": 30.0,
-   "rank": 22
+   "rank": 23
   },
   {
    "stem": "GPT-5-6_Luna_Pro",
@@ -630,7 +657,7 @@
     "mid": 11
    },
    "price_out": 6.0,
-   "rank": 23
+   "rank": 24
   },
   {
    "stem": "Inkling_2_Small",
@@ -657,7 +684,7 @@
     "mid": 11
    },
    "price_out": 1.0,
-   "rank": 24
+   "rank": 25
   },
   {
    "stem": "GPT-6_Sol",
@@ -684,7 +711,7 @@
     "mid": 12
    },
    "price_out": 10.0,
-   "rank": 25
+   "rank": 26
   },
   {
    "stem": "GPT-6_Luna",
@@ -711,7 +738,7 @@
     "mid": 11
    },
    "price_out": 0.5,
-   "rank": 26
+   "rank": 27
   },
   {
    "stem": "GPT-6_Luna_Pro",
@@ -738,7 +765,7 @@
     "mid": 12
    },
    "price_out": null,
-   "rank": 27
+   "rank": 28
   },
   {
    "stem": "Claude_Fable_5",
@@ -765,7 +792,7 @@
     "mid": 11
    },
    "price_out": 50.0,
-   "rank": 28
+   "rank": 29
   },
   {
    "stem": "Qwen_4_Max",
@@ -792,7 +819,7 @@
     "mid": 12
    },
    "price_out": 4.275,
-   "rank": 29
+   "rank": 30
   },
   {
    "stem": "DeepSeek_V4-1_Flash",
@@ -819,7 +846,7 @@
     "mid": 11
    },
    "price_out": 0.89,
-   "rank": 30
+   "rank": 31
   },
   {
    "stem": "Kimi_K3",
@@ -846,7 +873,7 @@
     "mid": 11
    },
    "price_out": 15.0,
-   "rank": 31
+   "rank": 32
   },
   {
    "stem": "Muse_Ember",
@@ -873,7 +900,7 @@
     "mid": 11
    },
    "price_out": 0.5,
-   "rank": 32
+   "rank": 33
   },
   {
    "stem": "Gemini_3-7_Flash",
@@ -900,7 +927,7 @@
     "mid": 11
    },
    "price_out": 1.875,
-   "rank": 33
+   "rank": 34
   },
   {
    "stem": "GPT-5-6_Luna",
@@ -927,7 +954,7 @@
     "mid": 11
    },
    "price_out": 6.0,
-   "rank": 34
+   "rank": 35
   },
   {
    "stem": "Muse_Wonder",
@@ -954,7 +981,7 @@
     "mid": 12
    },
    "price_out": 20.0,
-   "rank": 35
+   "rank": 36
   },
   {
    "stem": "Ox_Alpha",
@@ -981,7 +1008,7 @@
     "mid": 12
    },
    "price_out": 0,
-   "rank": 36
+   "rank": 37
   },
   {
    "stem": "Opus_5-5",
@@ -1008,7 +1035,7 @@
     "mid": 10
    },
    "price_out": 20.0,
-   "rank": 37
+   "rank": 38
   },
   {
    "stem": "MiMo_V2-6_Pro",
@@ -1035,7 +1062,7 @@
     "mid": 11
    },
    "price_out": 0.87,
-   "rank": 38
+   "rank": 39
   },
   {
    "stem": "Gemini_3-6_Flash",
@@ -1062,7 +1089,7 @@
     "mid": 11
    },
    "price_out": 7.5,
-   "rank": 39
+   "rank": 40
   },
   {
    "stem": "Qwen_3-8_Max_Prime",
@@ -1089,7 +1116,7 @@
     "mid": 11
    },
    "price_out": 12.0,
-   "rank": 40
+   "rank": 41
   },
   {
    "stem": "Beam_1-0",
@@ -1116,7 +1143,7 @@
     "mid": 10
    },
    "price_out": 1.0,
-   "rank": 41
+   "rank": 42
   },
   {
    "stem": "GPT-5-6_Terra",
@@ -1143,7 +1170,7 @@
     "mid": 10
    },
    "price_out": 15.0,
-   "rank": 42
+   "rank": 43
   },
   {
    "stem": "Muse_Ember_1-1_Free",
@@ -1170,7 +1197,7 @@
     "mid": 11
    },
    "price_out": 0,
-   "rank": 43
+   "rank": 44
   },
   {
    "stem": "Haiku_5-5",
@@ -1197,7 +1224,34 @@
     "mid": 11
    },
    "price_out": 0.5,
-   "rank": 44
+   "rank": 45
+  },
+  {
+   "stem": "DeepSeek_V4-1_Flash_1214",
+   "display": "DeepSeek V4.1 Flash 1214",
+   "provider": "DeepSeek",
+   "solved": 32,
+   "cases": 161,
+   "case_tot": 181,
+   "parse_fail": 1,
+   "rules": null,
+   "repair": null,
+   "cc": null,
+   "cats": {
+    "algorithms": 6,
+    "data": 5,
+    "datetime": 4,
+    "numbers": 6,
+    "regex": 6,
+    "strings": 5
+   },
+   "tiers": {
+    "easy": 11,
+    "hard": 11,
+    "mid": 10
+   },
+   "price_out": 0.6,
+   "rank": 46
   },
   {
    "stem": "GLM-5-4",
@@ -1224,7 +1278,7 @@
     "mid": 12
    },
    "price_out": 4.4,
-   "rank": 45
+   "rank": 47
   },
   {
    "stem": "Gemini_3-1_Pro",
@@ -1251,7 +1305,7 @@
     "mid": 11
    },
    "price_out": 12.0,
-   "rank": 46
+   "rank": 48
   },
   {
    "stem": "GPT-5-6_Terra_Pro",
@@ -1278,7 +1332,7 @@
     "mid": 12
    },
    "price_out": 15.0,
-   "rank": 47
+   "rank": 49
   },
   {
    "stem": "Grok_4-7",
@@ -1305,7 +1359,7 @@
     "mid": 10
    },
    "price_out": 6.0,
-   "rank": 48
+   "rank": 50
   },
   {
    "stem": "Claude_Fable_5-1",
@@ -1332,7 +1386,7 @@
     "mid": 9
    },
    "price_out": 50.0,
-   "rank": 49
+   "rank": 51
   },
   {
    "stem": "GLM-5-3_FlashX",
@@ -1359,7 +1413,7 @@
     "mid": 12
    },
    "price_out": 1.25,
-   "rank": 50
+   "rank": 52
   },
   {
    "stem": "Grok_4-5",
@@ -1386,7 +1440,7 @@
     "mid": 10
    },
    "price_out": 6.0,
-   "rank": 51
+   "rank": 53
   },
   {
    "stem": "Kimi_K2-6",
@@ -1413,7 +1467,7 @@
     "mid": 11
    },
    "price_out": 4.0,
-   "rank": 52
+   "rank": 54
   },
   {
    "stem": "DeepSeek_V4_Pro_0813",
@@ -1440,7 +1494,7 @@
     "mid": 12
    },
    "price_out": 0.87,
-   "rank": 53
+   "rank": 55
   },
   {
    "stem": "MiniMax_M4",
@@ -1467,7 +1521,7 @@
     "mid": 10
    },
    "price_out": 3.1,
-   "rank": 54
+   "rank": 56
   },
   {
    "stem": "Muse_Spark_1-1",
@@ -1494,7 +1548,7 @@
     "mid": 10
    },
    "price_out": 4.25,
-   "rank": 55
+   "rank": 57
   },
   {
    "stem": "Opus_4-8",
@@ -1521,7 +1575,7 @@
     "mid": 11
    },
    "price_out": 25.0,
-   "rank": 56
+   "rank": 58
   },
   {
    "stem": "ERNIE_5-5_Flash_Free",
@@ -1548,7 +1602,7 @@
     "mid": 12
    },
    "price_out": 0,
-   "rank": 57
+   "rank": 59
   },
   {
    "stem": "Grok_4-3",
@@ -1575,7 +1629,7 @@
     "mid": 10
    },
    "price_out": 2.5,
-   "rank": 58
+   "rank": 60
   },
   {
    "stem": "Grok_Latest",
@@ -1602,7 +1656,7 @@
     "mid": 9
    },
    "price_out": 6.0,
-   "rank": 59
+   "rank": 61
   },
   {
    "stem": "MiMo_V2-6_Flash_MOPD",
@@ -1629,7 +1683,7 @@
     "mid": 9
    },
    "price_out": 0.5,
-   "rank": 60
+   "rank": 62
   },
   {
    "stem": "Aion_3-0",
@@ -1656,7 +1710,7 @@
     "mid": 11
    },
    "price_out": 6.0,
-   "rank": 61
+   "rank": 63
   },
   {
    "stem": "Hy4_Flash",
@@ -1683,7 +1737,7 @@
     "mid": 10
    },
    "price_out": 0.14,
-   "rank": 62
+   "rank": 64
   },
   {
    "stem": "Aion_3-5_Mini",
@@ -1710,7 +1764,7 @@
     "mid": 11
    },
    "price_out": 1.4,
-   "rank": 63
+   "rank": 65
   },
   {
    "stem": "Ling_3-1_Flash",
@@ -1737,7 +1791,7 @@
     "mid": 10
    },
    "price_out": 0.18,
-   "rank": 64
+   "rank": 66
   },
   {
    "stem": "MiniMax_M3",
@@ -1764,7 +1818,7 @@
     "mid": 9
    },
    "price_out": 1.2,
-   "rank": 65
+   "rank": 67
   },
   {
    "stem": "Sonnet_4-6",
@@ -1791,7 +1845,7 @@
     "mid": 9
    },
    "price_out": 15.0,
-   "rank": 66
+   "rank": 68
   },
   {
    "stem": "GLM-5",
@@ -1818,7 +1872,7 @@
     "mid": 7
    },
    "price_out": 1.92,
-   "rank": 67
+   "rank": 69
   },
   {
    "stem": "GLM-5-2",
@@ -1845,7 +1899,7 @@
     "mid": 7
    },
    "price_out": 3.0,
-   "rank": 68
+   "rank": 70
   },
   {
    "stem": "Qwen_4_35B_A3B",
@@ -1872,7 +1926,7 @@
     "mid": 10
    },
    "price_out": 0.36,
-   "rank": 69
+   "rank": 71
   },
   {
    "stem": "Step_5",
@@ -1899,7 +1953,7 @@
     "mid": 9
    },
    "price_out": 2.7,
-   "rank": 70
+   "rank": 72
   },
   {
    "stem": "GLM-5-3_Prime",
@@ -1926,7 +1980,7 @@
     "mid": 10
    },
    "price_out": 8.8,
-   "rank": 71
+   "rank": 73
   },
   {
    "stem": "MiMo_V2-6_Flash",
@@ -1953,7 +2007,7 @@
     "mid": 10
    },
    "price_out": 0.28,
-   "rank": 72
+   "rank": 74
   },
   {
    "stem": "Aion_3-0_Mini",
@@ -1980,7 +2034,7 @@
     "mid": 7
    },
    "price_out": 1.4,
-   "rank": 73
+   "rank": 75
   },
   {
    "stem": "GPT-5-1",
@@ -2007,7 +2061,7 @@
     "mid": 9
    },
    "price_out": 10.0,
-   "rank": 74
+   "rank": 76
   },
   {
    "stem": "Inkling",
@@ -2034,7 +2088,7 @@
     "mid": 9
    },
    "price_out": 4.05,
-   "rank": 75
+   "rank": 77
   },
   {
    "stem": "Hy3_Free",
@@ -2061,7 +2115,7 @@
     "mid": 9
    },
    "price_out": 0,
-   "rank": 76
+   "rank": 78
   },
   {
    "stem": "DeepSeek_V4_Pro",
@@ -2088,7 +2142,7 @@
     "mid": 9
    },
    "price_out": 0.87,
-   "rank": 77
+   "rank": 79
   },
   {
    "stem": "Gemini_3-5_Flash_Lite",
@@ -2115,7 +2169,7 @@
     "mid": 8
    },
    "price_out": 2.5,
-   "rank": 78
+   "rank": 80
   },
   {
    "stem": "Auto_Router",
@@ -2142,7 +2196,7 @@
     "mid": 5
    },
    "price_out": null,
-   "rank": 79
+   "rank": 81
   },
   {
    "stem": "Hy3",
@@ -2169,7 +2223,7 @@
     "mid": 7
    },
    "price_out": 0.58,
-   "rank": 80
+   "rank": 82
   },
   {
    "stem": "LongCat_2-0",
@@ -2196,7 +2250,7 @@
     "mid": 6
    },
    "price_out": 1.2,
-   "rank": 81
+   "rank": 83
   },
   {
    "stem": "Mistral_Large_4",
@@ -2223,7 +2277,7 @@
     "mid": 6
    },
    "price_out": 2.09,
-   "rank": 82
+   "rank": 84
   },
   {
    "stem": "Midm_K_3-0_Pro",
@@ -2250,7 +2304,7 @@
     "mid": 7
    },
    "price_out": 0.8,
-   "rank": 83
+   "rank": 85
   },
   {
    "stem": "Solar_Mini_4-5",
@@ -2277,7 +2331,7 @@
     "mid": 6
    },
    "price_out": 0.04,
-   "rank": 84
+   "rank": 86
   },
   {
    "stem": "Nex_N2-5_Pro",
@@ -2304,7 +2358,7 @@
     "mid": 5
    },
    "price_out": 0.25,
-   "rank": 85
+   "rank": 87
   },
   {
    "stem": "LingSante_3-1_Air_VL",
@@ -2331,7 +2385,7 @@
     "mid": 4
    },
    "price_out": 0.18,
-   "rank": 86
+   "rank": 88
   },
   {
    "stem": "Qwen3_Coder",
@@ -2358,7 +2412,7 @@
     "mid": 5
    },
    "price_out": 1.8,
-   "rank": 87
+   "rank": 89
   },
   {
    "stem": "Qwen_3-8_Omni_Flash",
@@ -2385,7 +2439,7 @@
     "mid": 5
    },
    "price_out": 0.47,
-   "rank": 88
+   "rank": 90
   },
   {
    "stem": "Nex_N2-5_Mini",
@@ -2412,7 +2466,7 @@
     "mid": 5
    },
    "price_out": 0.1,
-   "rank": 89
+   "rank": 91
   },
   {
    "stem": "MiniMax_M3-1_Flash",
@@ -2439,7 +2493,7 @@
     "mid": 5
    },
    "price_out": 0.3,
-   "rank": 90
+   "rank": 92
   },
   {
    "stem": "Inkling_2_Mini",
@@ -2466,7 +2520,7 @@
     "mid": 3
    },
    "price_out": 0.3,
-   "rank": 91
+   "rank": 93
   },
   {
    "stem": "Ripple_65B",
@@ -2493,7 +2547,7 @@
     "mid": 4
    },
    "price_out": 0.3,
-   "rank": 92
+   "rank": 94
   },
   {
    "stem": "DaisyRose_27B",
@@ -2520,7 +2574,7 @@
     "mid": 5
    },
    "price_out": 1.88,
-   "rank": 93
+   "rank": 95
   },
   {
    "stem": "Nemotron_3-5_Super_VL",
@@ -2547,7 +2601,7 @@
     "mid": 3
    },
    "price_out": 0.47,
-   "rank": 94
+   "rank": 96
   },
   {
    "stem": "Solar_Pro_4_Contributor",
@@ -2574,7 +2628,7 @@
     "mid": 2
    },
    "price_out": 0.36,
-   "rank": 95
+   "rank": 97
   },
   {
    "stem": "Flint_1-0_Free",
@@ -2601,7 +2655,7 @@
     "mid": 5
    },
    "price_out": 0,
-   "rank": 96
+   "rank": 98
   },
   {
    "stem": "Mistral_Large_3",
@@ -2628,7 +2682,7 @@
     "mid": 2
    },
    "price_out": 1.5,
-   "rank": 97
+   "rank": 99
   },
   {
    "stem": "Solar_Mini_4",
@@ -2655,7 +2709,7 @@
     "mid": 4
    },
    "price_out": 0.2,
-   "rank": 98
+   "rank": 100
   },
   {
    "stem": "Laguna_XS_2-1_Free",
@@ -2682,7 +2736,7 @@
     "mid": 2
    },
    "price_out": 0,
-   "rank": 99
+   "rank": 101
   },
   {
    "stem": "Laguna_XS_2-1",
@@ -2709,7 +2763,7 @@
     "mid": 2
    },
    "price_out": 0.12,
-   "rank": 100
+   "rank": 102
   },
   {
    "stem": "Command_A_Plus",
@@ -2736,7 +2790,7 @@
     "mid": 1
    },
    "price_out": 1.5,
-   "rank": 101
+   "rank": 103
   },
   {
    "stem": "Motif_3",
@@ -2763,7 +2817,7 @@
     "mid": 0
    },
    "price_out": 1.2,
-   "rank": 102
+   "rank": 104
   },
   {
    "stem": "Bonsai_2_27B",
@@ -2790,7 +2844,7 @@
     "mid": 2
    },
    "price_out": 0.5,
-   "rank": 103
+   "rank": 105
   },
   {
    "stem": "Flint_1-1_Free",
@@ -2817,7 +2871,7 @@
     "mid": 0
    },
    "price_out": 0,
-   "rank": 104
+   "rank": 106
   },
   {
    "stem": "Ling_3-2_Air",
@@ -2844,7 +2898,7 @@
     "mid": 0
    },
    "price_out": 1.0,
-   "rank": 105
+   "rank": 107
   },
   {
    "stem": "LFM_2-5_24B",
@@ -2871,7 +2925,7 @@
     "mid": 0
    },
    "price_out": 0.7,
-   "rank": 106
+   "rank": 108
   },
   {
    "stem": "Bonsai_2_9B",
@@ -2898,7 +2952,7 @@
     "mid": 0
    },
    "price_out": 0.13,
-   "rank": 107
+   "rank": 109
   },
   {
    "stem": "LFM_3_1-7B",
@@ -2925,7 +2979,7 @@
     "mid": 0
    },
    "price_out": 0.2,
-   "rank": 108
+   "rank": 110
   }
  ]
 }
