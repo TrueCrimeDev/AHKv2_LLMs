@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T06:08:53.326Z",
+  "lastUpdated": "2026-12-17T12:06:00.774Z",
   "totalScripts": 899,
   "categories": [
     "GUI",
@@ -17782,17 +17782,21 @@
       "description": "AutoHotkey v2 syntax for Sublime Text 4.",
       "tags": [
         "github",
-        "repository"
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "sublime-syntax",
+        "sublime-text-4"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-28T06:20:06Z",
-      "lastModified": "2026-12-11T08:54:39Z",
+      "lastModified": "2026-12-17T07:40:48Z",
       "source": "github",
       "url": "https://github.com/Fernando2603/AutoHotkey",
       "stars": 0,
       "forks": 0,
       "owner": "Fernando2603",
-      "code": "```cpp\n; ============================================\n; Repository: Fernando2603/AutoHotkey\n; ============================================\n; URL: https://github.com/Fernando2603/AutoHotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 syntax for Sublime Text 4.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fernando2603/AutoHotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fernando2603/AutoHotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AutoHotkey>\n\n; Example initialization\nclass AutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AutoHotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: Fernando2603/AutoHotkey\n; ============================================\n; URL: https://github.com/Fernando2603/AutoHotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 syntax for Sublime Text 4.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fernando2603/AutoHotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fernando2603/AutoHotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AutoHotkey>\n\n; Example initialization\nclass AutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AutoHotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyExample()\n```"
     },
     {
       "id": "github-1493230798",
