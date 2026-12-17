@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T12:06:00.774Z",
-  "totalScripts": 899,
+  "lastUpdated": "2026-12-17T18:05:23.678Z",
+  "totalScripts": 902,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -16358,7 +16358,7 @@
     },
     {
       "id": "github-1476238976",
-      "title": "wenjeInput",
+      "title": "input",
       "category": "GitHub Repository",
       "description": "面向 IDE、AI Agent 与终端多场景的 AutoHotkey v2 中文输入自动规则脚本",
       "tags": [
@@ -16367,13 +16367,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-11-29T03:59:38Z",
-      "lastModified": "2026-11-29T03:59:49Z",
+      "lastModified": "2026-12-17T14:05:11Z",
       "source": "github",
-      "url": "https://github.com/XGWNJE/wenjeInput",
+      "url": "https://github.com/XGWNJE/input",
       "stars": 0,
       "forks": 0,
       "owner": "XGWNJE",
-      "code": "```cpp\n; ============================================\n; Repository: XGWNJE/wenjeInput\n; ============================================\n; URL: https://github.com/XGWNJE/wenjeInput\n; Stars: 0 | Forks: 0\n; Last Updated: 11/29/2026\n; License: Not specified\n;\n; Description:\n; 面向 IDE、AI Agent 与终端多场景的 AutoHotkey v2 中文输入自动规则脚本\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/XGWNJE/wenjeInput.git\n;\n; Option 2: Download ZIP\n;   https://github.com/XGWNJE/wenjeInput/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <wenjeInput>\n\n; Example initialization\nclass WenjeinputExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"wenjeInput loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WenjeinputExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: XGWNJE/input\n; ============================================\n; URL: https://github.com/XGWNJE/input\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: Not specified\n;\n; Description:\n; 面向 IDE、AI Agent 与终端多场景的 AutoHotkey v2 中文输入自动规则脚本\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/XGWNJE/input.git\n;\n; Option 2: Download ZIP\n;   https://github.com/XGWNJE/input/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <input>\n\n; Example initialization\nclass InputExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"input loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := InputExample()\n```"
     },
     {
       "id": "github-1476505909",
@@ -18420,6 +18420,69 @@
       "forks": 0,
       "owner": "Fooly-Cooly",
       "code": "```cpp\n; ============================================\n; Repository: Fooly-Cooly/Tavern-Man\n; ============================================\n; URL: https://github.com/Fooly-Cooly/Tavern-Man\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; Lightweight AutoHotkey v2 configuration manager and process wrapper for SillyTavern on Windows.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fooly-Cooly/Tavern-Man.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fooly-Cooly/Tavern-Man/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Tavern-Man>\n\n; Example initialization\nclass TavernManExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Tavern-Man loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TavernManExample()\n```"
+    },
+    {
+      "id": "github-1500776296",
+      "title": "Windows-Gaming-Laptop-OSD-Overlay",
+      "category": "GitHub Repository",
+      "description": "Gaming Laptop OSD Overlay for Windows with Battery Monitoring, Charging Alerts and Automatic ECO, Balanced and Performance Modes using AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "battery-monitor",
+        "gaming-laptop",
+        "gaming-overlay",
+        "performance-mode"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-17T14:23:39Z",
+      "lastModified": "2026-12-17T15:13:29Z",
+      "source": "github",
+      "url": "https://github.com/karthikumm/Windows-Gaming-Laptop-OSD-Overlay",
+      "stars": 0,
+      "forks": 0,
+      "owner": "karthikumm",
+      "code": "```cpp\n; ============================================\n; Repository: karthikumm/Windows-Gaming-Laptop-OSD-Overlay\n; ============================================\n; URL: https://github.com/karthikumm/Windows-Gaming-Laptop-OSD-Overlay\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: MIT License\n;\n; Description:\n; Gaming Laptop OSD Overlay for Windows with Battery Monitoring, Charging Alerts and Automatic ECO, Balanced and Performance Modes using AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/karthikumm/Windows-Gaming-Laptop-OSD-Overlay.git\n;\n; Option 2: Download ZIP\n;   https://github.com/karthikumm/Windows-Gaming-Laptop-OSD-Overlay/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Windows-Gaming-Laptop-OSD-Overlay>\n\n; Example initialization\nclass WindowsGamingLaptopOsdOverlayExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Windows-Gaming-Laptop-OSD-Overlay loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WindowsGamingLaptopOsdOverlayExample()\n```"
+    },
+    {
+      "id": "github-1500807501",
+      "title": "browser-tab-arrows",
+      "category": "GitHub Repository",
+      "description": "Switch tabs with Ctrl + Left or Right in Chrome, Edge, Firefox and Brave on Windows using AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-17T14:48:15Z",
+      "lastModified": "2026-12-17T14:48:26Z",
+      "source": "github",
+      "url": "https://github.com/adithybommanahalli-ui/browser-tab-arrows",
+      "stars": 0,
+      "forks": 0,
+      "owner": "adithybommanahalli-ui",
+      "code": "```cpp\n; ============================================\n; Repository: adithybommanahalli-ui/browser-tab-arrows\n; ============================================\n; URL: https://github.com/adithybommanahalli-ui/browser-tab-arrows\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: Not specified\n;\n; Description:\n; Switch tabs with Ctrl + Left or Right in Chrome, Edge, Firefox and Brave on Windows using AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/adithybommanahalli-ui/browser-tab-arrows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/adithybommanahalli-ui/browser-tab-arrows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <browser-tab-arrows>\n\n; Example initialization\nclass BrowserTabArrowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"browser-tab-arrows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BrowserTabArrowsExample()\n```"
+    },
+    {
+      "id": "github-1500680995",
+      "title": "GeneXus18-Dark-Hotkey",
+      "category": "GitHub Repository",
+      "description": "Modo oscuro para el IDE de GeneXus 18 con AutoHotkey v2 (Magnification API)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-17T13:06:24Z",
+      "lastModified": "2026-12-17T13:06:38Z",
+      "source": "github",
+      "url": "https://github.com/olmeange/GeneXus18-Dark-Hotkey",
+      "stars": 0,
+      "forks": 0,
+      "owner": "olmeange",
+      "code": "```cpp\n; ============================================\n; Repository: olmeange/GeneXus18-Dark-Hotkey\n; ============================================\n; URL: https://github.com/olmeange/GeneXus18-Dark-Hotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: MIT License\n;\n; Description:\n; Modo oscuro para el IDE de GeneXus 18 con AutoHotkey v2 (Magnification API)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/olmeange/GeneXus18-Dark-Hotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/olmeange/GeneXus18-Dark-Hotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <GeneXus18-Dark-Hotkey>\n\n; Example initialization\nclass Genexus18DarkHotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"GeneXus18-Dark-Hotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Genexus18DarkHotkeyExample()\n```"
     }
   ]
 }
