@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-16T18:06:16.766Z",
+  "lastUpdated": "2026-12-17T00:12:34.643Z",
   "totalScripts": 899,
   "categories": [
     "GUI",
@@ -18399,17 +18399,23 @@
       "description": "Lightweight AutoHotkey v2 configuration manager and process wrapper for SillyTavern on Windows.",
       "tags": [
         "github",
-        "repository"
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "gui",
+        "llm",
+        "nodejs",
+        "sillytavern"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-16T06:40:02Z",
-      "lastModified": "2026-12-16T09:29:04Z",
+      "lastModified": "2026-12-17T00:09:26Z",
       "source": "github",
       "url": "https://github.com/Fooly-Cooly/Tavern-Man",
       "stars": 0,
       "forks": 0,
       "owner": "Fooly-Cooly",
-      "code": "```cpp\n; ============================================\n; Repository: Fooly-Cooly/Tavern-Man\n; ============================================\n; URL: https://github.com/Fooly-Cooly/Tavern-Man\n; Stars: 0 | Forks: 0\n; Last Updated: 12/16/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; Lightweight AutoHotkey v2 configuration manager and process wrapper for SillyTavern on Windows.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fooly-Cooly/Tavern-Man.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fooly-Cooly/Tavern-Man/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Tavern-Man>\n\n; Example initialization\nclass TavernManExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Tavern-Man loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TavernManExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: Fooly-Cooly/Tavern-Man\n; ============================================\n; URL: https://github.com/Fooly-Cooly/Tavern-Man\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; Lightweight AutoHotkey v2 configuration manager and process wrapper for SillyTavern on Windows.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Fooly-Cooly/Tavern-Man.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Fooly-Cooly/Tavern-Man/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Tavern-Man>\n\n; Example initialization\nclass TavernManExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Tavern-Man loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TavernManExample()\n```"
     }
   ]
 }
