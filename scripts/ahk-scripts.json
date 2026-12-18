@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-18T12:07:18.500Z",
-  "totalScripts": 902,
+  "lastUpdated": "2026-12-18T18:06:36.325Z",
+  "totalScripts": 903,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18457,13 +18457,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-17T14:48:15Z",
-      "lastModified": "2026-12-17T14:48:26Z",
+      "lastModified": "2026-12-18T12:46:38Z",
       "source": "github",
       "url": "https://github.com/adithybommanahalli-ui/browser-tab-arrows",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "adithybommanahalli-ui",
-      "code": "```cpp\n; ============================================\n; Repository: adithybommanahalli-ui/browser-tab-arrows\n; ============================================\n; URL: https://github.com/adithybommanahalli-ui/browser-tab-arrows\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: Not specified\n;\n; Description:\n; Switch tabs with Ctrl + Left or Right in Chrome, Edge, Firefox and Brave on Windows using AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/adithybommanahalli-ui/browser-tab-arrows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/adithybommanahalli-ui/browser-tab-arrows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <browser-tab-arrows>\n\n; Example initialization\nclass BrowserTabArrowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"browser-tab-arrows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BrowserTabArrowsExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: adithybommanahalli-ui/browser-tab-arrows\n; ============================================\n; URL: https://github.com/adithybommanahalli-ui/browser-tab-arrows\n; Stars: 1 | Forks: 0\n; Last Updated: 12/18/2026\n; License: Not specified\n;\n; Description:\n; Switch tabs with Ctrl + Left or Right in Chrome, Edge, Firefox and Brave on Windows using AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/adithybommanahalli-ui/browser-tab-arrows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/adithybommanahalli-ui/browser-tab-arrows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <browser-tab-arrows>\n\n; Example initialization\nclass BrowserTabArrowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"browser-tab-arrows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BrowserTabArrowsExample()\n```"
     },
     {
       "id": "github-1500680995",
@@ -18483,6 +18483,25 @@
       "forks": 0,
       "owner": "olmeange",
       "code": "```cpp\n; ============================================\n; Repository: olmeange/GeneXus18-Dark-Hotkey\n; ============================================\n; URL: https://github.com/olmeange/GeneXus18-Dark-Hotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/17/2026\n; License: MIT License\n;\n; Description:\n; Modo oscuro para el IDE de GeneXus 18 con AutoHotkey v2 (Magnification API)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/olmeange/GeneXus18-Dark-Hotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/olmeange/GeneXus18-Dark-Hotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <GeneXus18-Dark-Hotkey>\n\n; Example initialization\nclass Genexus18DarkHotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"GeneXus18-Dark-Hotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Genexus18DarkHotkeyExample()\n```"
+    },
+    {
+      "id": "github-1502362441",
+      "title": "Amazing-Binder",
+      "category": "GitHub Repository",
+      "description": "RP-биндер для AMAZING ONLINE (CRMP), AutoHotkey v2",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-18T17:39:13Z",
+      "lastModified": "2026-12-18T17:56:52Z",
+      "source": "github",
+      "url": "https://github.com/GigaNBk/Amazing-Binder",
+      "stars": 1,
+      "forks": 0,
+      "owner": "GigaNBk",
+      "code": "```cpp\n; ============================================\n; Repository: GigaNBk/Amazing-Binder\n; ============================================\n; URL: https://github.com/GigaNBk/Amazing-Binder\n; Stars: 1 | Forks: 0\n; Last Updated: 12/18/2026\n; License: MIT License\n;\n; Description:\n; RP-биндер для AMAZING ONLINE (CRMP), AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/GigaNBk/Amazing-Binder.git\n;\n; Option 2: Download ZIP\n;   https://github.com/GigaNBk/Amazing-Binder/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Amazing-Binder>\n\n; Example initialization\nclass AmazingBinderExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Amazing-Binder loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AmazingBinderExample()\n```"
     }
   ]
 }
