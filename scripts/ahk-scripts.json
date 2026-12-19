@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-19T06:07:36.950Z",
-  "totalScripts": 909,
+  "lastUpdated": "2026-12-19T12:06:14.871Z",
+  "totalScripts": 912,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18495,13 +18495,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-18T17:39:13Z",
-      "lastModified": "2026-12-18T17:56:52Z",
+      "lastModified": "2026-12-19T11:04:13Z",
       "source": "github",
       "url": "https://github.com/GigaNBk/Amazing-Binder",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "owner": "GigaNBk",
-      "code": "```cpp\n; ============================================\n; Repository: GigaNBk/Amazing-Binder\n; ============================================\n; URL: https://github.com/GigaNBk/Amazing-Binder\n; Stars: 1 | Forks: 0\n; Last Updated: 12/18/2026\n; License: MIT License\n;\n; Description:\n; RP-биндер для AMAZING ONLINE (CRMP), AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/GigaNBk/Amazing-Binder.git\n;\n; Option 2: Download ZIP\n;   https://github.com/GigaNBk/Amazing-Binder/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Amazing-Binder>\n\n; Example initialization\nclass AmazingBinderExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Amazing-Binder loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AmazingBinderExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: GigaNBk/Amazing-Binder\n; ============================================\n; URL: https://github.com/GigaNBk/Amazing-Binder\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; RP-биндер для AMAZING ONLINE (CRMP), AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/GigaNBk/Amazing-Binder.git\n;\n; Option 2: Download ZIP\n;   https://github.com/GigaNBk/Amazing-Binder/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Amazing-Binder>\n\n; Example initialization\nclass AmazingBinderExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Amazing-Binder loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AmazingBinderExample()\n```"
     },
     {
       "id": "github-1502546195",
@@ -18622,6 +18622,63 @@
       "forks": 0,
       "owner": "cjwopweverdas-droid",
       "code": "```cpp\n; ============================================\n; Repository: cjwopweverdas-droid/MacroRecorder\n; ============================================\n; URL: https://github.com/cjwopweverdas-droid/MacroRecorder\n; Stars: 1 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; Windows 鼠标/键盘宏录制与回放工具（AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/cjwopweverdas-droid/MacroRecorder.git\n;\n; Option 2: Download ZIP\n;   https://github.com/cjwopweverdas-droid/MacroRecorder/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MacroRecorder>\n\n; Example initialization\nclass MacrorecorderExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MacroRecorder loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MacrorecorderExample()\n```"
+    },
+    {
+      "id": "github-1503091796",
+      "title": "pinyin-tones",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script that converts numbered pinyin to tone marks",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-19T09:50:27Z",
+      "lastModified": "2026-12-19T09:51:28Z",
+      "source": "github",
+      "url": "https://github.com/benjamin-awd/pinyin-tones",
+      "stars": 0,
+      "forks": 0,
+      "owner": "benjamin-awd",
+      "code": "```cpp\n; ============================================\n; Repository: benjamin-awd/pinyin-tones\n; ============================================\n; URL: https://github.com/benjamin-awd/pinyin-tones\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 script that converts numbered pinyin to tone marks\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/benjamin-awd/pinyin-tones.git\n;\n; Option 2: Download ZIP\n;   https://github.com/benjamin-awd/pinyin-tones/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <pinyin-tones>\n\n; Example initialization\nclass PinyinTonesExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"pinyin-tones loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PinyinTonesExample()\n```"
+    },
+    {
+      "id": "github-1503037539",
+      "title": "QuickPhrases-AHK",
+      "category": "GitHub Repository",
+      "description": "Windows 常用语助手，支持鼠标旁弹窗、自定义快捷键、分类搜索和一键填入。基于 AutoHotkey v2。",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-19T08:45:18Z",
+      "lastModified": "2026-12-19T08:45:26Z",
+      "source": "github",
+      "url": "https://github.com/Sean2025aa/QuickPhrases-AHK",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Sean2025aa",
+      "code": "```cpp\n; ============================================\n; Repository: Sean2025aa/QuickPhrases-AHK\n; ============================================\n; URL: https://github.com/Sean2025aa/QuickPhrases-AHK\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; Windows 常用语助手，支持鼠标旁弹窗、自定义快捷键、分类搜索和一键填入。基于 AutoHotkey v2。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Sean2025aa/QuickPhrases-AHK.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Sean2025aa/QuickPhrases-AHK/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <QuickPhrases-AHK>\n\n; Example initialization\nclass QuickphrasesAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"QuickPhrases-AHK loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := QuickphrasesAhkExample()\n```"
+    },
+    {
+      "id": "github-1502958028",
+      "title": "ClipboardCycle",
+      "category": "GitHub Repository",
+      "description": "A lightweight AutoHotkey v2 clipboard manager that lets you cycle through previously copied text using customizable keyboard shortcuts.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-19T07:02:43Z",
+      "lastModified": "2026-12-19T07:49:53Z",
+      "source": "github",
+      "url": "https://github.com/hyyboyamaan/ClipboardCycle",
+      "stars": 1,
+      "forks": 0,
+      "owner": "hyyboyamaan",
+      "code": "```cpp\n; ============================================\n; Repository: hyyboyamaan/ClipboardCycle\n; ============================================\n; URL: https://github.com/hyyboyamaan/ClipboardCycle\n; Stars: 1 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; A lightweight AutoHotkey v2 clipboard manager that lets you cycle through previously copied text using customizable keyboard shortcuts.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/hyyboyamaan/ClipboardCycle.git\n;\n; Option 2: Download ZIP\n;   https://github.com/hyyboyamaan/ClipboardCycle/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ClipboardCycle>\n\n; Example initialization\nclass ClipboardcycleExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ClipboardCycle loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ClipboardcycleExample()\n```"
     }
   ]
 }
