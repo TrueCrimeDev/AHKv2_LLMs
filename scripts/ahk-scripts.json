@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-18T18:06:36.325Z",
-  "totalScripts": 903,
+  "lastUpdated": "2026-12-19T00:12:40.286Z",
+  "totalScripts": 905,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18502,6 +18502,44 @@
       "forks": 0,
       "owner": "GigaNBk",
       "code": "```cpp\n; ============================================\n; Repository: GigaNBk/Amazing-Binder\n; ============================================\n; URL: https://github.com/GigaNBk/Amazing-Binder\n; Stars: 1 | Forks: 0\n; Last Updated: 12/18/2026\n; License: MIT License\n;\n; Description:\n; RP-биндер для AMAZING ONLINE (CRMP), AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/GigaNBk/Amazing-Binder.git\n;\n; Option 2: Download ZIP\n;   https://github.com/GigaNBk/Amazing-Binder/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Amazing-Binder>\n\n; Example initialization\nclass AmazingBinderExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Amazing-Binder loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AmazingBinderExample()\n```"
+    },
+    {
+      "id": "github-1502546195",
+      "title": "macOS-Shortcuts-onWindows",
+      "category": "GitHub Repository",
+      "description": "Use macOS keyboard shortcuts (Cmd/Option) on Windows - AutoHotkey v2 script incl. Cmd+L",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-18T20:53:26Z",
+      "lastModified": "2026-12-18T20:53:35Z",
+      "source": "github",
+      "url": "https://github.com/joschua8/macOS-Shortcuts-onWindows",
+      "stars": 0,
+      "forks": 0,
+      "owner": "joschua8",
+      "code": "```cpp\n; ============================================\n; Repository: joschua8/macOS-Shortcuts-onWindows\n; ============================================\n; URL: https://github.com/joschua8/macOS-Shortcuts-onWindows\n; Stars: 0 | Forks: 0\n; Last Updated: 12/18/2026\n; License: MIT License\n;\n; Description:\n; Use macOS keyboard shortcuts (Cmd/Option) on Windows - AutoHotkey v2 script incl. Cmd+L\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/joschua8/macOS-Shortcuts-onWindows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/joschua8/macOS-Shortcuts-onWindows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <macOS-Shortcuts-onWindows>\n\n; Example initialization\nclass MacosShortcutsOnwindowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"macOS-Shortcuts-onWindows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MacosShortcutsOnwindowsExample()\n```"
+    },
+    {
+      "id": "github-1502434201",
+      "title": "win-like-xfce",
+      "category": "GitHub Repository",
+      "description": "XFCE-style Alt+drag window move/resize for Windows (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-18T18:49:05Z",
+      "lastModified": "2026-12-18T18:51:08Z",
+      "source": "github",
+      "url": "https://github.com/makhnanov/win-like-xfce",
+      "stars": 0,
+      "forks": 0,
+      "owner": "makhnanov",
+      "code": "```cpp\n; ============================================\n; Repository: makhnanov/win-like-xfce\n; ============================================\n; URL: https://github.com/makhnanov/win-like-xfce\n; Stars: 0 | Forks: 0\n; Last Updated: 12/18/2026\n; License: Not specified\n;\n; Description:\n; XFCE-style Alt+drag window move/resize for Windows (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/makhnanov/win-like-xfce.git\n;\n; Option 2: Download ZIP\n;   https://github.com/makhnanov/win-like-xfce/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <win-like-xfce>\n\n; Example initialization\nclass WinLikeXfceExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"win-like-xfce loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WinLikeXfceExample()\n```"
     }
   ]
 }
