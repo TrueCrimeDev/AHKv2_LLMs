@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-20T12:06:19.396Z",
-  "totalScripts": 915,
+  "lastUpdated": "2026-12-20T18:06:10.591Z",
+  "totalScripts": 918,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18738,6 +18738,63 @@
       "forks": 0,
       "owner": "delphixt",
       "code": "```cpp\n; ============================================\n; Repository: delphixt/TRunner\n; ============================================\n; URL: https://github.com/delphixt/TRunner\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: Not specified\n;\n; Description:\n; TRunner - AutoHotkey v2 圆形快捷菜单与效率工具\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/delphixt/TRunner.git\n;\n; Option 2: Download ZIP\n;   https://github.com/delphixt/TRunner/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <TRunner>\n\n; Example initialization\nclass TrunnerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"TRunner loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TrunnerExample()\n```"
+    },
+    {
+      "id": "github-1504634314",
+      "title": "R2-Online-AHK-Macro",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 macro for R2 Online",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-20T17:19:47Z",
+      "lastModified": "2026-12-20T17:26:35Z",
+      "source": "github",
+      "url": "https://github.com/nigalahs/R2-Online-AHK-Macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "nigalahs",
+      "code": "```cpp\n; ============================================\n; Repository: nigalahs/R2-Online-AHK-Macro\n; ============================================\n; URL: https://github.com/nigalahs/R2-Online-AHK-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 macro for R2 Online\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/nigalahs/R2-Online-AHK-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/nigalahs/R2-Online-AHK-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <R2-Online-AHK-Macro>\n\n; Example initialization\nclass R2OnlineAhkMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"R2-Online-AHK-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := R2OnlineAhkMacroExample()\n```"
+    },
+    {
+      "id": "github-1504492696",
+      "title": "DialogTerminal",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 终端浮窗工具：一键唤出多个终端浮窗，支持网格排布与 Ctrl+P 启动切换 TUI 工具",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-20T15:01:05Z",
+      "lastModified": "2026-12-20T15:01:15Z",
+      "source": "github",
+      "url": "https://github.com/jobmailliang-dev/DialogTerminal",
+      "stars": 0,
+      "forks": 0,
+      "owner": "jobmailliang-dev",
+      "code": "```cpp\n; ============================================\n; Repository: jobmailliang-dev/DialogTerminal\n; ============================================\n; URL: https://github.com/jobmailliang-dev/DialogTerminal\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: GNU General Public License v2.0\n;\n; Description:\n; AutoHotkey v2 终端浮窗工具：一键唤出多个终端浮窗，支持网格排布与 Ctrl+P 启动切换 TUI 工具\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/jobmailliang-dev/DialogTerminal.git\n;\n; Option 2: Download ZIP\n;   https://github.com/jobmailliang-dev/DialogTerminal/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <DialogTerminal>\n\n; Example initialization\nclass DialogterminalExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"DialogTerminal loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DialogterminalExample()\n```"
+    },
+    {
+      "id": "github-1504410638",
+      "title": "ahk-mouseless",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 mouseless Windows control; 基于 AutoHotkey v2 的 Windows 无鼠标操作",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-20T13:41:31Z",
+      "lastModified": "2026-12-20T14:31:04Z",
+      "source": "github",
+      "url": "https://github.com/difeiyu/ahk-mouseless",
+      "stars": 0,
+      "forks": 0,
+      "owner": "difeiyu",
+      "code": "```cpp\n; ============================================\n; Repository: difeiyu/ahk-mouseless\n; ============================================\n; URL: https://github.com/difeiyu/ahk-mouseless\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 mouseless Windows control; 基于 AutoHotkey v2 的 Windows 无鼠标操作\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/difeiyu/ahk-mouseless.git\n;\n; Option 2: Download ZIP\n;   https://github.com/difeiyu/ahk-mouseless/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-mouseless>\n\n; Example initialization\nclass AhkMouselessExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-mouseless loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkMouselessExample()\n```"
     }
   ]
 }
