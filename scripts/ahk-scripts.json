@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-20T00:13:37.412Z",
-  "totalScripts": 914,
+  "lastUpdated": "2026-12-20T06:07:43.928Z",
+  "totalScripts": 915,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -6192,24 +6192,26 @@
       "id": "github-608904813",
       "title": "Capslock2",
       "category": "GitHub Repository",
-      "description": "Utilizing Capslock by Autohotkey v2",
+      "description": "把 CapsLock 变成你的第二套键盘：光标、窗口切换、翻译、Caps+Space 启动器与文件搜索，以及 Caps+S 与同窗 AI。基于 AutoHotkey v2，可自由改键，Windows 10/11，免费开源。 | Turn CapsLock into your second keyboard: cursor control, window switching, translation, the Caps+Space launcher, file search, Caps+S and same-window AI. Rebindable, AutoHotkey v2, Windows 10/11. Free and open source.",
       "tags": [
         "github",
         "repository",
         "autohotkey",
         "autohotkey2",
         "autohotkeyv2",
-        "capslock"
+        "automation",
+        "capslock",
+        "keyboard-shortcuts"
       ],
       "difficulty": "varies",
       "dateAdded": "2023-03-03T01:01:32Z",
-      "lastModified": "2026-11-28T17:42:15Z",
+      "lastModified": "2026-12-20T04:11:50Z",
       "source": "github",
       "url": "https://github.com/matrix1001/Capslock2",
       "stars": 12,
       "forks": 2,
       "owner": "matrix1001",
-      "code": "```cpp\n; ============================================\n; Repository: matrix1001/Capslock2\n; ============================================\n; URL: https://github.com/matrix1001/Capslock2\n; Stars: 12 | Forks: 2\n; Last Updated: 11/28/2026\n; License: Other\n;\n; Description:\n; Utilizing Capslock by Autohotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/matrix1001/Capslock2.git\n;\n; Option 2: Download ZIP\n;   https://github.com/matrix1001/Capslock2/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Capslock2>\n\n; Example initialization\nclass Capslock2Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Capslock2 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Capslock2Example()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: matrix1001/Capslock2\n; ============================================\n; URL: https://github.com/matrix1001/Capslock2\n; Stars: 12 | Forks: 2\n; Last Updated: 12/20/2026\n; License: Other\n;\n; Description:\n; 把 CapsLock 变成你的第二套键盘：光标、窗口切换、翻译、Caps+Space 启动器与文件搜索，以及 Caps+S 与同窗 AI。基于 AutoHotkey v2，可自由改键，Windows 10/11，免费开源。 | Turn CapsLock into your second keyboard: cursor control, window switching, translation, the Caps+Space launcher, file search, Caps+S and same-window AI. Rebindable, AutoHotkey v2, Windows 10/11. Free and open source.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/matrix1001/Capslock2.git\n;\n; Option 2: Download ZIP\n;   https://github.com/matrix1001/Capslock2/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Capslock2>\n\n; Example initialization\nclass Capslock2Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Capslock2 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Capslock2Example()\n```"
     },
     {
       "id": "github-1255306388",
@@ -18717,6 +18719,25 @@
       "forks": 0,
       "owner": "XeiDaMoKa",
       "code": "```cpp\n; ============================================\n; Repository: XeiDaMoKa/ahk-script-desk\n; ============================================\n; URL: https://github.com/XeiDaMoKa/ahk-script-desk\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; A Windows GUI for AutoHotkey v2 scripts, with optional RustyFiles mouse gestures.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/XeiDaMoKa/ahk-script-desk.git\n;\n; Option 2: Download ZIP\n;   https://github.com/XeiDaMoKa/ahk-script-desk/archive/refs/heads/Xei.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-script-desk>\n\n; Example initialization\nclass AhkScriptDeskExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-script-desk loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkScriptDeskExample()\n```"
+    },
+    {
+      "id": "github-1503900916",
+      "title": "TRunner",
+      "category": "GitHub Repository",
+      "description": "TRunner - AutoHotkey v2 圆形快捷菜单与效率工具",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-20T02:27:10Z",
+      "lastModified": "2026-12-20T02:30:59Z",
+      "source": "github",
+      "url": "https://github.com/delphixt/TRunner",
+      "stars": 0,
+      "forks": 0,
+      "owner": "delphixt",
+      "code": "```cpp\n; ============================================\n; Repository: delphixt/TRunner\n; ============================================\n; URL: https://github.com/delphixt/TRunner\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: Not specified\n;\n; Description:\n; TRunner - AutoHotkey v2 圆形快捷菜单与效率工具\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/delphixt/TRunner.git\n;\n; Option 2: Download ZIP\n;   https://github.com/delphixt/TRunner/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <TRunner>\n\n; Example initialization\nclass TrunnerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"TRunner loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TrunnerExample()\n```"
     }
   ]
 }
