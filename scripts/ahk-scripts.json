@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-19T18:05:30.198Z",
-  "totalScripts": 912,
+  "lastUpdated": "2026-12-20T00:13:37.412Z",
+  "totalScripts": 914,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -5077,13 +5077,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-04-26T22:37:32Z",
-      "lastModified": "2026-04-27T00:22:45Z",
+      "lastModified": "2026-07-26T14:04:57Z",
       "source": "github",
       "url": "https://github.com/PepegaSan/Visual-Desktop-Autohotkey",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "PepegaSan",
-      "code": "```cpp\n; ============================================\n; Repository: PepegaSan/Visual-Desktop-Autohotkey\n; ============================================\n; URL: https://github.com/PepegaSan/Visual-Desktop-Autohotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 4/27/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 tools for Windows 11 virtual desktops using VirtualDesktopAccessor: fast switching, move the active window to another desktop, pin a window on every desktop, create a new desktop — plus an optional script to route new windows to one desktop (silent or follow).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/PepegaSan/Visual-Desktop-Autohotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/PepegaSan/Visual-Desktop-Autohotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Visual-Desktop-Autohotkey>\n\n; Example initialization\nclass VisualDesktopAutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Visual-Desktop-Autohotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := VisualDesktopAutohotkeyExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: PepegaSan/Visual-Desktop-Autohotkey\n; ============================================\n; URL: https://github.com/PepegaSan/Visual-Desktop-Autohotkey\n; Stars: 1 | Forks: 0\n; Last Updated: 7/26/2026\n; License: Other\n;\n; Description:\n; AutoHotkey v2 tools for Windows 11 virtual desktops using VirtualDesktopAccessor: fast switching, move the active window to another desktop, pin a window on every desktop, create a new desktop — plus an optional script to route new windows to one desktop (silent or follow).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/PepegaSan/Visual-Desktop-Autohotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/PepegaSan/Visual-Desktop-Autohotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Visual-Desktop-Autohotkey>\n\n; Example initialization\nclass VisualDesktopAutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Visual-Desktop-Autohotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := VisualDesktopAutohotkeyExample()\n```"
     },
     {
       "id": "github-1209391190",
@@ -18679,6 +18679,44 @@
       "forks": 0,
       "owner": "hyyboyamaan",
       "code": "```cpp\n; ============================================\n; Repository: hyyboyamaan/ClipboardCycle\n; ============================================\n; URL: https://github.com/hyyboyamaan/ClipboardCycle\n; Stars: 1 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; A lightweight AutoHotkey v2 clipboard manager that lets you cycle through previously copied text using customizable keyboard shortcuts.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/hyyboyamaan/ClipboardCycle.git\n;\n; Option 2: Download ZIP\n;   https://github.com/hyyboyamaan/ClipboardCycle/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ClipboardCycle>\n\n; Example initialization\nclass ClipboardcycleExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ClipboardCycle loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ClipboardcycleExample()\n```"
+    },
+    {
+      "id": "github-1503684640",
+      "title": "groq-stt-bot",
+      "category": "GitHub Repository",
+      "description": "Fast Windows voice-to-text tool (AutoHotkey v2) — 99 languages to clean English with Groq Cloud API + offline local whisper.cpp GPU fallback.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-19T20:49:42Z",
+      "lastModified": "2026-12-19T20:49:53Z",
+      "source": "github",
+      "url": "https://github.com/wsnh2022/groq-stt-bot",
+      "stars": 0,
+      "forks": 0,
+      "owner": "wsnh2022",
+      "code": "```cpp\n; ============================================\n; Repository: wsnh2022/groq-stt-bot\n; ============================================\n; URL: https://github.com/wsnh2022/groq-stt-bot\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: Not specified\n;\n; Description:\n; Fast Windows voice-to-text tool (AutoHotkey v2) — 99 languages to clean English with Groq Cloud API + offline local whisper.cpp GPU fallback.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/wsnh2022/groq-stt-bot.git\n;\n; Option 2: Download ZIP\n;   https://github.com/wsnh2022/groq-stt-bot/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <groq-stt-bot>\n\n; Example initialization\nclass GroqSttBotExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"groq-stt-bot loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GroqSttBotExample()\n```"
+    },
+    {
+      "id": "github-1500776785",
+      "title": "ahk-script-desk",
+      "category": "GitHub Repository",
+      "description": "A Windows GUI for AutoHotkey v2 scripts, with optional RustyFiles mouse gestures.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-17T14:24:02Z",
+      "lastModified": "2026-12-19T21:39:10Z",
+      "source": "github",
+      "url": "https://github.com/XeiDaMoKa/ahk-script-desk",
+      "stars": 0,
+      "forks": 0,
+      "owner": "XeiDaMoKa",
+      "code": "```cpp\n; ============================================\n; Repository: XeiDaMoKa/ahk-script-desk\n; ============================================\n; URL: https://github.com/XeiDaMoKa/ahk-script-desk\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; A Windows GUI for AutoHotkey v2 scripts, with optional RustyFiles mouse gestures.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/XeiDaMoKa/ahk-script-desk.git\n;\n; Option 2: Download ZIP\n;   https://github.com/XeiDaMoKa/ahk-script-desk/archive/refs/heads/Xei.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-script-desk>\n\n; Example initialization\nclass AhkScriptDeskExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-script-desk loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkScriptDeskExample()\n```"
     }
   ]
 }
