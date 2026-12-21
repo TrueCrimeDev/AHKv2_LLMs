@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-21T06:12:08.944Z",
-  "totalScripts": 919,
+  "lastUpdated": "2026-12-21T12:07:29.955Z",
+  "totalScripts": 921,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -2219,13 +2219,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-01-26T07:34:08Z",
-      "lastModified": "2026-07-24T06:29:01Z",
+      "lastModified": "2026-08-13T06:03:43Z",
       "source": "github",
       "url": "https://github.com/NaoeRiki21/Off-CCD",
       "stars": 0,
       "forks": 0,
       "owner": "NaoeRiki21",
-      "code": "```cpp\n; ============================================\n; Repository: NaoeRiki21/Off-CCD\n; ============================================\n; URL: https://github.com/NaoeRiki21/Off-CCD\n; Stars: 0 | Forks: 0\n; Last Updated: 7/24/2026\n; License: MIT License\n;\n; Description:\n; 一个基于 AutoHotkey v2 的轻量级进程核心分配与优先级管理工具。专为 AMD 多 CCD 用户优化，有效降低跨 CCD 延迟。 (A lightweight AHKv2 utility for AMD CCD affinity & process priority management.)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/NaoeRiki21/Off-CCD.git\n;\n; Option 2: Download ZIP\n;   https://github.com/NaoeRiki21/Off-CCD/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Off-CCD>\n\n; Example initialization\nclass OffCcdExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Off-CCD loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OffCcdExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: NaoeRiki21/Off-CCD\n; ============================================\n; URL: https://github.com/NaoeRiki21/Off-CCD\n; Stars: 0 | Forks: 0\n; Last Updated: 8/13/2026\n; License: MIT License\n;\n; Description:\n; 一个基于 AutoHotkey v2 的轻量级进程核心分配与优先级管理工具。专为 AMD 多 CCD 用户优化，有效降低跨 CCD 延迟。 (A lightweight AHKv2 utility for AMD CCD affinity & process priority management.)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/NaoeRiki21/Off-CCD.git\n;\n; Option 2: Download ZIP\n;   https://github.com/NaoeRiki21/Off-CCD/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Off-CCD>\n\n; Example initialization\nclass OffCcdExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Off-CCD loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OffCcdExample()\n```"
     },
     {
       "id": "github-1142586999",
@@ -18308,13 +18308,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-21T02:27:43Z",
+      "lastModified": "2026-12-21T07:06:34Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 2 | Forks: 0\n; Last Updated: 12/21/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 3 | Forks: 0\n; Last Updated: 12/21/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     },
     {
       "id": "github-1496761742",
@@ -18814,6 +18814,50 @@
       "forks": 0,
       "owner": "xixilie",
       "code": "```cpp\n; ============================================\n; Repository: xixilie/MyHotkeys\n; ============================================\n; URL: https://github.com/xixilie/MyHotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: MIT License\n;\n; Description:\n; Windows 快捷键工具 · Alt+A 从光标选到行首，Ctrl+↑ / ↓ 在 ChatGPT 桌面版按侧边栏顺序切换对话。Built with AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/xixilie/MyHotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/xixilie/MyHotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MyHotkeys>\n\n; Example initialization\nclass MyhotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MyHotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MyhotkeysExample()\n```"
+    },
+    {
+      "id": "github-1505389471",
+      "title": "RAlt",
+      "category": "GitHub Repository",
+      "description": "Replace Right Alt key on Japanese keyboards with SC079 (変換) / SC070 (カタカナ). AutoHotkey v2 tool for Windows 10/11.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-script",
+        "autohotkey-scripts",
+        "autohotkey-v2",
+        "japanese-keyboard",
+        "japanese-keyword-hack"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-21T09:05:51Z",
+      "lastModified": "2026-12-21T09:31:03Z",
+      "source": "github",
+      "url": "https://github.com/YawStar/RAlt",
+      "stars": 0,
+      "forks": 0,
+      "owner": "YawStar",
+      "code": "```cpp\n; ============================================\n; Repository: YawStar/RAlt\n; ============================================\n; URL: https://github.com/YawStar/RAlt\n; Stars: 0 | Forks: 0\n; Last Updated: 12/21/2026\n; License: MIT License\n;\n; Description:\n; Replace Right Alt key on Japanese keyboards with SC079 (変換) / SC070 (カタカナ). AutoHotkey v2 tool for Windows 10/11.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/YawStar/RAlt.git\n;\n; Option 2: Download ZIP\n;   https://github.com/YawStar/RAlt/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RAlt>\n\n; Example initialization\nclass RaltExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RAlt loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RaltExample()\n```"
+    },
+    {
+      "id": "github-1505274250",
+      "title": "WASD-to-Arrows",
+      "category": "GitHub Repository",
+      "description": "A lightweight AutoHotkey v2 script that toggles WASD as arrow keys using Ctrl + J, with temporary on-screen notifications.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-21T07:12:24Z",
+      "lastModified": "2026-12-21T07:13:17Z",
+      "source": "github",
+      "url": "https://github.com/tono992/WASD-to-Arrows",
+      "stars": 0,
+      "forks": 0,
+      "owner": "tono992",
+      "code": "```cpp\n; ============================================\n; Repository: tono992/WASD-to-Arrows\n; ============================================\n; URL: https://github.com/tono992/WASD-to-Arrows\n; Stars: 0 | Forks: 0\n; Last Updated: 12/21/2026\n; License: MIT License\n;\n; Description:\n; A lightweight AutoHotkey v2 script that toggles WASD as arrow keys using Ctrl + J, with temporary on-screen notifications.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tono992/WASD-to-Arrows.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tono992/WASD-to-Arrows/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <WASD-to-Arrows>\n\n; Example initialization\nclass WasdToArrowsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"WASD-to-Arrows loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WasdToArrowsExample()\n```"
     }
   ]
 }
