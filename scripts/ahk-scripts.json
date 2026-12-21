@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-20T18:06:10.591Z",
-  "totalScripts": 918,
+  "lastUpdated": "2026-12-21T00:14:33.328Z",
+  "totalScripts": 919,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18795,6 +18795,25 @@
       "forks": 0,
       "owner": "difeiyu",
       "code": "```cpp\n; ============================================\n; Repository: difeiyu/ahk-mouseless\n; ============================================\n; URL: https://github.com/difeiyu/ahk-mouseless\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 mouseless Windows control; 基于 AutoHotkey v2 的 Windows 无鼠标操作\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/difeiyu/ahk-mouseless.git\n;\n; Option 2: Download ZIP\n;   https://github.com/difeiyu/ahk-mouseless/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-mouseless>\n\n; Example initialization\nclass AhkMouselessExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-mouseless loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkMouselessExample()\n```"
+    },
+    {
+      "id": "github-1504725998",
+      "title": "MyHotkeys",
+      "category": "GitHub Repository",
+      "description": "Windows 快捷键工具 · Alt+A 从光标选到行首，Ctrl+↑ / ↓ 在 ChatGPT 桌面版按侧边栏顺序切换对话。Built with AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-20T18:59:28Z",
+      "lastModified": "2026-12-20T18:59:37Z",
+      "source": "github",
+      "url": "https://github.com/xixilie/MyHotkeys",
+      "stars": 0,
+      "forks": 0,
+      "owner": "xixilie",
+      "code": "```cpp\n; ============================================\n; Repository: xixilie/MyHotkeys\n; ============================================\n; URL: https://github.com/xixilie/MyHotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: MIT License\n;\n; Description:\n; Windows 快捷键工具 · Alt+A 从光标选到行首，Ctrl+↑ / ↓ 在 ChatGPT 桌面版按侧边栏顺序切换对话。Built with AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/xixilie/MyHotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/xixilie/MyHotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <MyHotkeys>\n\n; Example initialization\nclass MyhotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"MyHotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MyhotkeysExample()\n```"
     }
   ]
 }
