@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-21T00:14:33.328Z",
+  "lastUpdated": "2026-12-21T06:12:08.944Z",
   "totalScripts": 919,
   "categories": [
     "GUI",
@@ -18308,13 +18308,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-15T14:16:06Z",
+      "lastModified": "2026-12-21T02:27:43Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 1 | Forks: 0\n; Last Updated: 12/15/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 2 | Forks: 0\n; Last Updated: 12/21/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     },
     {
       "id": "github-1496761742",
@@ -18769,13 +18769,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-20T15:01:05Z",
-      "lastModified": "2026-12-20T15:01:15Z",
+      "lastModified": "2026-12-21T01:22:25Z",
       "source": "github",
       "url": "https://github.com/jobmailliang-dev/DialogTerminal",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "jobmailliang-dev",
-      "code": "```cpp\n; ============================================\n; Repository: jobmailliang-dev/DialogTerminal\n; ============================================\n; URL: https://github.com/jobmailliang-dev/DialogTerminal\n; Stars: 0 | Forks: 0\n; Last Updated: 12/20/2026\n; License: GNU General Public License v2.0\n;\n; Description:\n; AutoHotkey v2 终端浮窗工具：一键唤出多个终端浮窗，支持网格排布与 Ctrl+P 启动切换 TUI 工具\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/jobmailliang-dev/DialogTerminal.git\n;\n; Option 2: Download ZIP\n;   https://github.com/jobmailliang-dev/DialogTerminal/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <DialogTerminal>\n\n; Example initialization\nclass DialogterminalExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"DialogTerminal loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DialogterminalExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: jobmailliang-dev/DialogTerminal\n; ============================================\n; URL: https://github.com/jobmailliang-dev/DialogTerminal\n; Stars: 1 | Forks: 0\n; Last Updated: 12/21/2026\n; License: GNU General Public License v2.0\n;\n; Description:\n; AutoHotkey v2 终端浮窗工具：一键唤出多个终端浮窗，支持网格排布与 Ctrl+P 启动切换 TUI 工具\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/jobmailliang-dev/DialogTerminal.git\n;\n; Option 2: Download ZIP\n;   https://github.com/jobmailliang-dev/DialogTerminal/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <DialogTerminal>\n\n; Example initialization\nclass DialogterminalExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"DialogTerminal loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := DialogterminalExample()\n```"
     },
     {
       "id": "github-1504410638",
