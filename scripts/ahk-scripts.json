@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T06:09:15.845Z",
-  "totalScripts": 926,
+  "lastUpdated": "2026-12-22T12:07:12.030Z",
+  "totalScripts": 929,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18839,13 +18839,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-21T09:05:51Z",
-      "lastModified": "2026-12-21T09:31:03Z",
+      "lastModified": "2026-12-22T10:44:37Z",
       "source": "github",
       "url": "https://github.com/YawStar/RAlt",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "YawStar",
-      "code": "```cpp\n; ============================================\n; Repository: YawStar/RAlt\n; ============================================\n; URL: https://github.com/YawStar/RAlt\n; Stars: 0 | Forks: 0\n; Last Updated: 12/21/2026\n; License: MIT License\n;\n; Description:\n; Replace Right Alt key on Japanese keyboards with SC079 (変換) / SC070 (カタカナ). AutoHotkey v2 tool for Windows 10/11.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/YawStar/RAlt.git\n;\n; Option 2: Download ZIP\n;   https://github.com/YawStar/RAlt/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RAlt>\n\n; Example initialization\nclass RaltExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RAlt loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RaltExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: YawStar/RAlt\n; ============================================\n; URL: https://github.com/YawStar/RAlt\n; Stars: 1 | Forks: 0\n; Last Updated: 12/22/2026\n; License: MIT License\n;\n; Description:\n; Replace Right Alt key on Japanese keyboards with SC079 (変換) / SC070 (カタカナ). AutoHotkey v2 tool for Windows 10/11.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/YawStar/RAlt.git\n;\n; Option 2: Download ZIP\n;   https://github.com/YawStar/RAlt/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <RAlt>\n\n; Example initialization\nclass RaltExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"RAlt loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RaltExample()\n```"
     },
     {
       "id": "github-1505274250",
@@ -18971,6 +18971,75 @@
       "forks": 0,
       "owner": "javalittleman1",
       "code": "```cpp\n; ============================================\n; Repository: javalittleman1/windows-productivity-toolkit\n; ============================================\n; URL: https://github.com/javalittleman1/windows-productivity-toolkit\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: Not specified\n;\n; Description:\n; 一个基于 AutoHotkey v2 的轻量 Windows 生产力工具箱。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/javalittleman1/windows-productivity-toolkit.git\n;\n; Option 2: Download ZIP\n;   https://github.com/javalittleman1/windows-productivity-toolkit/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <windows-productivity-toolkit>\n\n; Example initialization\nclass WindowsProductivityToolkitExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"windows-productivity-toolkit loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WindowsProductivityToolkitExample()\n```"
+    },
+    {
+      "id": "github-1506896519",
+      "title": "ps5-pc-monitor-input-switcher",
+      "category": "GitHub Repository",
+      "description": "Automatically switch one monitor between PS5 (HDMI) and PC (DisplayPort) on Windows. AutoHotkey v2 script with keyboard shortcuts and DDC/CI input control. Автопереключение входа монитора между ПК и PlayStation 5.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "ddc-ci",
+        "ddcci",
+        "displayport",
+        "hdmi"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T09:38:54Z",
+      "lastModified": "2026-12-22T11:01:52Z",
+      "source": "github",
+      "url": "https://github.com/mrkorzun/ps5-pc-monitor-input-switcher",
+      "stars": 0,
+      "forks": 0,
+      "owner": "mrkorzun",
+      "code": "```cpp\n; ============================================\n; Repository: mrkorzun/ps5-pc-monitor-input-switcher\n; ============================================\n; URL: https://github.com/mrkorzun/ps5-pc-monitor-input-switcher\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: MIT License\n;\n; Description:\n; Automatically switch one monitor between PS5 (HDMI) and PC (DisplayPort) on Windows. AutoHotkey v2 script with keyboard shortcuts and DDC/CI input control. Автопереключение входа монитора между ПК и PlayStation 5.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mrkorzun/ps5-pc-monitor-input-switcher.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mrkorzun/ps5-pc-monitor-input-switcher/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ps5-pc-monitor-input-switcher>\n\n; Example initialization\nclass Ps5PcMonitorInputSwitcherExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ps5-pc-monitor-input-switcher loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := Ps5PcMonitorInputSwitcherExample()\n```"
+    },
+    {
+      "id": "github-1506812140",
+      "title": "steam-ai-controller",
+      "category": "GitHub Repository",
+      "description": "Turn a Steam Controller into a Codex Micro-style AI & voice controller for Windows 11 (AutoHotkey v2 UIAccess + Doubao IME, zero drivers, ~3.4 MB RAM)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T08:28:02Z",
+      "lastModified": "2026-12-22T08:31:08Z",
+      "source": "github",
+      "url": "https://github.com/ethan05217-source/steam-ai-controller",
+      "stars": 0,
+      "forks": 0,
+      "owner": "ethan05217-source",
+      "code": "```cpp\n; ============================================\n; Repository: ethan05217-source/steam-ai-controller\n; ============================================\n; URL: https://github.com/ethan05217-source/steam-ai-controller\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: MIT License\n;\n; Description:\n; Turn a Steam Controller into a Codex Micro-style AI & voice controller for Windows 11 (AutoHotkey v2 UIAccess + Doubao IME, zero drivers, ~3.4 MB RAM)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ethan05217-source/steam-ai-controller.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ethan05217-source/steam-ai-controller/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <steam-ai-controller>\n\n; Example initialization\nclass SteamAiControllerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"steam-ai-controller loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SteamAiControllerExample()\n```"
+    },
+    {
+      "id": "github-1506748015",
+      "title": "smartkey",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2: CapsLock as Esc/Ctrl, CapsLock+arrows switch virtual desktops",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "caps2esc",
+        "capslock",
+        "keyboard",
+        "virtual-desktop"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T07:29:57Z",
+      "lastModified": "2026-12-22T07:48:03Z",
+      "source": "github",
+      "url": "https://github.com/mao-dongyang/smartkey",
+      "stars": 0,
+      "forks": 0,
+      "owner": "mao-dongyang",
+      "code": "```cpp\n; ============================================\n; Repository: mao-dongyang/smartkey\n; ============================================\n; URL: https://github.com/mao-dongyang/smartkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; AutoHotkey v2: CapsLock as Esc/Ctrl, CapsLock+arrows switch virtual desktops\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mao-dongyang/smartkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mao-dongyang/smartkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <smartkey>\n\n; Example initialization\nclass SmartkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"smartkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SmartkeyExample()\n```"
     }
   ]
 }
