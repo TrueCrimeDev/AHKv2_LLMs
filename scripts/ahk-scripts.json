@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T00:13:18.757Z",
-  "totalScripts": 924,
+  "lastUpdated": "2026-12-22T06:09:15.845Z",
+  "totalScripts": 926,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -11470,17 +11470,21 @@
       "description": "使用AutoHotkey (AHK v2)對「三竹股市電腦版」自動化執行匯出資料",
       "tags": [
         "github",
-        "repository"
+        "repository",
+        "autohotkey-v2",
+        "automation",
+        "mitake",
+        "taiwan-stock"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-02T04:53:29Z",
-      "lastModified": "2026-10-19T04:57:55Z",
+      "lastModified": "2026-12-22T03:35:40Z",
       "source": "github",
       "url": "https://github.com/jiajiamomomo/Mitake",
       "stars": 0,
       "forks": 0,
       "owner": "jiajiamomomo",
-      "code": "```cpp\n; ============================================\n; Repository: jiajiamomomo/Mitake\n; ============================================\n; URL: https://github.com/jiajiamomomo/Mitake\n; Stars: 0 | Forks: 0\n; Last Updated: 10/19/2026\n; License: Not specified\n;\n; Description:\n; 使用AutoHotkey (AHK v2)對「三竹股市電腦版」自動化執行匯出資料\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/jiajiamomomo/Mitake.git\n;\n; Option 2: Download ZIP\n;   https://github.com/jiajiamomomo/Mitake/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Mitake>\n\n; Example initialization\nclass MitakeExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Mitake loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MitakeExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: jiajiamomomo/Mitake\n; ============================================\n; URL: https://github.com/jiajiamomomo/Mitake\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: Not specified\n;\n; Description:\n; 使用AutoHotkey (AHK v2)對「三竹股市電腦版」自動化執行匯出資料\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/jiajiamomomo/Mitake.git\n;\n; Option 2: Download ZIP\n;   https://github.com/jiajiamomomo/Mitake/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Mitake>\n\n; Example initialization\nclass MitakeExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Mitake loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MitakeExample()\n```"
     },
     {
       "id": "github-1400766082",
@@ -14896,13 +14900,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-17T06:33:05Z",
-      "lastModified": "2026-11-13T13:07:57Z",
+      "lastModified": "2026-12-22T02:19:01Z",
       "source": "github",
       "url": "https://github.com/DOBOFood/WindowAssist",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "owner": "DOBOFood",
-      "code": "```cpp\n; ============================================\n; Repository: DOBOFood/WindowAssist\n; ============================================\n; URL: https://github.com/DOBOFood/WindowAssist\n; Stars: 2 | Forks: 0\n; Last Updated: 11/13/2026\n; License: MIT License\n;\n; Description:\n; Fast per-monitor virtual desktops, Mission Control overview, scratchpad pocket, AltSnap window drag/resize, and auto-hide title bars for Windows 10/11 (AutoHotkey v2 + WebView2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DOBOFood/WindowAssist.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DOBOFood/WindowAssist/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <WindowAssist>\n\n; Example initialization\nclass WindowassistExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"WindowAssist loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WindowassistExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: DOBOFood/WindowAssist\n; ============================================\n; URL: https://github.com/DOBOFood/WindowAssist\n; Stars: 3 | Forks: 0\n; Last Updated: 12/22/2026\n; License: MIT License\n;\n; Description:\n; Fast per-monitor virtual desktops, Mission Control overview, scratchpad pocket, AltSnap window drag/resize, and auto-hide title bars for Windows 10/11 (AutoHotkey v2 + WebView2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DOBOFood/WindowAssist.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DOBOFood/WindowAssist/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <WindowAssist>\n\n; Example initialization\nclass WindowassistExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"WindowAssist loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WindowassistExample()\n```"
     },
     {
       "id": "github-1457031835",
@@ -18929,6 +18933,44 @@
       "forks": 0,
       "owner": "BrandonBerne",
       "code": "```cpp\n; ============================================\n; Repository: BrandonBerne/gaming-ahk-macros\n; ============================================\n; URL: https://github.com/BrandonBerne/gaming-ahk-macros\n; Stars: 0 | Forks: 0\n; Last Updated: 12/21/2026\n; License: Not specified\n;\n; Description:\n; Curated AutoHotkey v1.1 and v2.0 scripts for Diablo IV, Warframe, and lightweight Windows desktop utilities.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/BrandonBerne/gaming-ahk-macros.git\n;\n; Option 2: Download ZIP\n;   https://github.com/BrandonBerne/gaming-ahk-macros/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <gaming-ahk-macros>\n\n; Example initialization\nclass GamingAhkMacrosExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"gaming-ahk-macros loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GamingAhkMacrosExample()\n```"
+    },
+    {
+      "id": "github-1506526675",
+      "title": "capslock-plus",
+      "category": "GitHub Repository",
+      "description": "대문자아니에요 - Caps Lock+단축키로 앱/웹 작업을 바로 실행하는 AutoHotkey v2 프로그램",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T03:38:23Z",
+      "lastModified": "2026-12-22T04:20:44Z",
+      "source": "github",
+      "url": "https://github.com/GunsNtulips/capslock-plus",
+      "stars": 0,
+      "forks": 0,
+      "owner": "GunsNtulips",
+      "code": "```cpp\n; ============================================\n; Repository: GunsNtulips/capslock-plus\n; ============================================\n; URL: https://github.com/GunsNtulips/capslock-plus\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: Not specified\n;\n; Description:\n; 대문자아니에요 - Caps Lock+단축키로 앱/웹 작업을 바로 실행하는 AutoHotkey v2 프로그램\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/GunsNtulips/capslock-plus.git\n;\n; Option 2: Download ZIP\n;   https://github.com/GunsNtulips/capslock-plus/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <capslock-plus>\n\n; Example initialization\nclass CapslockPlusExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"capslock-plus loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslockPlusExample()\n```"
+    },
+    {
+      "id": "github-1506523398",
+      "title": "windows-productivity-toolkit",
+      "category": "GitHub Repository",
+      "description": "一个基于 AutoHotkey v2 的轻量 Windows 生产力工具箱。",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T03:34:30Z",
+      "lastModified": "2026-12-22T03:38:26Z",
+      "source": "github",
+      "url": "https://github.com/javalittleman1/windows-productivity-toolkit",
+      "stars": 0,
+      "forks": 0,
+      "owner": "javalittleman1",
+      "code": "```cpp\n; ============================================\n; Repository: javalittleman1/windows-productivity-toolkit\n; ============================================\n; URL: https://github.com/javalittleman1/windows-productivity-toolkit\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: Not specified\n;\n; Description:\n; 一个基于 AutoHotkey v2 的轻量 Windows 生产力工具箱。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/javalittleman1/windows-productivity-toolkit.git\n;\n; Option 2: Download ZIP\n;   https://github.com/javalittleman1/windows-productivity-toolkit/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <windows-productivity-toolkit>\n\n; Example initialization\nclass WindowsProductivityToolkitExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"windows-productivity-toolkit loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WindowsProductivityToolkitExample()\n```"
     }
   ]
 }
