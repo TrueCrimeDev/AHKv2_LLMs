@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T12:07:12.030Z",
-  "totalScripts": 929,
+  "lastUpdated": "2026-12-22T18:06:12.762Z",
+  "totalScripts": 932,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19040,6 +19040,79 @@
       "forks": 0,
       "owner": "mao-dongyang",
       "code": "```cpp\n; ============================================\n; Repository: mao-dongyang/smartkey\n; ============================================\n; URL: https://github.com/mao-dongyang/smartkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; AutoHotkey v2: CapsLock as Esc/Ctrl, CapsLock+arrows switch virtual desktops\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mao-dongyang/smartkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mao-dongyang/smartkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <smartkey>\n\n; Example initialization\nclass SmartkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"smartkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SmartkeyExample()\n```"
+    },
+    {
+      "id": "github-1507286225",
+      "title": "mon-key",
+      "category": "GitHub Repository",
+      "description": "Monitor input switching and brightness from a Bluetooth keyboard over DDC/CI. AutoHotkey v2, Windows. Tested on Acer XV272U V3 and Keychron K8 Pro.",
+      "tags": [
+        "github",
+        "repository",
+        "acer",
+        "acer-nitro",
+        "autohotkey",
+        "autohotkey-v2",
+        "bluetooth-keyboard",
+        "ddc-ci"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T14:50:46Z",
+      "lastModified": "2026-12-22T15:00:06Z",
+      "source": "github",
+      "url": "https://github.com/jinxk/mon-key",
+      "stars": 0,
+      "forks": 0,
+      "owner": "jinxk",
+      "code": "```cpp\n; ============================================\n; Repository: jinxk/mon-key\n; ============================================\n; URL: https://github.com/jinxk/mon-key\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: MIT License\n;\n; Description:\n; Monitor input switching and brightness from a Bluetooth keyboard over DDC/CI. AutoHotkey v2, Windows. Tested on Acer XV272U V3 and Keychron K8 Pro.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/jinxk/mon-key.git\n;\n; Option 2: Download ZIP\n;   https://github.com/jinxk/mon-key/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <mon-key>\n\n; Example initialization\nclass MonKeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"mon-key loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := MonKeyExample()\n```"
+    },
+    {
+      "id": "github-1507124342",
+      "title": "SuperHenkan",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script turning JIS Henkan/Muhenkan keys into 2-state thumb modifiers",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "jis",
+        "keyboard",
+        "productivity",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T12:49:10Z",
+      "lastModified": "2026-12-22T14:46:32Z",
+      "source": "github",
+      "url": "https://github.com/Yuraraexe/SuperHenkan",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Yuraraexe",
+      "code": "```cpp\n; ============================================\n; Repository: Yuraraexe/SuperHenkan\n; ============================================\n; URL: https://github.com/Yuraraexe/SuperHenkan\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script turning JIS Henkan/Muhenkan keys into 2-state thumb modifiers\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Yuraraexe/SuperHenkan.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Yuraraexe/SuperHenkan/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <SuperHenkan>\n\n; Example initialization\nclass SuperhenkanExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"SuperHenkan loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SuperhenkanExample()\n```"
+    },
+    {
+      "id": "github-1502074726",
+      "title": "Orchestrator",
+      "category": "GitHub Repository",
+      "description": "Aplicativo Windows para rodar, acompanhar e medir bots de automação (AutoHotkey v2 + WebView2)",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "automation",
+        "rpa",
+        "webview2"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-18T13:32:35Z",
+      "lastModified": "2026-12-22T12:25:40Z",
+      "source": "github",
+      "url": "https://github.com/rafawzc/Orchestrator",
+      "stars": 0,
+      "forks": 0,
+      "owner": "rafawzc",
+      "code": "```cpp\n; ============================================\n; Repository: rafawzc/Orchestrator\n; ============================================\n; URL: https://github.com/rafawzc/Orchestrator\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: Not specified\n;\n; Description:\n; Aplicativo Windows para rodar, acompanhar e medir bots de automação (AutoHotkey v2 + WebView2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/rafawzc/Orchestrator.git\n;\n; Option 2: Download ZIP\n;   https://github.com/rafawzc/Orchestrator/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Orchestrator>\n\n; Example initialization\nclass OrchestratorExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Orchestrator loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OrchestratorExample()\n```"
     }
   ]
 }
