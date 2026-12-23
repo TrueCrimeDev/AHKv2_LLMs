@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T12:07:30.334Z",
-  "totalScripts": 937,
+  "lastUpdated": "2026-12-23T18:05:50.605Z",
+  "totalScripts": 938,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18570,20 +18570,20 @@
       "id": "github-1502886240",
       "title": "PersonalMacro",
       "category": "GitHub Repository",
-      "description": "This is a macro I created for Roblox and other games using AutoHotkey v2. I made it with help from the free version of ChatGPT, so some bugs may occur. If you find any issues or have suggestions, report them on Discord: **lordoffailure**. I may take a while to reply, but I'll try to fix reported bugs. Thanks for checking out my project!",
+      "description": "PersonalMacro 0.2 — a Windows macro recorder, player, and auto-clicker for Roblox and other games, built with AutoHotkey v2.",
       "tags": [
         "github",
         "repository"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-19T05:24:43Z",
-      "lastModified": "2026-12-19T05:26:09Z",
+      "lastModified": "2026-12-23T13:43:20Z",
       "source": "github",
       "url": "https://github.com/korol2280808-art/PersonalMacro",
       "stars": 0,
       "forks": 0,
       "owner": "korol2280808-art",
-      "code": "```cpp\n; ============================================\n; Repository: korol2280808-art/PersonalMacro\n; ============================================\n; URL: https://github.com/korol2280808-art/PersonalMacro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/19/2026\n; License: MIT License\n;\n; Description:\n; This is a macro I created for Roblox and other games using AutoHotkey v2. I made it with help from the free version of ChatGPT, so some bugs may occur. If you find any issues or have suggestions, report them on Discord: **lordoffailure**. I may take a while to reply, but I'll try to fix reported bugs. Thanks for checking out my project!\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/korol2280808-art/PersonalMacro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/korol2280808-art/PersonalMacro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <PersonalMacro>\n\n; Example initialization\nclass PersonalmacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"PersonalMacro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PersonalmacroExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: korol2280808-art/PersonalMacro\n; ============================================\n; URL: https://github.com/korol2280808-art/PersonalMacro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/23/2026\n; License: MIT License\n;\n; Description:\n; PersonalMacro 0.2 — a Windows macro recorder, player, and auto-clicker for Roblox and other games, built with AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/korol2280808-art/PersonalMacro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/korol2280808-art/PersonalMacro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <PersonalMacro>\n\n; Example initialization\nclass PersonalmacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"PersonalMacro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PersonalmacroExample()\n```"
     },
     {
       "id": "github-1502867370",
@@ -19224,6 +19224,29 @@
       "forks": 0,
       "owner": "kainstar",
       "code": "```cpp\n; ============================================\n; Repository: kainstar/winc-ahk\n; ============================================\n; URL: https://github.com/kainstar/winc-ahk\n; Stars: 1 | Forks: 0\n; Last Updated: 12/23/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 syntax highlighting and language server for Winc\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kainstar/winc-ahk.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kainstar/winc-ahk/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <winc-ahk>\n\n; Example initialization\nclass WincAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"winc-ahk loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WincAhkExample()\n```"
+    },
+    {
+      "id": "github-1508742129",
+      "title": "throw-food-pullup-macro",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 macro that auto-clicks the 2x button during pull-ups in the Roblox game Throw Food For Animals. Windows only.",
+      "tags": [
+        "github",
+        "repository",
+        "macros",
+        "roblox",
+        "roblox-macro-windows",
+        "throw-food-for-animals"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-23T14:01:47Z",
+      "lastModified": "2026-12-23T14:05:19Z",
+      "source": "github",
+      "url": "https://github.com/tuxedopc1/throw-food-pullup-macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "tuxedopc1",
+      "code": "```cpp\n; ============================================\n; Repository: tuxedopc1/throw-food-pullup-macro\n; ============================================\n; URL: https://github.com/tuxedopc1/throw-food-pullup-macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/23/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 macro that auto-clicks the 2x button during pull-ups in the Roblox game Throw Food For Animals. Windows only.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/tuxedopc1/throw-food-pullup-macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/tuxedopc1/throw-food-pullup-macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <throw-food-pullup-macro>\n\n; Example initialization\nclass ThrowFoodPullupMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"throw-food-pullup-macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ThrowFoodPullupMacroExample()\n```"
     }
   ]
 }
