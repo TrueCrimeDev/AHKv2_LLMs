@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T00:13:08.993Z",
-  "totalScripts": 932,
+  "lastUpdated": "2026-12-23T06:08:54.067Z",
+  "totalScripts": 934,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19113,6 +19113,49 @@
       "forks": 0,
       "owner": "rafawzc",
       "code": "```cpp\n; ============================================\n; Repository: rafawzc/Orchestrator\n; ============================================\n; URL: https://github.com/rafawzc/Orchestrator\n; Stars: 0 | Forks: 0\n; Last Updated: 12/22/2026\n; License: Not specified\n;\n; Description:\n; Aplicativo Windows para rodar, acompanhar e medir bots de automação (AutoHotkey v2 + WebView2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/rafawzc/Orchestrator.git\n;\n; Option 2: Download ZIP\n;   https://github.com/rafawzc/Orchestrator/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Orchestrator>\n\n; Example initialization\nclass OrchestratorExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Orchestrator loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := OrchestratorExample()\n```"
+    },
+    {
+      "id": "github-1508046848",
+      "title": "Reloj-Moderno",
+      "category": "GitHub Repository",
+      "description": "Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-23T03:12:13Z",
+      "lastModified": "2026-12-23T03:53:33Z",
+      "source": "github",
+      "url": "https://github.com/EsqueletonBX/Reloj-Moderno",
+      "stars": 0,
+      "forks": 0,
+      "owner": "EsqueletonBX",
+      "code": "```cpp\n; ============================================\n; Repository: EsqueletonBX/Reloj-Moderno\n; ============================================\n; URL: https://github.com/EsqueletonBX/Reloj-Moderno\n; Stars: 0 | Forks: 0\n; Last Updated: 12/23/2026\n; License: MIT License\n;\n; Description:\n; Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/EsqueletonBX/Reloj-Moderno.git\n;\n; Option 2: Download ZIP\n;   https://github.com/EsqueletonBX/Reloj-Moderno/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Reloj-Moderno>\n\n; Example initialization\nclass RelojModernoExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Reloj-Moderno loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RelojModernoExample()\n```"
+    },
+    {
+      "id": "github-1508037925",
+      "title": "LiveDock",
+      "category": "GitHub Repository",
+      "description": "LiveDock, AutoHotkey v2 Fensterübersicht mit Vorschau für MS Windows",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "dock",
+        "livepreview",
+        "task-manager",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-23T03:01:48Z",
+      "lastModified": "2026-12-23T03:12:48Z",
+      "source": "github",
+      "url": "https://github.com/DFlorianP/LiveDock",
+      "stars": 0,
+      "forks": 0,
+      "owner": "DFlorianP",
+      "code": "```cpp\n; ============================================\n; Repository: DFlorianP/LiveDock\n; ============================================\n; URL: https://github.com/DFlorianP/LiveDock\n; Stars: 0 | Forks: 0\n; Last Updated: 12/23/2026\n; License: Apache License 2.0\n;\n; Description:\n; LiveDock, AutoHotkey v2 Fensterübersicht mit Vorschau für MS Windows\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DFlorianP/LiveDock.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DFlorianP/LiveDock/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <LiveDock>\n\n; Example initialization\nclass LivedockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"LiveDock loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LivedockExample()\n```"
     }
   ]
 }
