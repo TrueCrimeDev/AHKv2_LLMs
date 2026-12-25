@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-24T18:05:58.648Z",
-  "totalScripts": 941,
+  "lastUpdated": "2026-12-25T00:13:25.947Z",
+  "totalScripts": 943,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19125,13 +19125,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-23T03:12:13Z",
-      "lastModified": "2026-12-23T03:53:33Z",
+      "lastModified": "2026-12-24T18:45:47Z",
       "source": "github",
       "url": "https://github.com/EsqueletonBX/Reloj-Moderno",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "owner": "EsqueletonBX",
-      "code": "```cpp\n; ============================================\n; Repository: EsqueletonBX/Reloj-Moderno\n; ============================================\n; URL: https://github.com/EsqueletonBX/Reloj-Moderno\n; Stars: 0 | Forks: 0\n; Last Updated: 12/23/2026\n; License: MIT License\n;\n; Description:\n; Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/EsqueletonBX/Reloj-Moderno.git\n;\n; Option 2: Download ZIP\n;   https://github.com/EsqueletonBX/Reloj-Moderno/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Reloj-Moderno>\n\n; Example initialization\nclass RelojModernoExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Reloj-Moderno loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RelojModernoExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: EsqueletonBX/Reloj-Moderno\n; ============================================\n; URL: https://github.com/EsqueletonBX/Reloj-Moderno\n; Stars: 1 | Forks: 0\n; Last Updated: 12/24/2026\n; License: MIT License\n;\n; Description:\n; Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/EsqueletonBX/Reloj-Moderno.git\n;\n; Option 2: Download ZIP\n;   https://github.com/EsqueletonBX/Reloj-Moderno/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Reloj-Moderno>\n\n; Example initialization\nclass RelojModernoExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Reloj-Moderno loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RelojModernoExample()\n```"
     },
     {
       "id": "github-1508037925",
@@ -19316,6 +19316,48 @@
       "forks": 0,
       "owner": "UnGuille",
       "code": "```cpp\n; ============================================\n; Repository: UnGuille/snapdrawer\n; ============================================\n; URL: https://github.com/UnGuille/snapdrawer\n; Stars: 0 | Forks: 0\n; Last Updated: 12/23/2026\n; License: Not specified\n;\n; Description:\n; Files every Windows screenshot in the folder you pick, or in the folder of the month. AutoHotkey v2 for Windows.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/UnGuille/snapdrawer.git\n;\n; Option 2: Download ZIP\n;   https://github.com/UnGuille/snapdrawer/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <snapdrawer>\n\n; Example initialization\nclass SnapdrawerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"snapdrawer loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SnapdrawerExample()\n```"
+    },
+    {
+      "id": "github-1510716829",
+      "title": "gta-online-kitty-claw",
+      "category": "GitHub Repository",
+      "description": "Targeted AutoHotkey v2 input automation for GTA Online's Shiny Wasabi Kitty Claw arcade machine, with calibrated timings and a local search mode.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "claw-machine",
+        "gta-online-tool"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-24T23:06:11Z",
+      "lastModified": "2026-12-24T23:11:34Z",
+      "source": "github",
+      "url": "https://github.com/ntlzthm8/gta-online-kitty-claw",
+      "stars": 0,
+      "forks": 0,
+      "owner": "ntlzthm8",
+      "code": "```cpp\n; ============================================\n; Repository: ntlzthm8/gta-online-kitty-claw\n; ============================================\n; URL: https://github.com/ntlzthm8/gta-online-kitty-claw\n; Stars: 0 | Forks: 0\n; Last Updated: 12/24/2026\n; License: Not specified\n;\n; Description:\n; Targeted AutoHotkey v2 input automation for GTA Online's Shiny Wasabi Kitty Claw arcade machine, with calibrated timings and a local search mode.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ntlzthm8/gta-online-kitty-claw.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ntlzthm8/gta-online-kitty-claw/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <gta-online-kitty-claw>\n\n; Example initialization\nclass GtaOnlineKittyClawExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"gta-online-kitty-claw loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GtaOnlineKittyClawExample()\n```"
+    },
+    {
+      "id": "github-1510610654",
+      "title": "hotkey-app",
+      "category": "GitHub Repository",
+      "description": "Small Windows app that types saved text when you press a keyboard shortcut (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-24T20:43:00Z",
+      "lastModified": "2026-12-24T20:43:09Z",
+      "source": "github",
+      "url": "https://github.com/leaderd-dotcom/hotkey-app",
+      "stars": 0,
+      "forks": 0,
+      "owner": "leaderd-dotcom",
+      "code": "```cpp\n; ============================================\n; Repository: leaderd-dotcom/hotkey-app\n; ============================================\n; URL: https://github.com/leaderd-dotcom/hotkey-app\n; Stars: 0 | Forks: 0\n; Last Updated: 12/24/2026\n; License: Not specified\n;\n; Description:\n; Small Windows app that types saved text when you press a keyboard shortcut (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/leaderd-dotcom/hotkey-app.git\n;\n; Option 2: Download ZIP\n;   https://github.com/leaderd-dotcom/hotkey-app/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hotkey-app>\n\n; Example initialization\nclass HotkeyAppExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hotkey-app loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HotkeyAppExample()\n```"
     }
   ]
 }
