@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-25T06:09:01.619Z",
-  "totalScripts": 944,
+  "lastUpdated": "2026-12-25T12:07:13.286Z",
+  "totalScripts": 947,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19363,20 +19363,77 @@
       "id": "github-1510995019",
       "title": "tally-counter",
       "category": "GitHub Repository",
-      "description": "複数カウンター管理、目標設定に対応した AutoHotkey v2 製の Windows 用汎用計数ツール。",
+      "description": "複数カウンター管理、目標設定に対応した AutoHotkey v2 製の Windows 用汎用計数ツール",
       "tags": [
         "github",
         "repository"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-25T05:47:26Z",
-      "lastModified": "2026-12-25T06:06:35Z",
+      "lastModified": "2026-12-25T06:10:46Z",
       "source": "github",
       "url": "https://github.com/skskMintCookies/tally-counter",
       "stars": 0,
       "forks": 0,
       "owner": "skskMintCookies",
-      "code": "```cpp\n; ============================================\n; Repository: skskMintCookies/tally-counter\n; ============================================\n; URL: https://github.com/skskMintCookies/tally-counter\n; Stars: 0 | Forks: 0\n; Last Updated: 12/25/2026\n; License: Apache License 2.0\n;\n; Description:\n; 複数カウンター管理、目標設定に対応した AutoHotkey v2 製の Windows 用汎用計数ツール。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/skskMintCookies/tally-counter.git\n;\n; Option 2: Download ZIP\n;   https://github.com/skskMintCookies/tally-counter/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <tally-counter>\n\n; Example initialization\nclass TallyCounterExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"tally-counter loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TallyCounterExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: skskMintCookies/tally-counter\n; ============================================\n; URL: https://github.com/skskMintCookies/tally-counter\n; Stars: 0 | Forks: 0\n; Last Updated: 12/25/2026\n; License: Apache License 2.0\n;\n; Description:\n; 複数カウンター管理、目標設定に対応した AutoHotkey v2 製の Windows 用汎用計数ツール\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/skskMintCookies/tally-counter.git\n;\n; Option 2: Download ZIP\n;   https://github.com/skskMintCookies/tally-counter/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <tally-counter>\n\n; Example initialization\nclass TallyCounterExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"tally-counter loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TallyCounterExample()\n```"
+    },
+    {
+      "id": "github-1511290830",
+      "title": "explorer-tweaks",
+      "category": "GitHub Repository",
+      "description": "Windows 탐색기 복사본·새 폴더 이름에 날짜를 넣는 AutoHotkey v2 프로그램",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-25T11:19:39Z",
+      "lastModified": "2026-12-25T11:19:48Z",
+      "source": "github",
+      "url": "https://github.com/kims-man/explorer-tweaks",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kims-man",
+      "code": "```cpp\n; ============================================\n; Repository: kims-man/explorer-tweaks\n; ============================================\n; URL: https://github.com/kims-man/explorer-tweaks\n; Stars: 0 | Forks: 0\n; Last Updated: 12/25/2026\n; License: MIT License\n;\n; Description:\n; Windows 탐색기 복사본·새 폴더 이름에 날짜를 넣는 AutoHotkey v2 프로그램\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kims-man/explorer-tweaks.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kims-man/explorer-tweaks/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <explorer-tweaks>\n\n; Example initialization\nclass ExplorerTweaksExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"explorer-tweaks loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ExplorerTweaksExample()\n```"
+    },
+    {
+      "id": "github-1511211554",
+      "title": "win-drag-and-scroll",
+      "category": "GitHub Repository",
+      "description": "Refresh-rate-adaptive Win+Drag window move/resize and Task Manager horizontal touchpad scroll for Windows (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-25T09:50:04Z",
+      "lastModified": "2026-12-25T09:50:12Z",
+      "source": "github",
+      "url": "https://github.com/SlopCommunistCooperative/win-drag-and-scroll",
+      "stars": 0,
+      "forks": 0,
+      "owner": "SlopCommunistCooperative",
+      "code": "```cpp\n; ============================================\n; Repository: SlopCommunistCooperative/win-drag-and-scroll\n; ============================================\n; URL: https://github.com/SlopCommunistCooperative/win-drag-and-scroll\n; Stars: 0 | Forks: 0\n; Last Updated: 12/25/2026\n; License: MIT License\n;\n; Description:\n; Refresh-rate-adaptive Win+Drag window move/resize and Task Manager horizontal touchpad scroll for Windows (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/SlopCommunistCooperative/win-drag-and-scroll.git\n;\n; Option 2: Download ZIP\n;   https://github.com/SlopCommunistCooperative/win-drag-and-scroll/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <win-drag-and-scroll>\n\n; Example initialization\nclass WinDragAndScrollExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"win-drag-and-scroll loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WinDragAndScrollExample()\n```"
+    },
+    {
+      "id": "github-1511174068",
+      "title": "BeepBoop-Macro",
+      "category": "GitHub Repository",
+      "description": "Free AutoHotkey v2 macro for Roblox Anime Adventures: Stadium, Infinite, Summer Event, unit placement, several accounts and Discord webhook.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-25T09:08:38Z",
+      "lastModified": "2026-12-25T09:41:46Z",
+      "source": "github",
+      "url": "https://github.com/KeroBeepBoop/BeepBoop-Macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "KeroBeepBoop",
+      "code": "```cpp\n; ============================================\n; Repository: KeroBeepBoop/BeepBoop-Macro\n; ============================================\n; URL: https://github.com/KeroBeepBoop/BeepBoop-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/25/2026\n; License: Not specified\n;\n; Description:\n; Free AutoHotkey v2 macro for Roblox Anime Adventures: Stadium, Infinite, Summer Event, unit placement, several accounts and Discord webhook.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/KeroBeepBoop/BeepBoop-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/KeroBeepBoop/BeepBoop-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <BeepBoop-Macro>\n\n; Example initialization\nclass BeepboopMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"BeepBoop-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BeepboopMacroExample()\n```"
     }
   ]
 }
