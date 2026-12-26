@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-26T12:06:27.900Z",
-  "totalScripts": 950,
+  "lastUpdated": "2026-12-26T18:05:33.634Z",
+  "totalScripts": 951,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -3213,7 +3213,7 @@
       "id": "github-1166830829",
       "title": "IconButton",
       "category": "GitHub Repository",
-      "description": "AHK v2 button class with icon support",
+      "description": "A lightweight AutoHotkey v2 class that adds icon support to standard GUI buttons, with automatic DPI scaling, grayscale on disable, and flexible icon positioning.",
       "tags": [
         "github",
         "repository",
@@ -3226,13 +3226,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-02-25T16:50:47Z",
-      "lastModified": "2026-10-13T19:49:33Z",
+      "lastModified": "2026-12-26T17:46:21Z",
       "source": "github",
       "url": "https://github.com/mesutakcan/IconButton",
-      "stars": 4,
+      "stars": 5,
       "forks": 0,
       "owner": "mesutakcan",
-      "code": "```cpp\n; ============================================\n; Repository: mesutakcan/IconButton\n; ============================================\n; URL: https://github.com/mesutakcan/IconButton\n; Stars: 4 | Forks: 0\n; Last Updated: 10/13/2026\n; License: MIT License\n;\n; Description:\n; AHK v2 button class with icon support\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mesutakcan/IconButton.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mesutakcan/IconButton/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <IconButton>\n\n; Example initialization\nclass IconbuttonExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"IconButton loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := IconbuttonExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: mesutakcan/IconButton\n; ============================================\n; URL: https://github.com/mesutakcan/IconButton\n; Stars: 5 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; A lightweight AutoHotkey v2 class that adds icon support to standard GUI buttons, with automatic DPI scaling, grayscale on disable, and flexible icon positioning.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/mesutakcan/IconButton.git\n;\n; Option 2: Download ZIP\n;   https://github.com/mesutakcan/IconButton/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <IconButton>\n\n; Example initialization\nclass IconbuttonExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"IconButton loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := IconbuttonExample()\n```"
     },
     {
       "id": "github-1167192092",
@@ -11690,13 +11690,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-06T05:28:55Z",
-      "lastModified": "2026-12-10T03:52:35Z",
+      "lastModified": "2026-12-26T14:27:49Z",
       "source": "github",
       "url": "https://github.com/ryanduguid/au-accounting-hotkeys",
       "stars": 0,
       "forks": 0,
       "owner": "ryanduguid",
-      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/10/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
     },
     {
       "id": "github-1406750718",
@@ -19470,13 +19470,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-26T06:42:27Z",
-      "lastModified": "2026-12-26T07:55:40Z",
+      "lastModified": "2026-12-26T14:35:41Z",
       "source": "github",
       "url": "https://github.com/AneesAmjad/Unified-Assist-V2",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "owner": "AneesAmjad",
-      "code": "```cpp\n; ============================================\n; Repository: AneesAmjad/Unified-Assist-V2\n; ============================================\n; URL: https://github.com/AneesAmjad/Unified-Assist-V2\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; AHK AutoHotKey based automations, features, shortcuts and much more.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/AneesAmjad/Unified-Assist-V2.git\n;\n; Option 2: Download ZIP\n;   https://github.com/AneesAmjad/Unified-Assist-V2/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Unified-Assist-V2>\n\n; Example initialization\nclass UnifiedAssistV2Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Unified-Assist-V2 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := UnifiedAssistV2Example()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: AneesAmjad/Unified-Assist-V2\n; ============================================\n; URL: https://github.com/AneesAmjad/Unified-Assist-V2\n; Stars: 2 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; AHK AutoHotKey based automations, features, shortcuts and much more.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/AneesAmjad/Unified-Assist-V2.git\n;\n; Option 2: Download ZIP\n;   https://github.com/AneesAmjad/Unified-Assist-V2/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Unified-Assist-V2>\n\n; Example initialization\nclass UnifiedAssistV2Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Unified-Assist-V2 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := UnifiedAssistV2Example()\n```"
     },
     {
       "id": "github-1512233732",
@@ -19496,6 +19496,25 @@
       "forks": 0,
       "owner": "coowlu",
       "code": "```cpp\n; ============================================\n; Repository: coowlu/wuwa-tappo-helper\n; ============================================\n; URL: https://github.com/coowlu/wuwa-tappo-helper\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; 鳴潮桌面寵物 Wuwa Tappo 的 AutoHotkey v2 輔助腳本：自動領取寶箱、自動合成（非官方）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/coowlu/wuwa-tappo-helper.git\n;\n; Option 2: Download ZIP\n;   https://github.com/coowlu/wuwa-tappo-helper/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <wuwa-tappo-helper>\n\n; Example initialization\nclass WuwaTappoHelperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"wuwa-tappo-helper loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WuwaTappoHelperExample()\n```"
+    },
+    {
+      "id": "github-1512636557",
+      "title": "roblox-jump",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script: jumps in Roblox on a timer",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-26T14:30:50Z",
+      "lastModified": "2026-12-26T14:47:21Z",
+      "source": "github",
+      "url": "https://github.com/scarletbringer/roblox-jump",
+      "stars": 1,
+      "forks": 0,
+      "owner": "scarletbringer",
+      "code": "```cpp\n; ============================================\n; Repository: scarletbringer/roblox-jump\n; ============================================\n; URL: https://github.com/scarletbringer/roblox-jump\n; Stars: 1 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script: jumps in Roblox on a timer\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/scarletbringer/roblox-jump.git\n;\n; Option 2: Download ZIP\n;   https://github.com/scarletbringer/roblox-jump/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <roblox-jump>\n\n; Example initialization\nclass RobloxJumpExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"roblox-jump loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RobloxJumpExample()\n```"
     }
   ]
 }
