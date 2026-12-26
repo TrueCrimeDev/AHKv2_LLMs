@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-26T06:07:48.463Z",
-  "totalScripts": 947,
+  "lastUpdated": "2026-12-26T12:06:27.900Z",
+  "totalScripts": 950,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19434,6 +19434,68 @@
       "forks": 0,
       "owner": "KeroBeepBoop",
       "code": "```cpp\n; ============================================\n; Repository: KeroBeepBoop/BeepBoop-Macro\n; ============================================\n; URL: https://github.com/KeroBeepBoop/BeepBoop-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/25/2026\n; License: Not specified\n;\n; Description:\n; Free AutoHotkey v2 macro for Roblox Anime Adventures: Stadium, Infinite, Summer Event, unit placement, several accounts and Discord webhook.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/KeroBeepBoop/BeepBoop-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/KeroBeepBoop/BeepBoop-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <BeepBoop-Macro>\n\n; Example initialization\nclass BeepboopMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"BeepBoop-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BeepboopMacroExample()\n```"
+    },
+    {
+      "id": "github-1512464895",
+      "title": "Fisch-AFK-macro",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 fishing loop for Fisch (pixel detection, simulated input)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-26T11:40:11Z",
+      "lastModified": "2026-12-26T11:40:19Z",
+      "source": "github",
+      "url": "https://github.com/Filhao2019/Fisch-AFK-macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Filhao2019",
+      "code": "```cpp\n; ============================================\n; Repository: Filhao2019/Fisch-AFK-macro\n; ============================================\n; URL: https://github.com/Filhao2019/Fisch-AFK-macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 fishing loop for Fisch (pixel detection, simulated input)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Filhao2019/Fisch-AFK-macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Filhao2019/Fisch-AFK-macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Fisch-AFK-macro>\n\n; Example initialization\nclass FischAfkMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Fisch-AFK-macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := FischAfkMacroExample()\n```"
+    },
+    {
+      "id": "github-1512205664",
+      "title": "Unified-Assist-V2",
+      "category": "GitHub Repository",
+      "description": "AHK AutoHotKey based automations, features, shortcuts and much more.",
+      "tags": [
+        "github",
+        "repository",
+        "ahk",
+        "ahk-script",
+        "ahk-scripts",
+        "ahkv2",
+        "automation"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-26T06:42:27Z",
+      "lastModified": "2026-12-26T07:55:40Z",
+      "source": "github",
+      "url": "https://github.com/AneesAmjad/Unified-Assist-V2",
+      "stars": 0,
+      "forks": 0,
+      "owner": "AneesAmjad",
+      "code": "```cpp\n; ============================================\n; Repository: AneesAmjad/Unified-Assist-V2\n; ============================================\n; URL: https://github.com/AneesAmjad/Unified-Assist-V2\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; AHK AutoHotKey based automations, features, shortcuts and much more.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/AneesAmjad/Unified-Assist-V2.git\n;\n; Option 2: Download ZIP\n;   https://github.com/AneesAmjad/Unified-Assist-V2/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Unified-Assist-V2>\n\n; Example initialization\nclass UnifiedAssistV2Example {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Unified-Assist-V2 loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := UnifiedAssistV2Example()\n```"
+    },
+    {
+      "id": "github-1512233732",
+      "title": "wuwa-tappo-helper",
+      "category": "GitHub Repository",
+      "description": "鳴潮桌面寵物 Wuwa Tappo 的 AutoHotkey v2 輔助腳本：自動領取寶箱、自動合成（非官方）",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-26T07:17:05Z",
+      "lastModified": "2026-12-26T07:21:33Z",
+      "source": "github",
+      "url": "https://github.com/coowlu/wuwa-tappo-helper",
+      "stars": 0,
+      "forks": 0,
+      "owner": "coowlu",
+      "code": "```cpp\n; ============================================\n; Repository: coowlu/wuwa-tappo-helper\n; ============================================\n; URL: https://github.com/coowlu/wuwa-tappo-helper\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; 鳴潮桌面寵物 Wuwa Tappo 的 AutoHotkey v2 輔助腳本：自動領取寶箱、自動合成（非官方）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/coowlu/wuwa-tappo-helper.git\n;\n; Option 2: Download ZIP\n;   https://github.com/coowlu/wuwa-tappo-helper/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <wuwa-tappo-helper>\n\n; Example initialization\nclass WuwaTappoHelperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"wuwa-tappo-helper loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WuwaTappoHelperExample()\n```"
     }
   ]
 }
