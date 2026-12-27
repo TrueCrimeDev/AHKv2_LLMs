@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-27T12:06:48.797Z",
-  "totalScripts": 955,
+  "lastUpdated": "2026-12-27T18:05:42.926Z",
+  "totalScripts": 959,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -7564,13 +7564,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2025-06-07T23:06:17Z",
-      "lastModified": "2026-07-29T20:51:41Z",
+      "lastModified": "2026-12-27T14:11:01Z",
       "source": "github",
       "url": "https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK",
-      "stars": 5,
+      "stars": 7,
       "forks": 0,
       "owner": "Sid-1996",
-      "code": "```cpp\n; ============================================\n; Repository: Sid-1996/AetherGazer-SemiAuto-AHK\n; ============================================\n; URL: https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK\n; Stars: 5 | Forks: 0\n; Last Updated: 7/29/2026\n; License: MIT License\n;\n; Description:\n; 深空之眼 (Aether Gazer) AutoHotkey v2 半自動戰鬥腳本：自動普攻、連招、FindText 圖像辨識、視窗調整與自動更新檢查\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AetherGazer-SemiAuto-AHK>\n\n; Example initialization\nclass AethergazerSemiautoAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AetherGazer-SemiAuto-AHK loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AethergazerSemiautoAhkExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: Sid-1996/AetherGazer-SemiAuto-AHK\n; ============================================\n; URL: https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK\n; Stars: 7 | Forks: 0\n; Last Updated: 12/27/2026\n; License: MIT License\n;\n; Description:\n; 深空之眼 (Aether Gazer) AutoHotkey v2 半自動戰鬥腳本：自動普攻、連招、FindText 圖像辨識、視窗調整與自動更新檢查\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Sid-1996/AetherGazer-SemiAuto-AHK/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AetherGazer-SemiAuto-AHK>\n\n; Example initialization\nclass AethergazerSemiautoAhkExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AetherGazer-SemiAuto-AHK loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AethergazerSemiautoAhkExample()\n```"
     },
     {
       "id": "github-1293027184",
@@ -19596,6 +19596,82 @@
       "forks": 0,
       "owner": "atherls",
       "code": "```cpp\n; ============================================\n; Repository: atherls/Atherls-Macro\n; ============================================\n; URL: https://github.com/atherls/Atherls-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: Not specified\n;\n; Description:\n; An AutoHotkey v2 macro for Anime Dimensions Simulator featuring automated raids, infinite mode, dimensions and Discord webhooks.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/atherls/Atherls-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/atherls/Atherls-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Atherls-Macro>\n\n; Example initialization\nclass AtherlsMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Atherls-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AtherlsMacroExample()\n```"
+    },
+    {
+      "id": "github-1514031342",
+      "title": "ahk-toolbox",
+      "category": "GitHub Repository",
+      "description": "一组 Windows AutoHotkey v2 小脚本：Alt+Tab 只在最近两个窗口切换、空格方向键当滚轮、mpv.net 长按三倍速等",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-27T17:05:07Z",
+      "lastModified": "2026-12-27T17:05:17Z",
+      "source": "github",
+      "url": "https://github.com/DarkKandaoMaster/ahk-toolbox",
+      "stars": 0,
+      "forks": 0,
+      "owner": "DarkKandaoMaster",
+      "code": "```cpp\n; ============================================\n; Repository: DarkKandaoMaster/ahk-toolbox\n; ============================================\n; URL: https://github.com/DarkKandaoMaster/ahk-toolbox\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: MIT License\n;\n; Description:\n; 一组 Windows AutoHotkey v2 小脚本：Alt+Tab 只在最近两个窗口切换、空格方向键当滚轮、mpv.net 长按三倍速等\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DarkKandaoMaster/ahk-toolbox.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DarkKandaoMaster/ahk-toolbox/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahk-toolbox>\n\n; Example initialization\nclass AhkToolboxExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahk-toolbox loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkToolboxExample()\n```"
+    },
+    {
+      "id": "github-1512742247",
+      "title": "autohotkey",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2: Caps Lock acts as Shift and only turns on after one second. English + German / Caps Lock wirkt als Shift",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-26T16:09:58Z",
+      "lastModified": "2026-12-27T16:07:43Z",
+      "source": "github",
+      "url": "https://github.com/M3ph15t/autohotkey",
+      "stars": 0,
+      "forks": 0,
+      "owner": "M3ph15t",
+      "code": "```cpp\n; ============================================\n; Repository: M3ph15t/autohotkey\n; ============================================\n; URL: https://github.com/M3ph15t/autohotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2: Caps Lock acts as Shift and only turns on after one second. English + German / Caps Lock wirkt als Shift\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/M3ph15t/autohotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/M3ph15t/autohotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <autohotkey>\n\n; Example initialization\nclass AutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"autohotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyExample()\n```"
+    },
+    {
+      "id": "github-1513873373",
+      "title": "no-idle",
+      "category": "GitHub Repository",
+      "description": "Roblox 防閒置小工具（AutoHotkey v2）",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-27T14:45:25Z",
+      "lastModified": "2026-12-27T14:51:31Z",
+      "source": "github",
+      "url": "https://github.com/fishingboy/no-idle",
+      "stars": 0,
+      "forks": 0,
+      "owner": "fishingboy",
+      "code": "```cpp\n; ============================================\n; Repository: fishingboy/no-idle\n; ============================================\n; URL: https://github.com/fishingboy/no-idle\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: Not specified\n;\n; Description:\n; Roblox 防閒置小工具（AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fishingboy/no-idle.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fishingboy/no-idle/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <no-idle>\n\n; Example initialization\nclass NoIdleExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"no-idle loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := NoIdleExample()\n```"
+    },
+    {
+      "id": "github-1513728095",
+      "title": "gpo-race-reroll",
+      "category": "GitHub Repository",
+      "description": "Auto race reroll for Grand Piece Online (Roblox). Reads the race off the screen and stops on the one you want. AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-27T12:30:20Z",
+      "lastModified": "2026-12-27T13:05:29Z",
+      "source": "github",
+      "url": "https://github.com/soapmapmul/gpo-race-reroll",
+      "stars": 1,
+      "forks": 0,
+      "owner": "soapmapmul",
+      "code": "```cpp\n; ============================================\n; Repository: soapmapmul/gpo-race-reroll\n; ============================================\n; URL: https://github.com/soapmapmul/gpo-race-reroll\n; Stars: 1 | Forks: 0\n; Last Updated: 12/27/2026\n; License: MIT License\n;\n; Description:\n; Auto race reroll for Grand Piece Online (Roblox). Reads the race off the screen and stops on the one you want. AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/soapmapmul/gpo-race-reroll.git\n;\n; Option 2: Download ZIP\n;   https://github.com/soapmapmul/gpo-race-reroll/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <gpo-race-reroll>\n\n; Example initialization\nclass GpoRaceRerollExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"gpo-race-reroll loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GpoRaceRerollExample()\n```"
     }
   ]
 }
