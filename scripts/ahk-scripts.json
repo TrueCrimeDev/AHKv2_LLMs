@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-26T18:05:33.634Z",
-  "totalScripts": 951,
+  "lastUpdated": "2026-12-27T00:14:25.557Z",
+  "totalScripts": 952,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19515,6 +19515,30 @@
       "forks": 0,
       "owner": "scarletbringer",
       "code": "```cpp\n; ============================================\n; Repository: scarletbringer/roblox-jump\n; ============================================\n; URL: https://github.com/scarletbringer/roblox-jump\n; Stars: 1 | Forks: 0\n; Last Updated: 12/26/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script: jumps in Roblox on a timer\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/scarletbringer/roblox-jump.git\n;\n; Option 2: Download ZIP\n;   https://github.com/scarletbringer/roblox-jump/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <roblox-jump>\n\n; Example initialization\nclass RobloxJumpExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"roblox-jump loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RobloxJumpExample()\n```"
+    },
+    {
+      "id": "github-1512930638",
+      "title": "CCASAP",
+      "category": "GitHub Repository",
+      "description": "Global hotkey utility for Chinese text conversion, powered by AutoHotkey v2 and OpenCC. 基於 AutoHotkey v2 與 OpenCC 的全域快捷鍵簡繁轉換工具。",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "chinese-conversion",
+        "global-hotkeys",
+        "opencc"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-26T19:17:18Z",
+      "lastModified": "2026-12-26T19:24:08Z",
+      "source": "github",
+      "url": "https://github.com/undecV/CCASAP",
+      "stars": 0,
+      "forks": 0,
+      "owner": "undecV",
+      "code": "```cpp\n; ============================================\n; Repository: undecV/CCASAP\n; ============================================\n; URL: https://github.com/undecV/CCASAP\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: Do What The F*ck You Want To Public License\n;\n; Description:\n; Global hotkey utility for Chinese text conversion, powered by AutoHotkey v2 and OpenCC. 基於 AutoHotkey v2 與 OpenCC 的全域快捷鍵簡繁轉換工具。\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/undecV/CCASAP.git\n;\n; Option 2: Download ZIP\n;   https://github.com/undecV/CCASAP/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CCASAP>\n\n; Example initialization\nclass CcasapExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CCASAP loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CcasapExample()\n```"
     }
   ]
 }
