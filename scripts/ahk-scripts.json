@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-27T06:08:07.304Z",
-  "totalScripts": 953,
+  "lastUpdated": "2026-12-27T12:06:48.797Z",
+  "totalScripts": 955,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18299,26 +18299,26 @@
       "id": "github-1497396263",
       "title": "Stockfisch",
       "category": "GitHub Repository",
-      "description": "Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).",
+      "description": "Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).",
       "tags": [
         "github",
         "repository",
         "ahk-v2",
         "autohotkey",
+        "discord-webhook",
         "fisch",
         "fisch-macro",
-        "macro",
-        "roblox"
+        "macro"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-21T07:06:34Z",
+      "lastModified": "2026-12-27T06:15:21Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
       "stars": 3,
       "forks": 0,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 3 | Forks: 0\n; Last Updated: 12/21/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt & Boss Quirks, Auto-Adapt, Black Fairy, Multi-Totem & Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 3 | Forks: 0\n; Last Updated: 12/27/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     },
     {
       "id": "github-1496761742",
@@ -19558,6 +19558,44 @@
       "forks": 0,
       "owner": "capplin",
       "code": "```cpp\n; ============================================\n; Repository: capplin/CapyFischMacro\n; ============================================\n; URL: https://github.com/capplin/CapyFischMacro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: Not specified\n;\n; Description:\n; A macro for the Roblox game Fisch, in the style of Natro Macro. Windows, AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/capplin/CapyFischMacro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/capplin/CapyFischMacro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapyFischMacro>\n\n; Example initialization\nclass CapyfischmacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapyFischMacro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapyfischmacroExample()\n```"
+    },
+    {
+      "id": "github-1513641502",
+      "title": "auto-space-presser",
+      "category": "GitHub Repository",
+      "description": "通用连按空格工具（AutoHotkey v2），F12 一键开关，任意 Windows 程序/游戏可用",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-27T11:00:53Z",
+      "lastModified": "2026-12-27T11:02:30Z",
+      "source": "github",
+      "url": "https://github.com/makabaka-ops/auto-space-presser",
+      "stars": 0,
+      "forks": 0,
+      "owner": "makabaka-ops",
+      "code": "```cpp\n; ============================================\n; Repository: makabaka-ops/auto-space-presser\n; ============================================\n; URL: https://github.com/makabaka-ops/auto-space-presser\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: MIT License\n;\n; Description:\n; 通用连按空格工具（AutoHotkey v2），F12 一键开关，任意 Windows 程序/游戏可用\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/makabaka-ops/auto-space-presser.git\n;\n; Option 2: Download ZIP\n;   https://github.com/makabaka-ops/auto-space-presser/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <auto-space-presser>\n\n; Example initialization\nclass AutoSpacePresserExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"auto-space-presser loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutoSpacePresserExample()\n```"
+    },
+    {
+      "id": "github-1513420265",
+      "title": "Atherls-Macro",
+      "category": "GitHub Repository",
+      "description": "An AutoHotkey v2 macro for Anime Dimensions Simulator featuring automated raids, infinite mode, dimensions and Discord webhooks.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-27T06:38:28Z",
+      "lastModified": "2026-12-27T06:45:37Z",
+      "source": "github",
+      "url": "https://github.com/atherls/Atherls-Macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "atherls",
+      "code": "```cpp\n; ============================================\n; Repository: atherls/Atherls-Macro\n; ============================================\n; URL: https://github.com/atherls/Atherls-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: Not specified\n;\n; Description:\n; An AutoHotkey v2 macro for Anime Dimensions Simulator featuring automated raids, infinite mode, dimensions and Discord webhooks.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/atherls/Atherls-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/atherls/Atherls-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Atherls-Macro>\n\n; Example initialization\nclass AtherlsMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Atherls-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AtherlsMacroExample()\n```"
     }
   ]
 }
