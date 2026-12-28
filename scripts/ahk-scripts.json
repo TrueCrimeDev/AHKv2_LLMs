@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-28T00:14:46.714Z",
-  "totalScripts": 962,
+  "lastUpdated": "2026-12-28T06:12:30.031Z",
+  "totalScripts": 963,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -11690,13 +11690,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-06T05:28:55Z",
-      "lastModified": "2026-12-26T14:27:49Z",
+      "lastModified": "2026-12-28T04:00:21Z",
       "source": "github",
       "url": "https://github.com/ryanduguid/au-accounting-hotkeys",
       "stars": 0,
       "forks": 0,
       "owner": "ryanduguid",
-      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/26/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
     },
     {
       "id": "github-1406750718",
@@ -19747,6 +19747,30 @@
       "forks": 0,
       "owner": "DivitMittal",
       "code": "```cpp\n; ============================================\n; Repository: DivitMittal/TLTR-userspace\n; ============================================\n; URL: https://github.com/DivitMittal/TLTR-userspace\n; Stars: 29 | Forks: 0\n; Last Updated: 12/27/2026\n; License: Other\n;\n; Description:\n; Cross-platform userspace companion for TLTR: window management, pseudo-modifiers (F16/F17/Hyper) and pointer modes for macOS (Hammerspoon + yabai), Linux (Sway) and Windows (AutoHotkey v2 + Komorebi), packaged with Home Manager and nix-win modules\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DivitMittal/TLTR-userspace.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DivitMittal/TLTR-userspace/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <TLTR-userspace>\n\n; Example initialization\nclass TltrUserspaceExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"TLTR-userspace loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TltrUserspaceExample()\n```"
+    },
+    {
+      "id": "github-1514471763",
+      "title": "F75-Audio-Controller",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 physical-knob and keyboard audio mixer overlay for Windows 10/11, designed for any standard keyboard with or without a rotary encoder knob.",
+      "tags": [
+        "github",
+        "repository",
+        "audio-controller",
+        "autohotkey",
+        "volume-mixer",
+        "wasapi",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-28T01:33:19Z",
+      "lastModified": "2026-12-28T02:04:03Z",
+      "source": "github",
+      "url": "https://github.com/Sr-OpenSource/F75-Audio-Controller",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Sr-OpenSource",
+      "code": "```cpp\n; ============================================\n; Repository: Sr-OpenSource/F75-Audio-Controller\n; ============================================\n; URL: https://github.com/Sr-OpenSource/F75-Audio-Controller\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 physical-knob and keyboard audio mixer overlay for Windows 10/11, designed for any standard keyboard with or without a rotary encoder knob.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Sr-OpenSource/F75-Audio-Controller.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Sr-OpenSource/F75-Audio-Controller/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <F75-Audio-Controller>\n\n; Example initialization\nclass F75AudioControllerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"F75-Audio-Controller loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := F75AudioControllerExample()\n```"
     }
   ]
 }
