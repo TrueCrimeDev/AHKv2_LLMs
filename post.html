@@ -392,6 +392,12 @@
       content.innerHTML = marked.parse(markdown);
       content.removeAttribute('aria-busy');
       addReadingTime();
+      if (meta.slug === 'interpreter-tests') {
+        import('./posts/interpreter-tests/catalog.js').catch(error => {
+          console.error('Could not load the interpreter catalog', error);
+          byId('catalog-status').textContent = 'The interactive list could not load. Try the full download below.';
+        });
+      }
     }
 
     async function init() {
