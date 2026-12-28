@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-28T12:07:24.108Z",
+  "lastUpdated": "2026-12-28T18:06:03.111Z",
   "totalScripts": 964,
   "categories": [
     "GUI",
@@ -19620,20 +19620,20 @@
       "id": "github-1512742247",
       "title": "autohotkey",
       "category": "GitHub Repository",
-      "description": "AutoHotkey v2: Caps Lock acts as Shift and only turns on after one second. English + German / Caps Lock wirkt als Shift",
+      "description": "Caps Lock acts as Shift and only turns on after one second – AutoHotkey v2 for Windows, keyd for Linux. English + German / Caps Lock wirkt als Shift",
       "tags": [
         "github",
         "repository"
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-26T16:09:58Z",
-      "lastModified": "2026-12-27T16:07:43Z",
+      "lastModified": "2026-12-28T17:04:55Z",
       "source": "github",
       "url": "https://github.com/M3ph15t/autohotkey",
       "stars": 0,
       "forks": 0,
       "owner": "M3ph15t",
-      "code": "```cpp\n; ============================================\n; Repository: M3ph15t/autohotkey\n; ============================================\n; URL: https://github.com/M3ph15t/autohotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2: Caps Lock acts as Shift and only turns on after one second. English + German / Caps Lock wirkt als Shift\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/M3ph15t/autohotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/M3ph15t/autohotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <autohotkey>\n\n; Example initialization\nclass AutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"autohotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: M3ph15t/autohotkey\n; ============================================\n; URL: https://github.com/M3ph15t/autohotkey\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: MIT License\n;\n; Description:\n; Caps Lock acts as Shift and only turns on after one second – AutoHotkey v2 for Windows, keyd for Linux. English + German / Caps Lock wirkt als Shift\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/M3ph15t/autohotkey.git\n;\n; Option 2: Download ZIP\n;   https://github.com/M3ph15t/autohotkey/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <autohotkey>\n\n; Example initialization\nclass AutohotkeyExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"autohotkey loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyExample()\n```"
     },
     {
       "id": "github-1513873373",
