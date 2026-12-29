@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-29T06:09:09.658Z",
-  "totalScripts": 967,
+  "lastUpdated": "2026-12-29T12:07:22.072Z",
+  "totalScripts": 969,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19857,6 +19857,44 @@
       "forks": 0,
       "owner": "SensiCode99",
       "code": "```cpp\n; ============================================\n; Repository: SensiCode99/sensilaunch\n; ============================================\n; URL: https://github.com/SensiCode99/sensilaunch\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: MIT License\n;\n; Description:\n; SensiLaunch — one tray icon that pops up a grid of every app pinned to your taskbar. A single AutoHotkey v2 script for Windows. Free and open source.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/SensiCode99/sensilaunch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/SensiCode99/sensilaunch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <sensilaunch>\n\n; Example initialization\nclass SensilaunchExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"sensilaunch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SensilaunchExample()\n```"
+    },
+    {
+      "id": "github-1516519061",
+      "title": "CapsLayer",
+      "category": "GitHub Repository",
+      "description": "Windows 上的 CapsLock 快捷键层，保留空格并击输入与 Alt 窗口管理快捷键。Built with AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-29T11:31:33Z",
+      "lastModified": "2026-12-29T11:38:41Z",
+      "source": "github",
+      "url": "https://github.com/prettycation/CapsLayer",
+      "stars": 0,
+      "forks": 0,
+      "owner": "prettycation",
+      "code": "```cpp\n; ============================================\n; Repository: prettycation/CapsLayer\n; ============================================\n; URL: https://github.com/prettycation/CapsLayer\n; Stars: 0 | Forks: 0\n; Last Updated: 12/29/2026\n; License: MIT License\n;\n; Description:\n; Windows 上的 CapsLock 快捷键层，保留空格并击输入与 Alt 窗口管理快捷键。Built with AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/prettycation/CapsLayer.git\n;\n; Option 2: Download ZIP\n;   https://github.com/prettycation/CapsLayer/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapsLayer>\n\n; Example initialization\nclass CapslayerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapsLayer loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslayerExample()\n```"
+    },
+    {
+      "id": "github-1516386672",
+      "title": "photoshop-perspective-crop-nudge",
+      "category": "GitHub Repository",
+      "description": "Move one corner of Photoshop's Perspective Crop Tool with the arrow keys (Windows, AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-29T09:32:22Z",
+      "lastModified": "2026-12-29T09:32:53Z",
+      "source": "github",
+      "url": "https://github.com/hsuehyt/photoshop-perspective-crop-nudge",
+      "stars": 0,
+      "forks": 0,
+      "owner": "hsuehyt",
+      "code": "```cpp\n; ============================================\n; Repository: hsuehyt/photoshop-perspective-crop-nudge\n; ============================================\n; URL: https://github.com/hsuehyt/photoshop-perspective-crop-nudge\n; Stars: 0 | Forks: 0\n; Last Updated: 12/29/2026\n; License: MIT License\n;\n; Description:\n; Move one corner of Photoshop's Perspective Crop Tool with the arrow keys (Windows, AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/hsuehyt/photoshop-perspective-crop-nudge.git\n;\n; Option 2: Download ZIP\n;   https://github.com/hsuehyt/photoshop-perspective-crop-nudge/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <photoshop-perspective-crop-nudge>\n\n; Example initialization\nclass PhotoshopPerspectiveCropNudgeExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"photoshop-perspective-crop-nudge loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PhotoshopPerspectiveCropNudgeExample()\n```"
     }
   ]
 }
