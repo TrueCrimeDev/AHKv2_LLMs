@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-28T18:06:03.111Z",
-  "totalScripts": 964,
+  "lastUpdated": "2026-12-29T00:15:36.192Z",
+  "totalScripts": 967,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18312,13 +18312,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-27T06:15:21Z",
+      "lastModified": "2026-12-28T18:54:01Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 3 | Forks: 0\n; Last Updated: 12/27/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 4 | Forks: 0\n; Last Updated: 12/28/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     },
     {
       "id": "github-1496761742",
@@ -19790,6 +19790,73 @@
       "forks": 0,
       "owner": "OyvindSigvaldsen",
       "code": "```cpp\n; ============================================\n; Repository: OyvindSigvaldsen/windows-power2-startup-orchestrator\n; ============================================\n; URL: https://github.com/OyvindSigvaldsen/windows-power2-startup-orchestrator\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 script that sets up a Windows 11 workspace at startup: creates named virtual desktops, opens each app on the right one, arranges the windows, and starts background services such as Ollama and Docker containers.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/OyvindSigvaldsen/windows-power2-startup-orchestrator.git\n;\n; Option 2: Download ZIP\n;   https://github.com/OyvindSigvaldsen/windows-power2-startup-orchestrator/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <windows-power2-startup-orchestrator>\n\n; Example initialization\nclass WindowsPower2StartupOrchestratorExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"windows-power2-startup-orchestrator loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WindowsPower2StartupOrchestratorExample()\n```"
+    },
+    {
+      "id": "github-1515492506",
+      "title": "gpm-quick-access",
+      "category": "GitHub Repository",
+      "description": "Google パスワード マネージャーの ID とパスワードを、キー1つで Windows のアプリのログイン画面に入れる非公式のツール（AutoHotkey v2）",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "google-password-manager",
+        "password-manager",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-28T17:47:26Z",
+      "lastModified": "2026-12-28T19:38:33Z",
+      "source": "github",
+      "url": "https://github.com/taqwq/gpm-quick-access",
+      "stars": 0,
+      "forks": 0,
+      "owner": "taqwq",
+      "code": "```cpp\n; ============================================\n; Repository: taqwq/gpm-quick-access\n; ============================================\n; URL: https://github.com/taqwq/gpm-quick-access\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: MIT License\n;\n; Description:\n; Google パスワード マネージャーの ID とパスワードを、キー1つで Windows のアプリのログイン画面に入れる非公式のツール（AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/taqwq/gpm-quick-access.git\n;\n; Option 2: Download ZIP\n;   https://github.com/taqwq/gpm-quick-access/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <gpm-quick-access>\n\n; Example initialization\nclass GpmQuickAccessExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"gpm-quick-access loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GpmQuickAccessExample()\n```"
+    },
+    {
+      "id": "github-1515597856",
+      "title": "GiftSorter",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 macro that auto-plays the Roblox Gift Sorting mini game: sorts gifts by color, restarts rounds and loops until you stop it.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-28T19:21:57Z",
+      "lastModified": "2026-12-28T19:22:49Z",
+      "source": "github",
+      "url": "https://github.com/MUTA007/GiftSorter",
+      "stars": 0,
+      "forks": 0,
+      "owner": "MUTA007",
+      "code": "```cpp\n; ============================================\n; Repository: MUTA007/GiftSorter\n; ============================================\n; URL: https://github.com/MUTA007/GiftSorter\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 macro that auto-plays the Roblox Gift Sorting mini game: sorts gifts by color, restarts rounds and loops until you stop it.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/MUTA007/GiftSorter.git\n;\n; Option 2: Download ZIP\n;   https://github.com/MUTA007/GiftSorter/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <GiftSorter>\n\n; Example initialization\nclass GiftsorterExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"GiftSorter loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := GiftsorterExample()\n```"
+    },
+    {
+      "id": "github-1515497325",
+      "title": "sensilaunch",
+      "category": "GitHub Repository",
+      "description": "SensiLaunch — one tray icon that pops up a grid of every app pinned to your taskbar. A single AutoHotkey v2 script for Windows. Free and open source.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "autohotkey-v2",
+        "launcher",
+        "open-source",
+        "productivity",
+        "tray"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-28T17:51:36Z",
+      "lastModified": "2026-12-28T18:39:57Z",
+      "source": "github",
+      "url": "https://github.com/SensiCode99/sensilaunch",
+      "stars": 0,
+      "forks": 0,
+      "owner": "SensiCode99",
+      "code": "```cpp\n; ============================================\n; Repository: SensiCode99/sensilaunch\n; ============================================\n; URL: https://github.com/SensiCode99/sensilaunch\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: MIT License\n;\n; Description:\n; SensiLaunch — one tray icon that pops up a grid of every app pinned to your taskbar. A single AutoHotkey v2 script for Windows. Free and open source.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/SensiCode99/sensilaunch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/SensiCode99/sensilaunch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <sensilaunch>\n\n; Example initialization\nclass SensilaunchExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"sensilaunch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := SensilaunchExample()\n```"
     }
   ]
 }
