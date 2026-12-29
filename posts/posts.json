@@ -1,5 +1,55 @@
 [
  {
+  "slug": "alpha41-examples",
+  "title": "AutoHotkey v2.1-alpha.41: Four Scripts for Module Startup Order",
+  "preview_title": "Alpha.41 in Four Scripts: Module Startup Order, *Lazy and *NoRun",
+  "date": "2026-12-29",
+  "description": "Four runnable scripts for alpha.41: the new module startup order, the #Import options *Lazy and *NoRun, thread settings that stay inside a module, and the FileGetSize, FileGetTime and Mod fixes from v2.0.35. Each script is shown with its output and what the same code did on alpha.40.",
+  "preview": "Four tested scripts for the alpha.41 module changes, with their output and the alpha.40 behaviour.",
+  "tags": [
+   "Alpha Release",
+   "Modules",
+   "Import",
+   "Examples",
+   "+Console"
+  ],
+  "path": "posts/alpha41-examples.md"
+ },
+ {
+  "slug": "alpha40-examples",
+  "title": "AutoHotkey v2.1-alpha.40: Six Scripts for Ternaries, Callbacks and Hotstring Options",
+  "preview_title": "Alpha.40 in Six Scripts: Ternaries, Callbacks, Hotstring Options, RegEx",
+  "date": "2026-12-29",
+  "description": "Six runnable scripts for alpha.40: ternary branches that return no value, references to imported functions running their module, Float64 callback parameters called from native x64 code, errors for unknown hotstring options, RegEx on text with a byte order mark, and function names on opening braces. Each script is shown with its output and what alpha.39 did.",
+  "preview": "Six tested scripts for the alpha.40 changes, with their output and the alpha.39 behaviour.",
+  "tags": [
+   "Alpha Release",
+   "Unset",
+   "Modules",
+   "DllCall",
+   "Hotstrings",
+   "Examples",
+   "+Console"
+  ],
+  "path": "posts/alpha40-examples.md"
+ },
+ {
+  "slug": "alpha39-examples",
+  "title": "AutoHotkey v2.1-alpha.39: Four Scripts for Function Definitions and Fixes",
+  "preview_title": "Alpha.39 in Four Scripts: Function Definitions, Transparency, Module References",
+  "date": "2026-12-29",
+  "description": "Four runnable scripts for the alpha.39 fix release: function definition expressions as the body of if and else, function bodies kept in their own line lists, WinGetTransparent returning an empty string for a window with no transparency, and counted references to module variables. Each script is shown with its output and the earlier behaviour.",
+  "preview": "Four tested scripts for the alpha.39 fixes, with their output and the earlier behaviour.",
+  "tags": [
+   "Alpha Release",
+   "Functions",
+   "Modules",
+   "Examples",
+   "+Console"
+  ],
+  "path": "posts/alpha39-examples.md"
+ },
+ {
   "slug": "alpha-discovery",
   "title": "AlphaDiscovery: 279 Verified Differences Between v2.1-alpha and v2.0",
   "preview_title": "AlphaDiscovery: 279 Verified Differences Between v2.1-alpha and v2.0",
