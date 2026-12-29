@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-29T12:07:22.072Z",
-  "totalScripts": 969,
+  "lastUpdated": "2026-12-29T18:06:28.486Z",
+  "totalScripts": 970,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19116,7 +19116,7 @@
     },
     {
       "id": "github-1508046848",
-      "title": "Reloj-Moderno",
+      "title": "Reloj-BX",
       "category": "GitHub Repository",
       "description": "Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.",
       "tags": [
@@ -19125,13 +19125,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-23T03:12:13Z",
-      "lastModified": "2026-12-24T18:45:47Z",
+      "lastModified": "2026-12-29T17:56:39Z",
       "source": "github",
-      "url": "https://github.com/EsqueletonBX/Reloj-Moderno",
+      "url": "https://github.com/EsqueletonBX/Reloj-BX",
       "stars": 1,
       "forks": 0,
       "owner": "EsqueletonBX",
-      "code": "```cpp\n; ============================================\n; Repository: EsqueletonBX/Reloj-Moderno\n; ============================================\n; URL: https://github.com/EsqueletonBX/Reloj-Moderno\n; Stars: 1 | Forks: 0\n; Last Updated: 12/24/2026\n; License: MIT License\n;\n; Description:\n; Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/EsqueletonBX/Reloj-Moderno.git\n;\n; Option 2: Download ZIP\n;   https://github.com/EsqueletonBX/Reloj-Moderno/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Reloj-Moderno>\n\n; Example initialization\nclass RelojModernoExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Reloj-Moderno loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RelojModernoExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: EsqueletonBX/Reloj-BX\n; ============================================\n; URL: https://github.com/EsqueletonBX/Reloj-BX\n; Stars: 1 | Forks: 0\n; Last Updated: 12/29/2026\n; License: MIT License\n;\n; Description:\n; Reloj Moderno: alarmas, temporizador, cronómetro, reloj mundial y enfoque para Windows 10 y 11. Alternativa gratis al Reloj de Windows, en español e inglés y sin publicidad. Hecho en AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/EsqueletonBX/Reloj-BX.git\n;\n; Option 2: Download ZIP\n;   https://github.com/EsqueletonBX/Reloj-BX/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Reloj-BX>\n\n; Example initialization\nclass RelojBxExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Reloj-BX loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := RelojBxExample()\n```"
     },
     {
       "id": "github-1508037925",
@@ -19895,6 +19895,29 @@
       "forks": 0,
       "owner": "hsuehyt",
       "code": "```cpp\n; ============================================\n; Repository: hsuehyt/photoshop-perspective-crop-nudge\n; ============================================\n; URL: https://github.com/hsuehyt/photoshop-perspective-crop-nudge\n; Stars: 0 | Forks: 0\n; Last Updated: 12/29/2026\n; License: MIT License\n;\n; Description:\n; Move one corner of Photoshop's Perspective Crop Tool with the arrow keys (Windows, AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/hsuehyt/photoshop-perspective-crop-nudge.git\n;\n; Option 2: Download ZIP\n;   https://github.com/hsuehyt/photoshop-perspective-crop-nudge/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <photoshop-perspective-crop-nudge>\n\n; Example initialization\nclass PhotoshopPerspectiveCropNudgeExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"photoshop-perspective-crop-nudge loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := PhotoshopPerspectiveCropNudgeExample()\n```"
+    },
+    {
+      "id": "github-1360294450",
+      "title": "Human-Typer",
+      "category": "GitHub Repository",
+      "description": "Human-like typing simulation for Windows (AutoHotkey v2) — typos, corrections, speed presets",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "automation",
+        "typing",
+        "windows"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-09-07T13:56:14Z",
+      "lastModified": "2026-12-11T03:20:07Z",
+      "source": "github",
+      "url": "https://github.com/amanvicky/Human-Typer",
+      "stars": 0,
+      "forks": 0,
+      "owner": "amanvicky",
+      "code": "```cpp\n; ============================================\n; Repository: amanvicky/Human-Typer\n; ============================================\n; URL: https://github.com/amanvicky/Human-Typer\n; Stars: 0 | Forks: 0\n; Last Updated: 12/11/2026\n; License: MIT License\n;\n; Description:\n; Human-like typing simulation for Windows (AutoHotkey v2) — typos, corrections, speed presets\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/amanvicky/Human-Typer.git\n;\n; Option 2: Download ZIP\n;   https://github.com/amanvicky/Human-Typer/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Human-Typer>\n\n; Example initialization\nclass HumanTyperExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Human-Typer loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HumanTyperExample()\n```"
     }
   ]
 }
