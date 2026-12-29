@@ -1,5 +1,39 @@
 [
  {
+  "slug": "december-2026-claude-5-6",
+  "title": "Claude Opus 5.6 and Sonnet 5.6 Both Score 102 of 103",
+  "preview_title": "Claude Opus 5.6 and Sonnet 5.6 on AHK-Eval, Contract and Repair",
+  "date": "2026-12-28",
+  "description": "Anthropic's Claude Opus 5.6 and Sonnet 5.6, listed on OpenRouter December 21, on AHK-Eval, AHK-Contract, AHK-Repair and the esoteric probe. Both score 102 of 103: 36 of 36 on Eval, 23 of 24 on Contract, 30 of 30 on Repair and 13 of 13 on the probe. Opus 5.6 cost $0.94 and Sonnet 5.6 cost $0.54. Opus 5.5 scored 89 and Sonnet 5.5 scored 96. Neither run lost a task to a refusal or an empty response.",
+  "preview": "Claude Opus 5.6 and Sonnet 5.6 both score 102 of 103 and fix all 30 Repair items. They miss the same Contract task, where both name a variable isSet.",
+  "tags": [
+   "LLMs",
+   "Benchmark",
+   "AHK-Eval",
+   "AHK-Contract",
+   "AHK-Repair",
+   "OpenRouter"
+  ],
+  "path": "posts/december-2026-claude-5-6.md"
+ },
+ {
+  "slug": "december-2026-kimi-k3-2-flash",
+  "title": "Kimi K3.2 Flash Scores 84 of 103 for 20 Cents",
+  "preview_title": "Kimi K3.2 Flash on AHK-Eval, Contract and Repair",
+  "date": "2026-12-28",
+  "description": "Moonshot's Kimi K3.2 Flash, listed on OpenRouter December 25, on AHK-Eval, AHK-Contract, AHK-Repair and the esoteric probe. It scores 84 of 103 for $0.20: 33 of 36 on Eval, 20 of 24 on Contract, 23 of 30 on Repair and 8 of 13 on the probe. Kimi K3 scored higher on each of the three suites both models ran.",
+  "preview": "Kimi K3.2 Flash scores 84 of 103 for 20 cents. It fixes 23 of 30 Repair items and solves 8 of 13 esoteric tasks, and is lower than Kimi K3 on every suite both ran.",
+  "tags": [
+   "LLMs",
+   "Benchmark",
+   "AHK-Eval",
+   "AHK-Contract",
+   "AHK-Repair",
+   "OpenRouter"
+  ],
+  "path": "posts/december-2026-kimi-k3-2-flash.md"
+ },
+ {
   "slug": "interpreter-tests",
   "title": "671 regression checks for the AutoHotkey v2.1 interpreter",
   "preview_title": "The AutoHotkey interpreter test catalog",
