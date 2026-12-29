@@ -464,6 +464,8 @@ The same commit copies the rest of the fork's alpha examples into this site's [`
 | [`combined_alpha22_23.ahk`](https://github.com/TrueCrimeDev/AHKv2_LLMs/blob/main/examples/combined_alpha22_23.ahk) | Structs and numeric type classes used together |
 | [`struct_arrays_demo.ahk`](https://github.com/TrueCrimeDev/AHKv2_LLMs/blob/main/examples/struct_arrays_demo.ahk), [`struct_at_showcase.ahk`](https://github.com/TrueCrimeDev/AHKv2_LLMs/blob/main/examples/struct_at_showcase.ahk), [`typed_dllcall_demo.ahk`](https://github.com/TrueCrimeDev/AHKv2_LLMs/blob/main/examples/typed_dllcall_demo.ahk) | Typed arrays, `Struct.At` views, and type classes in `DllCall` next to the `Buffer` and `NumGet` code they replace |
 
+`Alpha22_Example.ahk` through `Alpha26_Example.ahk` and `Alpha_Tricks.ahk` were already here. They are replaced with the fork's current versions, because the April copies used the `i32`-style type strings that alpha.30 removed and no longer ran.
+
 All of them load and exit 0 on `2.1-alpha.40+Console`. The `alpha21` scripts show their results with `MsgBox`. `struct_arrays_demo.ahk` and `typed_dllcall_demo.ahk` print nothing: their results are in the comments.
 
 *Scripts from the +Console fork's `examples/alpha38`. Output is from `2.1-alpha.40+Console`. The alpha.37 behaviour is taken from the fork's [release notes](https://github.com/TrueCrimeDev/AutoHotkey/blob/alpha/docs/alpha/v2.1-alpha.38.md).*

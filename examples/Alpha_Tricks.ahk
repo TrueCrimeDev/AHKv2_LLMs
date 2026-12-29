@@ -3,7 +3,7 @@ Alpha_Tricks.ahk -- Advanced AHK v2.1-alpha patterns
 
 Demonstrates:
   1. IEEE 754 float dissection via union
-  2. IPv4 address as u32/4xu8 overlay
+  2. IPv4 address as UInt32/4xUInt8 overlay
   3. Named bit flags via helper
   4. RGBA color with mix and hex methods
   5. Vec2 struct with math methods
@@ -19,10 +19,11 @@ Run: bin\AutoHotkey64.exe Alpha_Tricks.ahk
 */
 #Requires AutoHotkey v2.1-alpha.26
 
-; IEEE 754 float dissection
-; Union a f64 with u64 to read raw sign/exponent/mantissa
+; ── IEEE 754 float dissection ────────────────────────
+; Union a Float64 with Int64 to read raw sign/exponent/mantissa
+; (no UInt64 class exists; Int64 works because every read below masks the bits)
 Struct F64Bits {
-    raw: u64
+    raw: Int64
 }
 DefineProp(F64Bits.Prototype, "f", {Type: Float64, Offset: 0})
 fv := F64Bits()
@@ -31,9 +32,9 @@ sign := (fv.raw >> 63) & 1        ; => 1
 exp  := (fv.raw >> 52) & 0x7FF    ; => 1024
 mant := fv.raw & 0xFFFFFFFFFFFFF  ; => 0x91EB851EB851F
 
-; IPv4 address as u32/4xu8 overlay
+; ── IPv4 address as UInt32/4xUInt8 overlay ─────────────────
 Struct IPv4 {
-    addr: u32
+    addr: UInt32
 }
 DefineProp(IPv4.Prototype, "a", {Type: UInt8, Offset: 0})
 DefineProp(IPv4.Prototype, "b", {Type: UInt8, Offset: 1})
@@ -43,9 +44,9 @@ ip := IPv4()
 ip.a := 192, ip.b := 168, ip.c := 1, ip.d := 42
 ; ip.addr => 0x2A01A8C0 (little-endian)
 
-; Named bit flags via helper
+; ── Named bit flags via helper ───────────────────────
 Struct Perms {
-    bits: u32
+    bits: UInt32
 }
 BitFlag(proto, name, bit) {
     DefineProp(proto, name, {
@@ -62,9 +63,9 @@ f := Perms()
 f.Read := 1, f.Execute := 1
 ; f.Read => 1, f.Write => 0, f.Execute => 1, f.bits => 5
 
-; RGBA color union with mix
+; ── RGBA color union with mix ────────────────────────
 Struct RGBA {
-    packed: u32
+    packed: UInt32
 }
 DefineProp(RGBA.Prototype, "r", {Type: UInt8, Offset: 0})
 DefineProp(RGBA.Prototype, "g", {Type: UInt8, Offset: 1})
@@ -82,13 +83,13 @@ RGB(r, g, b, a := 255) {
 }
 red := RGB(255, 0, 0)
 blue := RGB(0, 0, 255)
-; red.Hex()           => "#FF0000"
+; red.Hex()          => "#FF0000"
 ; red.Mix(blue).Hex() => "#7F007F"
 
-; Vec2 struct with math methods
+; ── Vec2 struct with math methods ────────────────────
 Struct Vec2 {
-    x: f32
-    y: f32
+    x: Float32
+    y: Float32
 }
 V(x, y) {
     v := Vec2()
@@ -103,13 +104,13 @@ DefineProp(Vec2.Prototype, "Norm",  {Call: (this) => this.Scale(1 / this.Len)})
 DefineProp(Vec2.Prototype, "Str",   {Call: (this) => Format("({:.1f},{:.1f})", this.x, this.y)})
 a := V(3, 4)
 b := V(1, 2)
-; a.Add(b).Str()   => "(4.0,6.0)"
+; a.Add(b).Str()  => "(4.0,6.0)"
 ; a.Scale(3).Str() => "(9.0,12.0)"
-; a.Dot(b)         => 11.0
-; a.Len            => 5.0
-; a.Norm().Str()   => "(0.6,0.8)"
+; a.Dot(b)        => 11.0
+; a.Len           => 5.0
+; a.Norm().Str()  => "(0.6,0.8)"
 
-; Mat3 with inline Float64[9]
+; ── Mat3 with inline Float64[9] ──────────────────────
 Struct Mat3 {
     m: Float64[9]
 }
@@ -138,7 +139,7 @@ scale := M3(2,0,0, 0,3,0, 0,0,1)
 ; id.Mul(scale).m[1] => 2.0
 ; id.Mul(scale).m[5] => 3.0
 
-; Prototype black magic
+; ── Prototype black magic ────────────────────────────
 ; Extend built-in Integer, Float, String at the language level
 DefineProp(Integer.Prototype, "Hex",   {Call: (this, w := 0) => w ? Format("0x{:0" w "X}", this) : Format("0x{:X}", this)})
 DefineProp(Integer.Prototype, "Clamp", {Call: (this, lo, hi) => Min(Max(this, lo), hi)})
@@ -147,12 +148,12 @@ DefineProp(Integer.Prototype, "Times", {Call: (this, fn) {
     loop this
         fn(A_Index)
 }})
-; (255).Hex()          => "0xFF"
-; (255).Hex(4)         => "0x00FF"
-; (-50).Clamp(0, 100)  => 0
-; (3.14).Clamp(0, 1)   => 1.0
+; (255).Hex()     => "0xFF"
+; (255).Hex(4)    => "0x00FF"
+; (-50).Clamp(0, 100) => 0
+; (3.14).Clamp(0, 1)  => 1.0
 
-; Type dispatch with unset
+; ── Type dispatch with unset ─────────────────────────
 Describe(val?) {
     if !IsSet(val)
         return "nothing"
@@ -169,11 +170,11 @@ Describe(val?) {
 ; Describe("hi")  => '"hi" (str)'
 ; Describe()      => "nothing"
 
-; Ring buffer
+; ── Ring buffer ──────────────────────────────────────
 Struct Ring {
     data: Float64[8]
-    head: u32
-    count: u32
+    head: UInt32
+    count: UInt32
 }
 DefineProp(Ring.Prototype, "Push", {Call: (this, v) {
     idx := Mod(this.head + this.count, 8) + 1
@@ -190,13 +191,13 @@ loop 12
 ; r.count  => 8 (capped)
 ; r.Peek() => 5.5 (oldest surviving value)
 
-; Arena allocator via Struct.At
+; ── Arena allocator via Struct.At ────────────────────
 ; Zero-copy views into a single pre-allocated buffer
 Struct Particle {
-    x: f32
-    y: f32
-    vx: f32
-    vy: f32
+    x: Float32
+    y: Float32
+    vx: Float32
+    vy: Float32
 }
 arena := Buffer(Particle().Size * 1000)
 Spawn(idx) => Particle.At(arena.Ptr + (idx - 1) * Particle().Size)
@@ -206,14 +207,13 @@ q := Spawn(2)
 q.x := 300, q.y := 400
 ; 1000 particles, one alloc, zero copies
 
-; Typed callback -- floats that actually work
+; ── Typed callback — floats that actually work ───────
 Dist(ax, ay, bx, by) => Sqrt((bx - ax) ** 2 + (by - ay) ** 2)
 cb := CallbackCreate(Dist, , [Float64, Float64, Float64, Float64, Float64])
-distResult := DllCall(cb, "Double", 0, "Double", 0, "Double", 3, "Double", 4, "Double")
-; distResult => 5.0
+DllCall(cb, "Double", 0, "Double", 0, "Double", 3, "Double", 4, "Double")  ; => 5.0
 CallbackFree(cb)
 
-; Dynamic class factory
+; ── Dynamic class factory ────────────────────────────
 ; Build struct-like classes at runtime from string specs
 MakeType(name, fields) {
     cls := Class(name)
@@ -231,23 +231,3 @@ Pixel := MakeType("Pixel", ["r:u8", "g:u8", "b:u8", "a:u8"])
 px := (Object.Call)(Pixel)
 px.r := 255, px.g := 128, px.b := 0, px.a := 255
 ; px.r => 255, px.g => 128
-
-; OUTPUT SUMMARY
-stdout := FileOpen("*", "w", "UTF-8")
-P(text := "") => stdout.Write(text "`n")
-
-P("=== Alpha Tricks Results ===")
-P("")
-P(Format("F64 dissection: sign={}, exp={}, mant=0x{:X}", sign, exp, mant))
-P(Format("IPv4: {}.{}.{}.{} => 0x{:08X}", ip.a, ip.b, ip.c, ip.d, ip.addr))
-P(Format("Perms: R={} W={} X={} bits={}", f.Read, f.Write, f.Execute, f.bits))
-P(Format("Color: red={}, mixed={}", red.Hex(), red.Mix(blue).Hex()))
-P(Format("Vec2: a+b={}, dot={}, len={:.1f}, norm={}", a.Add(b).Str(), a.Dot(b), a.Len, a.Norm().Str()))
-P(Format("Mat3: scale[1]={:.0f}, scale[5]={:.0f}", id.Mul(scale).m[1], id.Mul(scale).m[5]))
-P(Format("Hex: (255).Hex()={}, (255).Hex(4)={}", (255).Hex(), (255).Hex(4)))
-P(Format("Clamp: (-50).Clamp(0,100)={}", (-50).Clamp(0, 100)))
-P(Format("Describe: {}, {}, {}", Describe(42), Describe(3.14), Describe()))
-P(Format("Ring: count={}, peek={:.1f}", r.count, r.Peek()))
-P(Format("Arena: p=({},{}) q=({},{})", p.x, p.y, q.x, q.y))
-P(Format("Callback dist: {:.1f}", distResult))
-P(Format("Dynamic Pixel: r={} g={} b={} a={}", px.r, px.g, px.b, px.a))
