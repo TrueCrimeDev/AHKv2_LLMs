@@ -1,0 +1,10 @@
+;@claim: An unset maybe-variable propagates no value through unary, concatenation, bitwise, ternary condition, taken ternary arm and is operators, while an untaken ternary arm is skipped.
+;@category: unset
+;@source: fork docs/alpha/v2.1-alpha.29.md
+;@mutate: t1 = 42 => t1 = 0
+#Requires AutoHotkey v2.1-alpha.37
+Chk(c) => c ? 0 : ExitApp(14)
+u := unset
+t1 := (1 ? 42 : u?)
+Chk(!IsSet(!u?) && !IsSet(-u?) && !IsSet(~u?) && !IsSet("a" u?) && !IsSet(u? | 1) && !IsSet(u? ? 1 : 2) && !IsSet(0 ? 42 : u?) && !IsSet(u? is Integer) && t1 = 42)
+Print("PASS 355")

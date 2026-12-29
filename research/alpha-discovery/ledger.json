@@ -1,0 +1,5303 @@
+[
+ {
+  "id": "001",
+  "file": "001_struct_keyword.ahk",
+  "claim": "The struct keyword defines a class with typed fields laid out in memory.",
+  "category": "struct",
+  "source": "posts/alpha22-structs.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6d0ca10f5c578c73fbb1f65ec1a55c5676722402c6cf06750e7ec56dbbddc541",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\001_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:02"
+ },
+ {
+  "id": "002",
+  "file": "002_nested_struct_inline.ahk",
+  "claim": "A struct field typed as another struct is embedded inline at a computed offset.",
+  "category": "struct",
+  "source": "posts/alpha27-one-allocation.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c56ae73d73bd676d43ed847e14f677b3e927c06554ef0ef099450d103a1519db",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\002_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:02"
+ },
+ {
+  "id": "003",
+  "file": "003_typed_array.ahk",
+  "claim": "Indexing a numeric class with a count creates a typed array class with Length, Size and negative indexing.",
+  "category": "struct",
+  "source": "posts/alpha23-numeric-types.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "61e2ed96f2943cf0b85198f0c5af777b768489039a8e9e9414e89a0ec29b4f05",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\003_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "a := Int32[4]()"
+  },
+  "verified_at": "2026-12-09 10:07:03"
+ },
+ {
+  "id": "004",
+  "file": "004_array_of_structs.ahk",
+  "claim": "Indexing a struct class with a count creates a contiguous array of that struct.",
+  "category": "struct",
+  "source": "examples/alpha27/01_nested_struct_layout.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "9a4b2171989f6118f364e427bd032ebea0909f756829e5ad5c5dd310a97f7f50",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\004_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:03"
+ },
+ {
+  "id": "005",
+  "file": "005_struct_extends.ahk",
+  "claim": "A struct can extend another struct, and the derived fields follow the base fields in memory.",
+  "category": "struct",
+  "source": "wiki/ahk2-wiki.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "4ef9f0185fb3cec280e8f2f34dcf3bc8a3fc33005ffa25fd53ba002dd3aebb82",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\005_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:03"
+ },
+ {
+  "id": "006",
+  "file": "006_struct_ctor_args.ahk",
+  "claim": "Calling a struct class with arguments fills its fields in declaration order.",
+  "category": "struct",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "fd9d3bb58de489d8f88c6b86f10b36eab7b4f5537d337b1aa209b7b5edfb6c1e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\006_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:04"
+ },
+ {
+  "id": "007",
+  "file": "007_struct_ctor_count.ahk",
+  "claim": "A struct constructor throws when the argument count does not match the field count.",
+  "category": "error",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f13381dcf01779f545ae2847da11e130361ac955b2213c0e092c61bc5bdd98ad",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\007_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:04"
+ },
+ {
+  "id": "008",
+  "file": "008_anonymous_union.ahk",
+  "claim": "A union block inside a struct overlays its members at a single offset.",
+  "category": "struct",
+  "source": "posts/alpha34-unions-enumerable-numput.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "9f42d395bc6e8eb42a2687519f94cb52931be12098bc5f8a8df63fb1e2b83481",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\008_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Val {"
+  },
+  "verified_at": "2026-12-09 10:07:04"
+ },
+ {
+  "id": "009",
+  "file": "009_struct_at_pointer.ahk",
+  "claim": "StructClass.At returns a view over existing memory, and writes through the view reach that memory.",
+  "category": "struct",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "58f9795dfdf17382a32f6e0a26b50e5e38cf281271b4703e05fe806e2e47c51a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\009_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:05"
+ },
+ {
+  "id": "010",
+  "file": "010_struct_at_buffer.ahk",
+  "claim": "StructClass.At accepts a Buffer object in place of an address.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "df4d1bd78d3514bdf64a648b93317925d40ab298ed37618c0af2bfc48ba3c9d3",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\010_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:05"
+ },
+ {
+  "id": "011",
+  "file": "011_struct_at_low_address.ahk",
+  "claim": "StructClass.At accepts an address below 65536 and returns a view without dereferencing it.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e1fda5a4f45bbbecce6e44791a531880d368e2be4bc68a0ed785c95321b7a395",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\011_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:05"
+ },
+ {
+  "id": "012",
+  "file": "012_mutual_struct_reference.ahk",
+  "claim": "Two structs can reference each other regardless of definition order because layouts stay open until first use.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "61f20f41cfe39a327a4c418623702d05d9b25e6d407c6c952282021649ec72af",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\012_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct S1 {"
+  },
+  "verified_at": "2026-12-09 10:07:06"
+ },
+ {
+  "id": "013",
+  "file": "013_objgetdatasize_padded.ahk",
+  "claim": "ObjGetDataSize on a struct prototype returns the padded size before any instance exists.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6e8b87ca0bd0262e41e669cd45d3ece0ad3d7754127a8c9df89783bcb7ce570f",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\013_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct S {"
+  },
+  "verified_at": "2026-12-09 10:07:06"
+ },
+ {
+  "id": "014",
+  "file": "014_closed_struct_defineprop.ahk",
+  "claim": "Adding a typed property to a struct after an instance exists throws \"Cannot add typed property.\"",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "1148d47d766b0a4e2219b5fec747cec5bc73d5533d77645d0542fa5f12c3a481",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\014_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct S {"
+  },
+  "verified_at": "2026-12-09 10:07:06"
+ },
+ {
+  "id": "015",
+  "file": "015_struct_methods_super_new.ahk",
+  "claim": "A struct body can hold methods and computed properties, and its __New can forward field values to super.__New.",
+  "category": "struct",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f56c81c7d33c8535b239cd587b49896585595389c083a2547bc203c6b59c8095",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\015_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Span {"
+  },
+  "verified_at": "2026-12-09 10:07:07"
+ },
+ {
+  "id": "016",
+  "file": "016_struct_base_class.ahk",
+  "claim": "Struct instances report their struct name from Type and satisfy \"is Struct\".",
+  "category": "struct",
+  "source": "examples/alpha28/03_struct_prototype_and_views.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f799847afd576a0b8b053c86f9b997b721d72bbf9e48871c38c71c45e2b848eb",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\016_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:07"
+ },
+ {
+  "id": "017",
+  "file": "017_numeric_struct_by_value.ahk",
+  "claim": "A numeric class instance holds a value in __Value and DllCall accepts it by value with the class as its type.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "41ee5fb452abce0f871860b869f5585d97e997bc49d26af78a0c294581cebad4",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\017_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "n := Int32()"
+  },
+  "verified_at": "2026-12-09 10:07:07"
+ },
+ {
+  "id": "018",
+  "file": "018_dllcall_struct_by_value.ahk",
+  "claim": "DllCall passes a struct by value when the struct class is given as the parameter type.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6e653f0d5f30bba547a75369a145854466ca2ece4445bc7b000f254072854b88",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\018_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:08"
+ },
+ {
+  "id": "019",
+  "file": "019_dllcall_void_return.ahk",
+  "claim": "A DllCall with the \"Void\" return type yields no value.",
+  "category": "builtin",
+  "source": "posts/alpha30-void-and-removals.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "8436de04beee7983933b68035320382b84b95d1b715fba823f588c7f27bf9169",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\019_v20.ahk (10) : ==> Syntax error. Specifically: ?? \"none\") = \"none\")",
+   "failing_line": "Chk((DllCall(\"kernel32\\GetLocalTime\", \"Ptr\", st, \"Void\") ?? \"none\") = \"none\")"
+  },
+  "verified_at": "2026-12-09 10:07:08"
+ },
+ {
+  "id": "020",
+  "file": "020_typed_callback_void.ahk",
+  "claim": "CallbackCreate accepts an array signature of parameter classes ending in a \"Void\" return type.",
+  "category": "builtin",
+  "source": "posts/alpha30-void-and-removals.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "cb825bdd21d0d814b46ad4a37eff61d11eb4e51f6a03058079addeecf00b63be",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 13 tmp\\020_v20.ahk (13) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "cb := CallbackCreate(OnValue, , [Int32, \"Void\"])"
+  },
+  "verified_at": "2026-12-09 10:07:08"
+ },
+ {
+  "id": "021",
+  "file": "021_falloff_returns_unset.ahk",
+  "claim": "In v2.1 mode a function that falls off its end returns no value, so assigning the call throws UnsetError.",
+  "category": "changed-behavior",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "dffbd71d863f4178311cf777e7c348b44839b82161c4b74d81298f78814147ea",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:09"
+ },
+ {
+  "id": "022",
+  "file": "022_bare_return_unset.ahk",
+  "claim": "In v2.1 mode a bare return yields no value instead of an empty string.",
+  "category": "changed-behavior",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "155a4afdcf0f7ca20270e5322838279961f5265d1d91340e09c817016cccfabe",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:09"
+ },
+ {
+  "id": "023",
+  "file": "023_concat_unset_call_throws.ahk",
+  "claim": "Concatenating the result of a call that returns no value throws UnsetError in v2.1 mode.",
+  "category": "changed-behavior",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "10316f0e32df6e4968a79e7ee3ef5a14a10c462be068a367bf34f43c438f94f9",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:09"
+ },
+ {
+  "id": "024",
+  "file": "024_builtin_returns_unset.ahk",
+  "claim": "In v2.1 mode a built-in with nothing to report, such as FileAppend, returns no value instead of an empty string.",
+  "category": "changed-behavior",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "025f2d55b1c03ce0c8b03d760c5245f2b216e29abac69dca4653083504c49d20",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:10"
+ },
+ {
+  "id": "026",
+  "file": "026_regexmatch_output_unset.ahk",
+  "claim": "In v2.1 mode RegExMatch leaves its output variable unset when nothing matches.",
+  "category": "changed-behavior",
+  "source": "examples/alpha31/04_unset_semantics.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "9b4b57e44d6bf5ac9527b57a8439ba834707241c2a6503c7aa3cc79b64306ea6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:10"
+ },
+ {
+  "id": "027",
+  "file": "027_coalesce_on_call.ahk",
+  "claim": "The ?? operator accepts a function call on its left side.",
+  "category": "syntax",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c69399d5406cb1c6f09842c864477cc16f3b951e36dcf075acc6cdffed0ac365",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\027_v20.ahk (12) : ==> Syntax error. Specifically: ?? \"none\") (G() ?? \"none\") = \"none5\")",
+   "failing_line": "Chk((F() ?? \"none\") (G() ?? \"none\") = \"none5\")"
+  },
+  "verified_at": "2026-12-09 10:07:10"
+ },
+ {
+  "id": "028",
+  "file": "028_coalesce_on_array_hole.ahk",
+  "claim": "The ?? operator accepts an array item on its left side and supplies the fallback for an empty slot.",
+  "category": "syntax",
+  "source": "examples/alpha28/02_unset_item_error.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "30189dde341351eae0fd6694bc0d829d537aa247a0b947886ee78e1e46bc40af",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\028_v20.ahk (10) : ==> Syntax error. Specifically: ?? \"free\") = \"free\" && (a[3] ?? \"free\") = 3)",
+   "failing_line": "Chk((a[2] ?? \"free\") = \"free\" && (a[3] ?? \"free\") = 3)"
+  },
+  "verified_at": "2026-12-09 10:07:11"
+ },
+ {
+  "id": "029",
+  "file": "029_coalesce_on_missing_map_key.ahk",
+  "claim": "The ?? operator accepts a Map item on its left side and supplies the fallback for a missing key.",
+  "category": "syntax",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "873e6b69331c862a9a6b6c03a3e7937b49e192c323720ba1e05eae8dadddb889",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\029_v20.ahk (10) : ==> Syntax error. Specifically: ?? \"dflt\") = \"dflt\" && (m[\"a\"] ?? \"dflt\") = 1)",
+   "failing_line": "Chk((m[\"zz\"] ?? \"dflt\") = \"dflt\" && (m[\"a\"] ?? \"dflt\") = 1)"
+  },
+  "verified_at": "2026-12-09 10:07:11"
+ },
+ {
+  "id": "030",
+  "file": "030_maybe_propagates_arithmetic.ahk",
+  "claim": "A maybe-variable inside an arithmetic expression makes the whole expression yield no value.",
+  "category": "unset",
+  "source": "posts/alpha29-unset-semantics.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "b6b2ec9f8e40183baadec10ba3147d61408a8f6f4395928a0d30132293477c1a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\030_v20.ahk (10) : ==> Syntax error. Specifically: ?? 0) = 0 && (((set?) + 1) ?? 0) = 5)",
+   "failing_line": "Chk((((missing?) + 1) ?? 0) = 0 && (((set?) + 1) ?? 0) = 5)"
+  },
+  "verified_at": "2026-12-09 10:07:11"
+ },
+ {
+  "id": "031",
+  "file": "031_maybe_call.ahk",
+  "claim": "Calling a parenthesised maybe-variable skips the call and yields no value when the variable is unset.",
+  "category": "syntax",
+  "source": "posts/alpha30-void-and-removals.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f42c017e0dce1c6238fb4631b7e9853b729d5c99cab90602c536aebbb32bc9bb",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\031_v20.ahk (9) : ==> Syntax error. Specifically: ?? \"nocb\"",
+   "failing_line": "Run2(cb?) => (cb?)(3) ?? \"nocb\""
+  },
+  "verified_at": "2026-12-09 10:07:12"
+ },
+ {
+  "id": "032",
+  "file": "032_maybe_index.ahk",
+  "claim": "Indexing a parenthesised maybe-variable yields no value when the variable is unset.",
+  "category": "syntax",
+  "source": "posts/alpha30-void-and-removals.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "598b0e7114a74e898e37843fb7d401e0bb5909a81b373f720a85d7eae81c4fbc",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\032_v20.ahk (9) : ==> Syntax error. Specifically: ?? \"empty\"",
+   "failing_line": "First(list?) => (list?)[1] ?? \"empty\""
+  },
+  "verified_at": "2026-12-09 10:07:12"
+ },
+ {
+  "id": "033",
+  "file": "033_optional_member_dynamic.ahk",
+  "claim": "The ?. operator combines with a dynamic property name and yields no value when the object is unset.",
+  "category": "syntax",
+  "source": "examples/alpha30/02_maybe_call_index.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "2c54ecc2fa84e5ef4fb0c8a397d0dc4bab13bcddcb30b025c095e8773cc200aa",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\033_v20.ahk (9) : ==> Syntax error. Specifically: .%key%) ?? \"default\"",
+   "failing_line": "Get(key, cfg?) => (cfg?.%key%) ?? \"default\""
+  },
+  "verified_at": "2026-12-09 10:07:12"
+ },
+ {
+  "id": "034",
+  "file": "034_isset_on_call.ahk",
+  "claim": "IsSet accepts a function call and reports whether the call returned a value.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c95f56119ebfc488198ba231f0698d243f0bfad73e48512cdf39ad147938b1de",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\034_v20.ahk (12) : ==> IsSet requires a variable. Specifically: IsSet(F()) = 0 && IsSet(G()) = 1)",
+   "failing_line": "Chk(IsSet(F()) = 0 && IsSet(G()) = 1)"
+  },
+  "verified_at": "2026-12-09 10:07:13"
+ },
+ {
+  "id": "035",
+  "file": "035_isset_on_items.ahk",
+  "claim": "IsSet accepts array and Map item access and returns 0 for an empty slot or a missing key without throwing.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"IsSet\\([^)]*\\[\" in posts, wiki, examples, advent and fork docs/alpha found no match",
+  "sha256": "df09b0b2fdea69b19e79684f01efb0876c557147c164542bd227e068d1788ea7",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\035_v20.ahk (11) : ==> IsSet requires a variable. Specifically: IsSet(a[1]) = 1 && IsSet(a[2]) = 0 && IsSet(m[\"k\"]) = 0 && IsSet(m[\"j\"]) = 1)",
+   "failing_line": "Chk(IsSet(a[1]) = 1 && IsSet(a[2]) = 0 && IsSet(m[\"k\"]) = 0 && IsSet(m[\"j\"]) = 1)"
+  },
+  "verified_at": "2026-12-09 10:07:13"
+ },
+ {
+  "id": "036",
+  "file": "036_property_returns_unset.ahk",
+  "claim": "A property defined as \"=> unset\" reads as having no value, which IsSet detects.",
+  "category": "unset",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ae0ca99053fbd006fd19c1124617134f282dc210170d6407873009b9a37ea7cb",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\036_v20.ahk (14) : ==> IsSet requires a variable. Specifically: IsSet(b1.hook) = 0 && IsSet(b1.name) = 1)",
+   "failing_line": "Chk(IsSet(b1.hook) = 0 && IsSet(b1.name) = 1)"
+  },
+  "verified_at": "2026-12-09 10:07:13"
+ },
+ {
+  "id": "037",
+  "file": "037_dynamic_maybe_name.ahk",
+  "claim": "A dynamic property access with a maybe-variable name yields no value when the name is unset.",
+  "category": "syntax",
+  "source": "examples/alpha34/01_enumerable_props.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e12982c6731076dfb02f518f727d79cbe730799862e0c8e7d60a97c04d4db7c3",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\037_v20.ahk (9) : ==> Syntax error. Specifically: ?? \"nofield\"",
+   "failing_line": "Field(obj, name?) => obj.%name?% ?? \"nofield\""
+  },
+  "verified_at": "2026-12-09 10:07:13"
+ },
+ {
+  "id": "038",
+  "file": "038_coalesce_assign_targets.ahk",
+  "claim": "The ??= operator works on properties and Map items, assigning only when the target has no value.",
+  "category": "syntax",
+  "source": "advent/alpha/day3.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c878cb54471f670c36828d3c1dc8c246dbcac1265a4d69e195779bd41f8bd605",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\038_v20.ahk (10) : ==> Syntax error. Specifically: ??= 4)",
+   "failing_line": "o.n ??= 4"
+  },
+  "verified_at": "2026-12-09 10:07:14"
+ },
+ {
+  "id": "040",
+  "file": "040_float_map_key.ahk",
+  "claim": "Using a Float as a Map key throws TypeError.",
+  "category": "changed-behavior",
+  "source": "posts/alpha35-strict-keys-search-path.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e37e83a1c744eb91018f553df22af51bd588a117a72b119cd9c403fcab5a0246",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:14"
+ },
+ {
+  "id": "042",
+  "file": "042_float_array_index.ahk",
+  "claim": "Indexing an Array with the Float 1.0 throws TypeError.",
+  "category": "changed-behavior",
+  "source": "posts/alpha35-strict-keys-search-path.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "66f030e167206a6ac7ca3daa5a88e61efa094964731a082deab7678617db287a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:14"
+ },
+ {
+  "id": "043",
+  "file": "043_objgetdataptr_unset.ahk",
+  "claim": "ObjGetDataPtr returns no value for an object without structured data.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c7d7b65f5b415b44f1b9bcb6133215e912d9288731f6b8d5d90565f4b1273f9c",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\043_v20.ahk (9) : ==> IsSet requires a variable. Specifically: IsSet(ObjGetDataPtr({})) = 0 && IsSet(ObjGetDataPtr(Int32())) = 1)",
+   "failing_line": "Chk(IsSet(ObjGetDataPtr({})) = 0 && IsSet(ObjGetDataPtr(Int32())) = 1)"
+  },
+  "verified_at": "2026-12-09 10:07:15"
+ },
+ {
+  "id": "044",
+  "file": "044_struct_not_object.ahk",
+  "claim": "A struct instance is not an Object and has no DefineProp method.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"is Object\" and \"no method named .DefineProp\" in posts, wiki, examples, advent found no match",
+  "sha256": "f8f2473c903b39caae4a9cd60d1d8890fe26df8f9eb61094dfd4e1b969f68d7d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\044_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:15"
+ },
+ {
+  "id": "045",
+  "file": "045_struct_no_clone.ahk",
+  "claim": "Struct instances have no Clone method, so calling it throws MethodError.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.Clone\\(\" in posts, wiki, examples, advent matched only GUI and benchmark posts, none about structs",
+  "sha256": "bd78f92c0435b6b521f399d4d4f8ff5d1a4f4233622b09fcd3752eb942e0d581",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\045_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:15"
+ },
+ {
+  "id": "046",
+  "file": "046_props_on_struct.ahk",
+  "claim": "Props on a struct instance enumerates Ptr and Size before the typed fields.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Props\\(\" in posts, wiki, examples, advent matched only Props on a String, never on a struct",
+  "sha256": "721a0dfab6ddfa9685ca2dc1ea44e6bb3eb643e2b0880a6d6ce7961937da0eb9",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\046_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:16"
+ },
+ {
+  "id": "047",
+  "file": "047_typed_array_not_enumerable.ahk",
+  "claim": "A typed array cannot be used in a for loop and throws TypeError \"Value not enumerable.\"",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"not enumerable\" in posts, wiki, examples, advent and fork docs/alpha found no match",
+  "sha256": "151b23984778a938013179e029cd27fa760577d0fa2139a12b8e555693e48730",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\047_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int16",
+   "failing_line": "a := Int16[2]()"
+  },
+  "verified_at": "2026-12-09 10:07:16"
+ },
+ {
+  "id": "048",
+  "file": "048_narrow_int_wraps.ahk",
+  "claim": "Storing an out-of-range integer in a narrow typed element wraps silently instead of throwing.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"wrap|truncat\" in posts, wiki, examples, advent matched only benchmark posts about text wrapping",
+  "sha256": "c7f0a0bea73be1eba48994de7a0e455172a9f801bf1d4963bd656939f98c65c9",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\048_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: UInt8 <path>",
+   "failing_line": "a := UInt8[1]()"
+  },
+  "verified_at": "2026-12-09 10:07:17"
+ },
+ {
+  "id": "049",
+  "file": "049_assign_struct_field_throws.ahk",
+  "claim": "Assigning a struct instance to a nested struct field throws an error instead of copying.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Assignment to struct\" in posts, wiki, examples, advent and fork docs/alpha found no match",
+  "sha256": "73dd85f0e6189e3e54fecc22ace8d2abc5b8d3be16be809648c2e54b636f073b",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\049_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:17"
+ },
+ {
+  "id": "050",
+  "file": "050_struct_at_keeps_buffer_alive.ahk",
+  "claim": "A struct view made with At from a Buffer keeps that Buffer alive after the creating function returns.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "589d432fe1495323bf48e7c6e7962e80670b2fdbb3590176c32ae507e1bace68",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\050_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:17"
+ },
+ {
+  "id": "051",
+  "file": "051_struct_static_members.ahk",
+  "claim": "A struct body can declare static variables and methods alongside its typed fields.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"static\" inside struct bodies in posts, wiki, examples, advent found none; static hits are all ordinary classes",
+  "sha256": "b53d4fd4080f0d20d2e5da5cfff1c90a0f5f5a1ee7db72656477443bce999fc7",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\051_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:18"
+ },
+ {
+  "id": "052",
+  "file": "052_struct_prototype_readonly.ahk",
+  "claim": "Replacing a struct class's Prototype throws \"Property is read-only.\"",
+  "category": "error",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e8d74c33e285bf7e946bf9e571f83c9676a7b82ad87515964ceecdb6cd20e9e1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\052_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:18"
+ },
+ {
+  "id": "053",
+  "file": "053_struct_no_own_props.ahk",
+  "claim": "A struct instance refuses new own properties with PropertyError.",
+  "category": "error",
+  "source": "posts/alpha36-data-views.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "05b56bfc504511fc4928f4b962a48a8cef42df68d05153532069a1f28a20fbe3",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\053_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:18"
+ },
+ {
+  "id": "054",
+  "file": "054_typed_props_in_class.ahk",
+  "claim": "An ordinary class can declare typed properties, which gives instances a data block while they still accept own properties.",
+  "category": "struct",
+  "source": "posts/alpha36-data-views.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "579a02c3b26bfa46b1ecb2d32462887ab811316d3a3093a4cffb8946d0806d0c",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\054_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: r : UInt8",
+   "failing_line": "r : UInt8"
+  },
+  "verified_at": "2026-12-09 10:07:18"
+ },
+ {
+  "id": "055",
+  "file": "055_objcreatewithdataptr_view.ahk",
+  "claim": "ObjCreateWithDataPtr makes an instance of a typed class whose fields read existing memory.",
+  "category": "builtin",
+  "source": "posts/alpha36-data-views.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "415a32472a5c992673d7b1f80ebe009e1bd064d8d59dbaa40c1dcfeb3837c009",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\055_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: r : UInt8",
+   "failing_line": "r : UInt8"
+  },
+  "verified_at": "2026-12-09 10:07:19"
+ },
+ {
+  "id": "056",
+  "file": "056_view_skips_init_and_new.ahk",
+  "claim": "ObjCreateWithDataPtr runs neither __Init nor __New for the instance it creates.",
+  "category": "builtin",
+  "source": "posts/alpha36-data-views.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "3890ffea44c4a9c0d880723895d4763ec74c48d9f3766b00af7f3a4fd49cf854",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\056_v20.ahk (12) : ==> Not a valid method, class or property definition. Specifically: n : Int32",
+   "failing_line": "n : Int32"
+  },
+  "verified_at": "2026-12-09 10:07:19"
+ },
+ {
+  "id": "057",
+  "file": "057_numput_numget_classes.ahk",
+  "claim": "NumPut and NumGet accept numeric classes in place of type strings.",
+  "category": "builtin",
+  "source": "posts/alpha34-unions-enumerable-numput.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "49ec0ba085007a14ca5240eb06508a02a2f7859c82e0ef4e4ee4b19e86b54341",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\057_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32 <path>",
+   "failing_line": "NumPut(Int32, -7, Float32, 2.5, UInt32, 0xFFFFFFFF, b)"
+  },
+  "verified_at": "2026-12-09 10:07:19"
+ },
+ {
+  "id": "058",
+  "file": "058_enumerable_false.ahk",
+  "claim": "A property defined with Enumerable false is skipped by the Props method but still listed by OwnProps.",
+  "category": "builtin",
+  "source": "posts/alpha34-unions-enumerable-numput.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ab546b8b763ee6a5c77789925a4ebd60a6237876fca789ef1035a2bd351a864d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME MethodError: This value of type \"Object\" has no method named \"Props\". @line 12",
+   "failing_line": "for n in o.Props()"
+  },
+  "verified_at": "2026-12-09 10:07:20"
+ },
+ {
+  "id": "060",
+  "file": "060_props_function.ahk",
+  "claim": "The Props function enumerates an object's properties as name and value pairs.",
+  "category": "builtin",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "5a5c778b4a74feb5789f174530329d9a81adc7a6353369192d880ec8ae8beb38",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\060_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Props",
+   "failing_line": "for n, v in Props({a: 1, b: 2})"
+  },
+  "verified_at": "2026-12-09 10:07:20"
+ },
+ {
+  "id": "061",
+  "file": "061_structpack_directive.ahk",
+  "claim": "The #StructPack directive sets the packing for the struct definitions that follow it.",
+  "category": "struct",
+  "source": "advent/alpha/day1.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ccac438c94ea617aff043986e666415354ad081847f8ba0039179a12f49731d0",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\061_v20.ahk (13) : ==> This line does not contain a recognized action. Specifically: #StructPack 1",
+   "failing_line": "#StructPack 1"
+  },
+  "verified_at": "2026-12-09 10:07:20"
+ },
+ {
+  "id": "062",
+  "file": "062_runtime_struct_class.ahk",
+  "claim": "Class(name, Struct) creates a struct class at run time, and DefineProp adds typed fields to it.",
+  "category": "struct",
+  "source": "advent/alpha/day5.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c7d271e2c5612a2efb001200cdea25a66866050cce0404be203f937b991f24c1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\062_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Struct <path>",
+   "failing_line": "T := Class(\"Dyn\", Struct)"
+  },
+  "verified_at": "2026-12-09 10:07:21"
+ },
+ {
+  "id": "063",
+  "file": "063_defineprop_offset_overlay.ahk",
+  "claim": "DefineProp with Type and Offset overlays a typed field on existing struct bytes.",
+  "category": "struct",
+  "source": "posts/alpha24-callbacks-unions.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "1c6e699c74483294a6ad2ed75d1f5f5bc235cfc0acc9e16c3105adc65a9ccf1f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\063_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct F64 {"
+  },
+  "verified_at": "2026-12-09 10:07:21"
+ },
+ {
+  "id": "064",
+  "file": "064_pack_value_validated.ahk",
+  "claim": "DefineProp rejects a Pack value other than 0, 1, 2, 4 or 8 with ValueError.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "9f65f03da423f788a8eabea41e8390a4be0eb353eb9e3b62a6ba9aee96b85bfa",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\064_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct S {"
+  },
+  "verified_at": "2026-12-09 10:07:21"
+ },
+ {
+  "id": "065",
+  "file": "065_array_field_in_struct.ahk",
+  "claim": "A struct field can be a fixed-size typed array stored inline.",
+  "category": "struct",
+  "source": "examples/alpha30/03_typed_structs.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c841845f6120b9e1a5291c0d53769e8e8dc8f620a416fb5cb89becbc401d0e9d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\065_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Rec {"
+  },
+  "verified_at": "2026-12-09 10:07:21"
+ },
+ {
+  "id": "066",
+  "file": "066_module_import_object.ahk",
+  "claim": "#Module defines a named module in the same file, and #Import binds it as a Module object whose functions are called through it.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "563394c8d399c71d3b8130ba5e5b7870040723aca2be59ca3d9dd35616751def",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\066_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:22"
+ },
+ {
+  "id": "067",
+  "file": "067_module_variable_through_object.ahk",
+  "claim": "A module's global variable can be read and assigned through the module object, and module functions see the new value.",
+  "category": "module",
+  "source": "examples/alpha33/02_module_ref.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "72a868f9012cceffdc77f13da0980970617320c351889cc1defc2d5c4008247a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\067_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:07:22"
+ },
+ {
+  "id": "068",
+  "file": "068_class_in_module.ahk",
+  "claim": "A class defined in a module is constructed through the module object and works with the is operator.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6db7c19e867e5caae2fb307bcf9e7aa30e0d69dc72fd97035ca3273e364afc94",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\068_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:22"
+ },
+ {
+  "id": "069",
+  "file": "069_wildcard_import.ahk",
+  "claim": "#Import Module {*} brings the module's functions and variables into scope without the export keyword.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "94c47377bab68c2db59c4fa7cd6a7098cdc04c965e527bd974093252e8cafee8",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\069_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:22"
+ },
+ {
+  "id": "070",
+  "file": "070_underscore_skipped_by_wildcard.ahk",
+  "claim": "A wildcard import skips names that begin with an underscore, which stay reachable through the module object.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "5e1a6c5173679510d0c67ec305507e0ecbe8a7d6064857d7ac1538df909b0978",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\070_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:23"
+ },
+ {
+  "id": "071",
+  "file": "071_import_alias.ahk",
+  "claim": "#Import Module {Name as Alias} binds an imported name under a different local name.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6c055ddc64b5461107d2c1b198a87592033545f104205cd2e9ed608b060ca7cd",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\071_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:23"
+ },
+ {
+  "id": "072",
+  "file": "072_import_export_reexport.ahk",
+  "claim": "#Import Export re-exports another module's names so importers of the facade can use them.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e0052c9898bec4c93b16b2d3ec42b55b819df338dbfdfc083736bcfb8d4ab501",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\072_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Core",
+   "failing_line": "#Module Core"
+  },
+  "verified_at": "2026-12-09 10:07:23"
+ },
+ {
+  "id": "073",
+  "file": "073_plain_imports_stay_private.ahk",
+  "claim": "Names a module imports without Export are not passed on to modules that wildcard-import it.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "cf3eb4121931741b217e73e069aa87d8e8407ead4895b27abcb626eb0b9d960a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\073_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Core",
+   "failing_line": "#Module Core"
+  },
+  "verified_at": "2026-12-09 10:07:24"
+ },
+ {
+  "id": "074",
+  "file": "074_import_inside_function.ahk",
+  "claim": "#Import inside a function body scopes the imported names to that function.",
+  "category": "module",
+  "source": "posts/alpha33-module-imports-refs.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "d97242b0f68172d1cc88f930095481065cb891657a51220cd2fc79007e8d07e6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\074_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module A",
+   "failing_line": "#Module A"
+  },
+  "verified_at": "2026-12-09 10:07:24"
+ },
+ {
+  "id": "075",
+  "file": "075_module_var_reference.ahk",
+  "claim": "&Module.Var produces a reference to a module variable that ByRef parameters and dereferences can write through.",
+  "category": "module",
+  "source": "posts/alpha33-module-imports-refs.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e9d9dc385a32a099513a673757deca6bd655ba4450f7cac9a979356f456b9247",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\075_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:07:24"
+ },
+ {
+  "id": "076",
+  "file": "076_module_ahk_prelude.ahk",
+  "claim": "Functions defined under #Module AHK are visible in every module without an import.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "4172de9d55be05a1ceed1fb83be78f1492defd9cd66541447af375f25450f448",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\076_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module AHK",
+   "failing_line": "#Module AHK"
+  },
+  "verified_at": "2026-12-09 10:07:25"
+ },
+ {
+  "id": "077",
+  "file": "077_module_global_isolation.ahk",
+  "claim": "A module's functions do not see the main script's globals, and the main script does not see the module's globals.",
+  "category": "module",
+  "source": "posts/alpha31-modules-export-everything.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "64789ddea0d85261c9987f3519cd61bb1d6c7ddae97f478b9fd75f595eacfe50",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\077_v20.ahk (10) : ==> This line does not contain a recognized action. Specifically: #Module Iso",
+   "failing_line": "#Module Iso"
+  },
+  "verified_at": "2026-12-09 10:07:25"
+ },
+ {
+  "id": "078",
+  "file": "078_imported_variable_write_through.ahk",
+  "claim": "Assigning to a variable imported by name writes to the module's own variable.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for assignments to imported names (Proxy, Theme, PI, Version, Count) in posts, examples, advent found only definitions inside the owning module",
+  "sha256": "7e58817cbfdc56e27ea6df1591e62e4ff4eb390c158c2bd2f512227098f2c903",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\078_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:07:25"
+ },
+ {
+  "id": "079",
+  "file": "079_module_object_sealed.ahk",
+  "claim": "Assigning an undefined name through a module object throws PropertyError instead of creating a variable.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Module.{0,60}PropertyError\" both orders in posts, wiki, examples, advent found no match",
+  "sha256": "06f05b01bfeec1cf768836f84e66375d0519edf56bae8766e154f751a5e35b07",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\079_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:07:25"
+ },
+ {
+  "id": "080",
+  "file": "080_module_object_opaque.ahk",
+  "claim": "A Module object is not an Object, Props enumerates nothing from it and HasProp is false, yet dynamic member access by name works.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Props\\((Stats|Geo|Mod|M|St)\\)\" and \"HasProp\\(\" in posts, wiki, examples, advent found no match",
+  "sha256": "e3ed8939f02cefc6f4f786bf374281d02fd2dcde599a0e3070aac4504d76bd5c",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\080_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:07:26"
+ },
+ {
+  "id": "081",
+  "file": "081_module_reopen.ahk",
+  "claim": "A second #Module section with the same name reopens the module and adds to it.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.20.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f63f4374eefa9e720fca32a6055381ee321a701101bc7a2d0cea6ae3578f46cb",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\081_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module M",
+   "failing_line": "#Module M"
+  },
+  "verified_at": "2026-12-09 10:07:26"
+ },
+ {
+  "id": "082",
+  "file": "082_same_name_in_two_modules.ahk",
+  "claim": "Two modules can define functions with the same name without a conflict.",
+  "category": "module",
+  "source": "advent/alpha/day4.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "4ab98827a859d2d5b421faceb28ce254cb315a73ff097a8ad0c3645c295dd713",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\082_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module M1",
+   "failing_line": "#Module M1"
+  },
+  "verified_at": "2026-12-09 10:07:26"
+ },
+ {
+  "id": "083",
+  "file": "083_function_import_precedence.ahk",
+  "claim": "A function's own wildcard import takes precedence over a global wildcard import of the same name.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ffa2752968b0a45eb1eaa0a21a22affe3e2328c10a5d8e59999acfd6212126f8",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\083_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module G",
+   "failing_line": "#Module G"
+  },
+  "verified_at": "2026-12-09 10:07:27"
+ },
+ {
+  "id": "084",
+  "file": "084_not_regexmatch_operator.ahk",
+  "claim": "The !~= operator is true when the left string does not match the regular expression on the right.",
+  "category": "syntax",
+  "source": "posts/alpha22-structs.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "26254f66b246110eb28671f291cfe05c0a0bb302d2ae48d6d43c74f9d48a58b2",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\084_v20.ahk (9) : ==> Unexpected operator following literal string. Specifically: !~= \"^\\d+$\") = 1 && (\"123\" !~= \"^[0-9]+$\") = 0)",
+   "failing_line": "Chk((\"abc\" !~= \"^\\d+$\") = 1 && (\"123\" !~= \"^[0-9]+$\") = 0)"
+  },
+  "verified_at": "2026-12-09 10:07:27"
+ },
+ {
+  "id": "085",
+  "file": "085_type_of_unset.ahk",
+  "claim": "Type returns \"unset\" for an omitted optional parameter passed with the maybe operator.",
+  "category": "builtin",
+  "source": "posts/alpha22-structs.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ff07b9c0ae6fec2ad2ac153546a546bff2bcedea6ac43e8830621469b165567f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME Error: Missing a required parameter. @line 9",
+   "failing_line": "F(a?) => Type(a?)"
+  },
+  "verified_at": "2026-12-09 10:07:27"
+ },
+ {
+  "id": "087",
+  "file": "087_tailcall_propagates_unset.ahk",
+  "claim": "A fat-arrow function that tail-calls a function returning no value also returns no value.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "71b439998b9178eb09210d9fa9e798e1e33baaf97e78d07ae50f008529472311",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:28"
+ },
+ {
+  "id": "089",
+  "file": "089_ptr_class_inheritance.ahk",
+  "claim": "Each struct class has an automatic Ptr class, and a derived struct's Ptr class inherits from its base struct's Ptr class.",
+  "category": "struct",
+  "source": "wiki/ahk2-wiki.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "25fdc16c68e986ee0ad7c2bf727585ab1c35ee314743f91c2d1bd21b27461164",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\089_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct A {"
+  },
+  "verified_at": "2026-12-09 10:07:28"
+ },
+ {
+  "id": "090",
+  "file": "090_virtual_reference_to_property.ahk",
+  "claim": "The & operator accepts a property access and yields a reference that writes back to the property.",
+  "category": "syntax",
+  "source": "advent/expert/intro.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f170963fd98e4f0d591a8b32e3c6b67991877a1bb1b8ee6748603b3985103303",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\090_v20.ahk (11) : ==> \"&\" requires a variable.",
+   "failing_line": "Add4(&o.x)"
+  },
+  "verified_at": "2026-12-09 10:07:28"
+ },
+ {
+  "id": "091",
+  "file": "091_coalesce_assign_variable.ahk",
+  "claim": "The ??= operator assigns to a variable only when it has no value.",
+  "category": "syntax",
+  "source": "advent/alpha/day3.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6f629b503be86ca0ebec4e38938bbd324db7b454dc3bae304581cc213f324213",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\091_v20.ahk (9) : ==> Missing operand. Specifically: ??= 1",
+   "failing_line": "x ??= 1"
+  },
+  "verified_at": "2026-12-09 10:07:28"
+ },
+ {
+  "id": "092",
+  "file": "092_function_definition_expression.ahk",
+  "claim": "An anonymous function with a block body can be written as an expression and assigned to a variable.",
+  "category": "syntax",
+  "source": "posts/alpha-tricks.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "37381e7753fa03bf6ac3f18bf451bf2db0e6f473e8129d6513e83e12297ea6d7",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\092_v20.ahk (11) : ==> Return's parameter should be blank except inside a function.",
+   "failing_line": "return total"
+  },
+  "verified_at": "2026-12-09 10:07:29"
+ },
+ {
+  "id": "093",
+  "file": "093_named_function_expression.ahk",
+  "claim": "A named function definition used as an expression both yields the function and defines the name.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \":= \\w+\\(.*\\) \\{\" in posts/alpha*, wiki, examples, advent found no named function definition used as a value",
+  "sha256": "6d7af96a43028ad5a0a846e7eb5413670ea2f7ca3a9ed0c95de8bd9867987662",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\093_v20.ahk (10) : ==> Return's parameter should be blank except inside a function.",
+   "failing_line": "return a * b"
+  },
+  "verified_at": "2026-12-09 10:07:29"
+ },
+ {
+  "id": "094",
+  "file": "094_function_expression_argument.ahk",
+  "claim": "A block-bodied anonymous function can be passed directly as a call argument.",
+  "category": "syntax",
+  "source": "posts/alpha-tricks.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c66e77fcbf468c9f88533d6fba0b30fb40f21265c50190191313c7f176d3e426",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\094_v20.ahk (15) : ==> Unexpected \"{\"",
+   "failing_line": "Chk(Each([1, 2, 3], (v) {"
+  },
+  "verified_at": "2026-12-09 10:07:29"
+ },
+ {
+  "id": "095",
+  "file": "095_function_expression_under_if.ahk",
+  "claim": "A function definition expression is allowed in the single-statement body of an if.",
+  "category": "syntax",
+  "source": "fork docs/alpha/v2.1-alpha.39.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "faf91c200aa87d88a0fda578335157cdfa2414dc85b672a88da54b74dd3390dd",
+  "min_alpha": 39,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\095_v20.ahk (11) : ==> Return's parameter should be blank except inside a function.",
+   "failing_line": "return x * 2"
+  },
+  "verified_at": "2026-12-09 10:07:30"
+ },
+ {
+  "id": "096",
+  "file": "096_struct_custom_enum.ahk",
+  "claim": "A struct can define __Enum, which makes its instances usable in a for loop.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"__Enum\" in posts/alpha*, wiki, examples/alpha*, advent found no struct defining it",
+  "sha256": "5fede5c962a82431edbd0fbbd58f3b774bfcf53c1d5f5c717957085908362b5c",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\096_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct V3 {"
+  },
+  "verified_at": "2026-12-09 10:07:30"
+ },
+ {
+  "id": "097",
+  "file": "097_struct_custom_item.ahk",
+  "claim": "A struct can define __Item so that indexing an instance reads and writes its own memory.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"__Item\" in posts/alpha*, wiki, examples/alpha*, advent matched only an error message about a method, no struct defining it",
+  "sha256": "0784490cfb5adcbd7d921ee5e66d4b51240f78f272ef02cc3d41b00f504b2924",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\097_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct V3 {"
+  },
+  "verified_at": "2026-12-09 10:07:30"
+ },
+ {
+  "id": "098",
+  "file": "098_struct_delete.ahk",
+  "claim": "A struct's __Delete runs when its last reference is released.",
+  "category": "struct",
+  "source": "examples/alpha27/02_struct_lifecycle.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "962832c4ffc519606c5a7526278203b34f41f35cd634e7005276806eaee4d994",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\098_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct R {"
+  },
+  "verified_at": "2026-12-09 10:07:31"
+ },
+ {
+  "id": "099",
+  "file": "099_struct_equality_is_identity.ahk",
+  "claim": "Comparing two struct instances with = tests identity, so instances with equal contents compare unequal.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for struct instances compared with = in posts/alpha*, wiki, examples/alpha*, advent found none",
+  "sha256": "f96b7063f0be8605e528136c93330d38e35a833e49aa7cf478574031b94a3014",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\099_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:31"
+ },
+ {
+  "id": "100",
+  "file": "100_struct_no_string_conversion.ahk",
+  "claim": "A struct instance has no ToString, so String() throws MethodError and concatenation throws TypeError.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"ToString\" in posts/alpha*, wiki, examples/alpha*, advent matched only an ordinary class example",
+  "sha256": "a9e0f978b4a09f5be8b7e64f87109c6ec25a128c8c911730ea6d6d8e7a00234f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\100_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:31"
+ },
+ {
+  "id": "101",
+  "file": "101_struct_as_map_key.ahk",
+  "claim": "A struct instance works as a Map key and is matched by identity, not by contents.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a struct instance used as a Map key in posts/alpha*, wiki, examples/alpha*, advent found none",
+  "sha256": "e9fc4de76e60bc89890602460e59c4bc0bad5b2345eda6a03e3068adc1bc6248",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\101_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:32"
+ },
+ {
+  "id": "102",
+  "file": "102_typed_array_bounds.ahk",
+  "claim": "A typed array throws IndexError for index 0 and for indexes beyond its length in either direction.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"IndexError\" near typed arrays in posts/alpha*, wiki, examples/alpha*, advent found only ordinary Array cases",
+  "sha256": "a5488a9af7a744bceff3455dbbd07e551f8ceb366908ce1f46a779b1561e80a5",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\102_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "a := Int32[3]()"
+  },
+  "verified_at": "2026-12-09 10:07:32"
+ },
+ {
+  "id": "103",
+  "file": "103_typed_array_length_readonly.ahk",
+  "claim": "A typed array's Length cannot be assigned and throws \"Property is read-only.\"",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Length :=\" in posts/alpha*, wiki, examples/alpha*, advent matched only dwLength field assignments, no typed array case",
+  "sha256": "fc49a1dc1ad41933e14202fa99b3f2ec33ea2ba716b9d2c21c082246c9e18aa1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\103_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "a := Int32[3]()"
+  },
+  "verified_at": "2026-12-09 10:07:33"
+ },
+ {
+  "id": "104",
+  "file": "104_two_dimensional_typed_array.ahk",
+  "claim": "Indexing a typed array class again creates a two-dimensional array class whose outer length is the last count.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\]\\[\\d+\\]\\(\" in posts/alpha*, wiki, examples/alpha*, advent found no match",
+  "sha256": "721c8a0ccb7b8879aacb14d54c80d48d152b114042fa27c3950dc98b1785f7cf",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\104_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "g := Int32[2][3]()"
+  },
+  "verified_at": "2026-12-09 10:07:33"
+ },
+ {
+  "id": "105",
+  "file": "105_zero_length_array_invalid.ahk",
+  "claim": "A typed array class cannot have zero elements, and asking for one throws ValueError.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\[0\\]\\(\" in posts/alpha*, wiki, examples/alpha*, advent found no match",
+  "sha256": "1da9731e9e828c0df96f77827291c8bf8401530ee7d26f0c62902dd00362c3e4",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "tmp\\105_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "try z := Int32[0]"
+  },
+  "verified_at": "2026-12-09 10:07:33"
+ },
+ {
+  "id": "106",
+  "file": "106_array_class_cached.ahk",
+  "claim": "Asking for the same typed array class twice returns the same class object, whose prototype derives from Struct.Array.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Struct.Array\" in posts/alpha*, wiki, examples/alpha*, advent found no match",
+  "sha256": "b19b704a22d6b9f95e1878d45cc94edcc56d21c278c9c75cd6a9f823813a7307",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\106_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "Chk(Int32[4] = Int32[4] && Int32[4] != Int32[5] && Int32[4].Prototype.Base.__Class = \"Struct.Array\")"
+  },
+  "verified_at": "2026-12-09 10:07:34"
+ },
+ {
+  "id": "107",
+  "file": "107_float32_precision.ahk",
+  "claim": "A Float32 element keeps only single precision, so 0.1 reads back as 0.10000000149011612.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"0\\.1000000\" in posts, wiki, examples, advent found no match",
+  "sha256": "8ffe057f718eba0b2b473e5452c128c6176fa69f9fc99bdbf8f3f4f4a17df5b4",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\107_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Float32",
+   "failing_line": "f := Float32[1]()"
+  },
+  "verified_at": "2026-12-09 10:07:34"
+ },
+ {
+  "id": "108",
+  "file": "108_uint32_reads_unsigned.ahk",
+  "claim": "A UInt32 element assigned -1 reads back as 4294967295, while Int32 assigned 2147483648 reads back negative.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"4294967295\" in posts/alpha*, wiki, examples/alpha*, advent matched only NumGet examples, not typed elements",
+  "sha256": "46e1778d62106509abbcb21b8bca9e4c50d55c4a938a3979c363c763d7bd0f38",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\108_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: UInt32 <path>",
+   "failing_line": "u := UInt32[1](), i := Int32[1]()"
+  },
+  "verified_at": "2026-12-09 10:07:34"
+ },
+ {
+  "id": "109",
+  "file": "109_typed_field_string_conversion.ahk",
+  "claim": "A typed integer field accepts a numeric string and converts it, but throws TypeError for a non-numeric string.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Expected a Number\" in posts/alpha*, wiki, examples, advent matched only DllCall and callback cases",
+  "sha256": "290abfcf4306c770126bd7107c367ea9618176b05716dd72e53623bf8d3577f9",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\109_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:35"
+ },
+ {
+  "id": "110",
+  "file": "110_float_to_int_field_truncates.ahk",
+  "claim": "Assigning a Float to a typed integer field truncates toward zero.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"truncat\" in posts/alpha*, wiki, examples/alpha*, advent found no match",
+  "sha256": "8861a9fcfc75360a11c67f8d6aecfe18d3d03c8b067b7e7ba045ad9c3b8a2dc4",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\110_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:35"
+ },
+ {
+  "id": "111",
+  "file": "111_unset_to_typed_field.ahk",
+  "claim": "Assigning unset to a typed field throws TypeError instead of clearing it.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"got an unset\" in posts/alpha*, wiki, examples, advent matched only a callback return case",
+  "sha256": "6778c03cd48e87eedc027de15d6591d67f28dfbaa31005449b0e754c38c7f40b",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\111_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:35"
+ },
+ {
+  "id": "112",
+  "file": "112_float_field_returns_float.ahk",
+  "claim": "A Float32 or Float64 field returns a Float even when an Integer was stored.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for integer values stored in Float fields in posts/alpha*, wiki, examples/alpha*, advent found no type check on the result",
+  "sha256": "aa83f0a2e50e16dcbbd92e6f19f797cda347bbf337568ca9e9c9ffddb4200bdf",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\112_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct FF {"
+  },
+  "verified_at": "2026-12-09 10:07:36"
+ },
+ {
+  "id": "113",
+  "file": "113_struct_field_initializer.ahk",
+  "claim": "A typed struct field can carry a default initializer.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \": (U?Int\\d+|Float\\d+) :=\" in posts, wiki, examples, advent found no match",
+  "sha256": "9daa94f1954d0a200e23b2faa38efcee5dad540141c5b048df06c243759f8d0f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\113_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct DF {"
+  },
+  "verified_at": "2026-12-09 10:07:36"
+ },
+ {
+  "id": "115",
+  "file": "115_struct_method_override_super.ahk",
+  "claim": "A derived struct can override a base struct's method and call the original through super.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"super\\.\" in posts/alpha*, wiki, examples/alpha*, advent matched only super.__New in a struct constructor",
+  "sha256": "62b7549b76bbffa6b73c892b5df11d79d141c662702a28694d53fd1b62f9e9d3",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\115_v20.ahk (13) : ==> This function declaration conflicts with an existing Func. Specifically: Name",
+   "failing_line": "struct Der1 extends Base1 {"
+  },
+  "verified_at": "2026-12-09 10:07:36"
+ },
+ {
+  "id": "116",
+  "file": "116_setter_guards_typed_field.ahk",
+  "claim": "A struct property with a setter can validate values before storing them in a typed backing field.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"set =>\" in posts/alpha*, wiki, examples/alpha*, advent matched only ordinary classes, no setter on a struct",
+  "sha256": "6976b202de2609dbcf2276a22dbd408fde1ac5dc67de66caf38ce2e5712e75ac",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\116_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Pct {"
+  },
+  "verified_at": "2026-12-09 10:07:37"
+ },
+ {
+  "id": "117",
+  "file": "117_class_typed_initializer.ahk",
+  "claim": "A typed property in an ordinary class can carry an initializer next to untyped instance variables.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \": (U?Int\\d+|Float\\d+) :=\" in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "57e23bd7b7bc48862078575356af09a4eef2cb52d86110b4c4b261ea58b33aa7",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\117_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: n : Int32 := 7",
+   "failing_line": "n : Int32 := 7"
+  },
+  "verified_at": "2026-12-09 10:07:37"
+ },
+ {
+  "id": "118",
+  "file": "118_int32_ptr_out_param.ahk",
+  "claim": "A boxed Int32 passed with the Int32.Ptr parameter type receives a DllCall output value in __Value.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "12d025e7722df9f2032d3ad386ed224b390f35ba9acfff1eaeba12af6dd7172e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\118_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "n := Int32()"
+  },
+  "verified_at": "2026-12-09 10:07:37"
+ },
+ {
+  "id": "119",
+  "file": "119_dllcall_returns_struct.ahk",
+  "claim": "DllCall returns a struct instance when a struct class is given as the return type.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"msvcrt.div|, DIVT\\)\" and DllCall calls ending in a struct class in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "602c53e6efd97bb48f3930fc2cb21913fafda30f03b209be36e1963894c79862",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\119_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct DIVT {"
+  },
+  "verified_at": "2026-12-09 10:07:38"
+ },
+ {
+  "id": "120",
+  "file": "120_dllcall_numeric_class_return.ahk",
+  "claim": "DllCall accepts a numeric class as the return type and returns a plain Integer.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"DllCall\\(.*, *(Int32|Int64)\\)\" in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "9eed6eec111b23f9a529c01f362fe4b12f3de3daa5d43d7dcd0198031dceb59a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\120_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "v := DllCall(\"msvcrt\\abs\", \"Int\", -5, Int32)"
+  },
+  "verified_at": "2026-12-09 10:07:38"
+ },
+ {
+  "id": "121",
+  "file": "121_struct_at_on_struct.ahk",
+  "claim": "Struct.At on the Struct base class returns a zero-size anchor view at the given address.",
+  "category": "struct",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "27d241ffc8b34b5e8a9282693496f17dd22fee0fb7b31666b3c260d3e942527b",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\121_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Struct",
+   "failing_line": "s := Struct.At(b.Ptr)"
+  },
+  "verified_at": "2026-12-09 10:07:38"
+ },
+ {
+  "id": "122",
+  "file": "122_nested_view_keeps_parent.ahk",
+  "claim": "A nested struct field returned from a function stays valid after the parent variable is gone.",
+  "category": "struct",
+  "source": "posts/alpha27-one-allocation.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "8425b91d3a1972d90f3359c5968e5c54282d7e1b87c2971e6205f40099f3b90e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\122_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:39"
+ },
+ {
+  "id": "125",
+  "file": "125_typed_callback_return.ahk",
+  "claim": "A typed CallbackCreate signature whose last entry is a numeric class returns that value to the native caller.",
+  "category": "builtin",
+  "source": "posts/alpha24-callbacks-unions.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "54129562a5590b014986234ef948dd912e85c3d72127bbb9428d968f6db73c4e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\125_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "cb := CallbackCreate(Add3, , [Int32, Int32, Int32])"
+  },
+  "verified_at": "2026-12-09 10:07:39"
+ },
+ {
+  "id": "126",
+  "file": "126_qsort_typed_array.ahk",
+  "claim": "A typed array can be sorted in place by msvcrt qsort using a cdecl callback with a typed signature.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"qsort\" in posts, wiki, examples, advent found no match",
+  "sha256": "71ba29fff01087a044cc45c63d26d705cd070da8ddec6055bb8946a254cd7cce",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\126_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32 <path>",
+   "failing_line": "a := Int32[5]()"
+  },
+  "verified_at": "2026-12-09 10:07:39"
+ },
+ {
+  "id": "127",
+  "file": "127_struct_copy_by_memmove.ahk",
+  "claim": "Passing two struct instances as Ptr arguments to RtlMoveMemory copies one into the other, giving an independent copy.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"RtlMoveMemory|memcpy\" in posts, wiki, examples, advent found no match",
+  "sha256": "485b5c88586abd8cb3542961c1d93e9c06a27090622b704866df36d03dd32a94",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\127_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:40"
+ },
+ {
+  "id": "128",
+  "file": "128_array_view_over_string.ahk",
+  "claim": "A typed array view made with At over StrPtr reads a string's UTF-16 code units in place.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"StrPtr\" in posts, wiki, examples, advent found no match",
+  "sha256": "368dda5fd779b70e4a41d04793ff1a0c18f7c0572188a0ddda838f050faa7832",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\128_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: UInt16",
+   "failing_line": "v := UInt16[3].At(StrPtr(s))"
+  },
+  "verified_at": "2026-12-09 10:07:40"
+ },
+ {
+  "id": "129",
+  "file": "129_numeric_view_value.ahk",
+  "claim": "A numeric class view made with At reads and writes the underlying memory through __Value.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e87c0b9d253b1ec3182d4fa955b74393ca4daa28f2d78f2a2881031472772fda",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 11 tmp\\129_v20.ahk (11) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Float64",
+   "failing_line": "d := Float64.At(b)"
+  },
+  "verified_at": "2026-12-09 10:07:40"
+ },
+ {
+  "id": "130",
+  "file": "130_numeric_class_ctor_value.ahk",
+  "claim": "A numeric class constructor accepts an initial value.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Int32\\([0-9]\" in posts, wiki, examples, advent found no match",
+  "sha256": "998b84b8f980f57f65e09b8de7e6310511ebe5763e4b12a9d8fd09ee53b38acf",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\130_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32 <path>",
+   "failing_line": "Chk(Int32(5).__Value = 5 && Float64(1.5).__Value = 1.5 && Int32().__Value = 0)"
+  },
+  "verified_at": "2026-12-09 10:07:41"
+ },
+ {
+  "id": "131",
+  "file": "131_typed_array_ctor_no_values.ahk",
+  "claim": "A typed array class constructor does not accept element values and throws \"Invalid number of parameters.\"",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\]\\([0-9]\" in posts/alpha*, wiki, examples, advent found no typed array constructed with values",
+  "sha256": "690bd01fee5b12af285d5a6fa5b49e1805e37314548923573c36524c9850b172",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "tmp\\131_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "try a := Int32[3](1, 2, 3)"
+  },
+  "verified_at": "2026-12-09 10:07:41"
+ },
+ {
+  "id": "132",
+  "file": "132_nested_struct_ctor_limits.ahk",
+  "claim": "A struct with nested struct fields cannot be built from struct arguments or from flattened values.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for constructors of structs with nested struct fields in posts/alpha*, wiki, examples, advent found only field-by-field assignment",
+  "sha256": "e49ac6939b188875fe5b3562d1ecd25663f99b1d1475e3fcd021290e8f664117",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\132_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:41"
+ },
+ {
+  "id": "133",
+  "file": "133_empty_struct.ahk",
+  "claim": "An instance of a struct with no fields has Size 0 and a Ptr of 0.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for fieldless struct instances in posts/alpha*, wiki, examples, advent found only At views, never a constructed instance's Ptr",
+  "sha256": "6f18e9f2d99d54da34af66f9e620f74c6f0dcc00e478de731f17d9d60d7ed6bd",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\133_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct E0 {"
+  },
+  "verified_at": "2026-12-09 10:07:41"
+ },
+ {
+  "id": "134",
+  "file": "134_struct_class_has_no_size.ahk",
+  "claim": "A struct class has no static Size property, so the size must come from an instance or ObjGetDataSize.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep 'no property named \"Size\"' in posts, wiki, examples, advent found no match",
+  "sha256": "40f837fd1d81fe084685f49ce1cb0d1decf2689ee66f62ea0762c21a263a6ee5",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\134_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:42"
+ },
+ {
+  "id": "136",
+  "file": "136_natural_alignment.ahk",
+  "claim": "Struct fields are aligned to their own size and the struct is padded to its largest alignment.",
+  "category": "struct",
+  "source": "advent/alpha/intro.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "48469676a8ab6755c046a72f474baaaf6dfe7011f43bd87cfd5dff9ed761c880",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\136_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct AL {"
+  },
+  "verified_at": "2026-12-09 10:07:42"
+ },
+ {
+  "id": "137",
+  "file": "137_null_pointer_field_unset.ahk",
+  "claim": "A pointer-typed struct field that holds null reads as no value.",
+  "category": "unset",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for IsSet on a .Ptr-typed field in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "311cbf4c8549d06eefab2e5f1d499a902ba35efb959eed6be6668f9ddcc53795",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\137_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:42"
+ },
+ {
+  "id": "138",
+  "file": "138_linked_list.ahk",
+  "claim": "A struct can hold a pointer to its own type, which allows walking a linked list through typed fields.",
+  "category": "struct",
+  "source": "advent/alpha/day2.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "d4d7f9412b60da5e1d8c0c2abdbab5da14c9b05bda635dd0d29c46f9b85ac3ae",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\138_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Node {"
+  },
+  "verified_at": "2026-12-09 10:07:43"
+ },
+ {
+  "id": "139",
+  "file": "139_if_on_unset_call.ahk",
+  "claim": "Using a call that returns no value as an if condition throws UnsetError in v2.1 mode.",
+  "category": "changed-behavior",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "5e29e90f6dbba1c9bbcf21af134942491e0ca1dae41f4b9f38ed2cfc4432daca",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:43"
+ },
+ {
+  "id": "141",
+  "file": "141_unset_call_to_optional_param.ahk",
+  "claim": "Passing a call that returns no value to an optional parameter throws UnsetError instead of leaving the parameter omitted.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a no-value call passed as an argument in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "b2cf25e30f40217b60cde3231beff7c9e6a06997a5d60a9be68c7ac812bd046d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:43"
+ },
+ {
+  "id": "142",
+  "file": "142_unset_call_into_map_item.ahk",
+  "claim": "Storing a no-value call result in a Map item throws UnsetError and leaves the existing value in place.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a no-value call assigned to an item in posts/alpha*, wiki, examples, advent found only literal unset assignments",
+  "sha256": "202b7afd1d70afbb04bad8458401cf36a65e66025c7217adda99f81eb8fd9e47",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:44"
+ },
+ {
+  "id": "147",
+  "file": "147_value_object_as_byref.ahk",
+  "claim": "An object with a __Value property can be passed where a ByRef parameter is expected, and assignments go through __Value.",
+  "category": "syntax",
+  "source": "examples/alpha31/05_struct_and_property_fixes.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ea42c7cc656e85ef26cb956315504002248c64a12b418b4c21bbfb0fa18c25b8",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME TypeError: Parameter #1 of Inc requires a variable reference, but received a Cell. @line 18",
+   "failing_line": "Inc(c1)"
+  },
+  "verified_at": "2026-12-09 10:07:44"
+ },
+ {
+  "id": "148",
+  "file": "148_deref_value_object.ahk",
+  "claim": "Dereferencing an object that has a __Value property with percent signs reads and writes through that property.",
+  "category": "syntax",
+  "source": "examples/alpha31/05_struct_and_property_fixes.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "b5d221011d5e995807d4be90e74d1690b061a0fd717f72f7d185ca3b04e2f262",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME TypeError: Expected a String or VarRef but got a Cell. @line 17",
+   "failing_line": "%c1% := 50"
+  },
+  "verified_at": "2026-12-09 10:07:44"
+ },
+ {
+  "id": "151",
+  "file": "151_maybe_on_missing_property.ahk",
+  "claim": "A trailing maybe operator on a missing property yields no value instead of throwing PropertyError.",
+  "category": "syntax",
+  "source": "posts/alpha33-module-imports-refs.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "afa119466873f35db99e434243dc50e0d816e512f299f4729ed5b68bee890bad",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\151_v20.ahk (10) : ==> Syntax error. Specifically: ?? \"dflt\") = \"dflt\" && IsSet(o.q?) = 0 && (o.a? ?? \"dflt\") = 1)",
+   "failing_line": "Chk((o.q? ?? \"dflt\") = \"dflt\" && IsSet(o.q?) = 0 && (o.a? ?? \"dflt\") = 1)"
+  },
+  "verified_at": "2026-12-09 10:07:45"
+ },
+ {
+  "id": "153",
+  "file": "153_props_inherited_not_methods.ahk",
+  "claim": "Props on a class instance lists own value properties and inherited dynamic properties but not methods.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Props\\(\\w+\\(\\)\\)\" in posts/alpha*, wiki, examples, advent matched only a guard example, none listing a class instance's names",
+  "sha256": "7e2b016eb5ce44e2751ebc1688172500bd951e0e596403c83aff9f43ea602a7c",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 15 tmp\\153_v20.ahk (15) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Props",
+   "failing_line": "for k in Props(K1())"
+  },
+  "verified_at": "2026-12-09 10:07:45"
+ },
+ {
+  "id": "155",
+  "file": "155_callback_struct_by_value.ahk",
+  "claim": "A typed callback can receive a struct by value when the struct class appears in its signature.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"CallbackCreate\\([^)]*\\[ *(PT|POINT|RECT|\\w+\\.Ptr)\" in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "67e6fb303242ed6a23d3a96e085a0f7eb36a83da089f444d34e7b705359f6201",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\155_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:45"
+ },
+ {
+  "id": "156",
+  "file": "156_callback_struct_pointer.ahk",
+  "claim": "A typed callback whose signature names StructClass.Ptr receives a struct view of the pointed-to memory.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"CallbackCreate\\([^)]*\\[ *(PT|POINT|RECT|\\w+\\.Ptr)\" in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "34c59d1f89ac48b15c3040b055128f836308a075bd75c6338426359062d55584",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\156_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:45"
+ },
+ {
+  "id": "158",
+  "file": "158_runtime_struct_subclass.ahk",
+  "claim": "Class(name, StructClass) derives a struct at run time that inherits the fields, accepts more typed fields and widens the constructor.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep 'Class\\(\"' in posts/alpha*, wiki, examples, advent found no run-time class creation call",
+  "sha256": "e4aa95b7c0576cd8b3ed64f43a59ecee2a43bd6baedf0cffdfa6b9477856c91f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\158_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:46"
+ },
+ {
+  "id": "159",
+  "file": "159_runtime_numeric_subclass.ahk",
+  "claim": "Class(name, Int32) creates a numeric subclass at run time whose instances keep the 4-byte layout.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep 'Class\\(\"' in posts/alpha*, wiki, examples, advent found no run-time class creation call",
+  "sha256": "b9eb90ae747743895b48e50ea6dfec22b13dcc6d53e76cb7a7982c776f9317e6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\159_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "Flag := Class(\"Flag\", Int32)"
+  },
+  "verified_at": "2026-12-09 10:07:46"
+ },
+ {
+  "id": "162",
+  "file": "162_objsetdataptr_repoints.ahk",
+  "claim": "ObjSetDataPtr repoints a typed-class view at different memory, while calling it on a struct instance fails.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"ObjSetDataPtr\" in posts, wiki, examples, advent found no match",
+  "sha256": "1381420c92508f1801a1c536203054c5aefd93fa585a83352cfc5c2e7429e92c",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\162_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: v : Int32",
+   "failing_line": "v : Int32"
+  },
+  "verified_at": "2026-12-09 10:07:46"
+ },
+ {
+  "id": "164",
+  "file": "164_getownpropdesc_type.ahk",
+  "claim": "GetOwnPropDesc on a typed property returns a descriptor whose Type is the numeric class.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.24.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "fff13d83def7b3b500fcc1b932d338ea3c7321f681d0a76a5490a19ff494295e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\164_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: r : UInt8",
+   "failing_line": "r : UInt8"
+  },
+  "verified_at": "2026-12-09 10:07:47"
+ },
+ {
+  "id": "165",
+  "file": "165_optional_chain_short_circuit.ahk",
+  "claim": "The ?. operator on an unset variable short-circuits the whole member chain that follows it.",
+  "category": "syntax",
+  "source": "examples/alpha30/02_maybe_call_index.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6aa4bdce0ebda31b2b4b8a8bb70b6ccf72e950a284bf915e0678e0f22af4fa30",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\165_v20.ahk (10) : ==> Syntax error. Specifically: .a.b) ?? \"deep\") = \"deep\" && ((o?.a.b) ?? 0) = 5)",
+   "failing_line": "Chk(((z?.a.b) ?? \"deep\") = \"deep\" && ((o?.a.b) ?? 0) = 5)"
+  },
+  "verified_at": "2026-12-09 10:07:47"
+ },
+ {
+  "id": "166",
+  "file": "166_pop_hole_unset.ahk",
+  "claim": "Array.Pop on an empty trailing slot returns no value in v2.1 mode.",
+  "category": "changed-behavior",
+  "source": "examples/alpha29/03_builtins_unset.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "198617d3d3652e0d7352130f84e3ec35088e47a92a0705e4513178694e8e512e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:47"
+ },
+ {
+  "id": "167",
+  "file": "167_objgetbase_top_unset.ahk",
+  "claim": "ObjGetBase returns no value at the top of the prototype chain.",
+  "category": "changed-behavior",
+  "source": "examples/alpha29/03_builtins_unset.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "d032e1248a65f4063ddfb8c3c52c67b00a481f4bcdb5e0cff0df79304b52a5ba",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:48"
+ },
+ {
+  "id": "170",
+  "file": "170_maybe_chain_through_missing_property.ahk",
+  "claim": "A maybe operator on a missing property lets a following member access short-circuit to no value.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.\\w+\\?\\.\\w+\" in posts/alpha*, wiki, examples, advent found no property followed by ?. member access",
+  "sha256": "77bf7e1c3b530f20b4887217ccefc3e8556c109f2f13adcb83539a69dc530e74",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\170_v20.ahk (10) : ==> Syntax error. Specifically: .b) ?? \"none\") = \"none\" && ((o.a?.b) ?? \"nob\") = 2)",
+   "failing_line": "Chk(((o.q?.b) ?? \"none\") = \"none\" && ((o.a?.b) ?? \"nob\") = 2)"
+  },
+  "verified_at": "2026-12-09 10:07:48"
+ },
+ {
+  "id": "172",
+  "file": "172_unset_keyword_operand.ahk",
+  "claim": "The unset keyword can be an operand, so Type(unset) is \"unset\" and unset ?? x yields x.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Type\\(unset\\)|\\(unset \\?\\?\" in posts, wiki, examples, advent found no match",
+  "sha256": "519d87b3233e1c5bfc220029f1af77472e49f4ea24389179621e15e44d8624e9",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\172_v20.ahk (9) : ==> Syntax error. Specifically: ?? \"lit\") = \"lit\" && IsSet(unset) = 0)",
+   "failing_line": "Chk(Type(unset) = \"unset\" && (unset ?? \"lit\") = \"lit\" && IsSet(unset) = 0)"
+  },
+  "verified_at": "2026-12-09 10:07:48"
+ },
+ {
+  "id": "173",
+  "file": "173_dllcall_struct_unset_default.ahk",
+  "claim": "DllCall accepts unset for a struct-typed parameter and passes a default instance.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.26.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6a47a4994afa70d4e67ba0910cc7a61591d1a89da28351bb3f9b1d65da410ff8",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\173_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct ST {"
+  },
+  "verified_at": "2026-12-09 10:07:49"
+ },
+ {
+  "id": "174",
+  "file": "174_missing_branch_returns_unset.ahk",
+  "claim": "A function that has a return expression but falls off its end returns no value in v2.1 mode.",
+  "category": "changed-behavior",
+  "source": "examples/alpha29/02_unset_returns.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "6b7d165e5f8600d8b3ad2e6c5df2b2f4e8f327bad4013681ff58013e80851f43",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:49"
+ },
+ {
+  "id": "175",
+  "file": "175_ahk_opt_hidden.ahk",
+  "claim": "The ahk_opt criterion sets window search options for a single call, so \"ahk_opt Hidden\" finds a hidden window.",
+  "category": "builtin",
+  "source": "examples/Alpha25_Example.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "885205846290234432b514fa4d3e093d849f2174b9b025ba437ba4e88978054d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:49"
+ },
+ {
+  "id": "176",
+  "file": "176_isset_property.ahk",
+  "claim": "IsSet accepts a property access and reports whether the property yields a value.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "eeca9d5c8e930189a0226f9eba0a69c4631d0d00e375774f4048c52f76a9eefa",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\176_v20.ahk (10) : ==> IsSet requires a variable. Specifically: IsSet(cfg.timeout) = 1 && IsSet(cfg.retries) = 0)",
+   "failing_line": "Chk(IsSet(cfg.timeout) = 1 && IsSet(cfg.retries) = 0)"
+  },
+  "verified_at": "2026-12-09 10:07:50"
+ },
+ {
+  "id": "177",
+  "file": "177_dllcall_str_unset_null.ahk",
+  "claim": "DllCall accepts unset for a Str argument and passes a null pointer.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "4c2dbfb55930570199b0c6d0578a4cd4b02cc37d73caa74ce2a1058c7f4cc44a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME Error: Missing a required parameter. @line 9",
+   "failing_line": "h := DllCall(\"GetModuleHandleW\", \"Str\", unset, \"Ptr\")"
+  },
+  "verified_at": "2026-12-09 10:07:50"
+ },
+ {
+  "id": "178",
+  "file": "178_dllcall_out_pointer_unset.ahk",
+  "claim": "DllCall accepts unset for a pointer-to-number argument such as UInt* and passes null for an output the caller does not want.",
+  "category": "builtin",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "42270a780ff2ffe25ef3a6088de709c001eba3f01af419086d202bdcf27c71bd",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME Error: Missing a required parameter. @line 9",
+   "failing_line": "tid := DllCall(\"GetWindowThreadProcessId\", \"Ptr\", A_ScriptHwnd, \"UInt*\", unset, \"UInt\")"
+  },
+  "verified_at": "2026-12-09 10:07:50"
+ },
+ {
+  "id": "179",
+  "file": "179_call_unset_property.ahk",
+  "claim": "Calling a property that yields no value throws UnsetError.",
+  "category": "error",
+  "source": "posts/alpha37-examples.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "94969e352b925742188b17e56b92be24ce4516a3bb50c83611b48a0bf912628d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\179_v20.ahk (10) : ==> Syntax error.",
+   "failing_line": "onStart => unset"
+  },
+  "verified_at": "2026-12-09 10:07:50"
+ },
+ {
+  "id": "181",
+  "file": "181_union_array_member.ahk",
+  "claim": "A union block can overlay a typed array on a scalar so the same bytes are read either way.",
+  "category": "struct",
+  "source": "posts/alpha34-unions-enumerable-numput.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "d8012102d18e074adc8f2b5a0a2b6059ec629a76828129e9b388b5439c9e63ae",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\181_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Val {"
+  },
+  "verified_at": "2026-12-09 10:07:51"
+ },
+ {
+  "id": "182",
+  "file": "182_union_of_structs.ahk",
+  "claim": "A union block can hold nested structs, and the union takes the size and alignment of its largest member.",
+  "category": "struct",
+  "source": "posts/alpha34-unions-enumerable-numput.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "cf817604b1c5d34539c0cd98dc892eb531d22389c120f459bf3fc5ac726a0d98",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\182_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct MI {"
+  },
+  "verified_at": "2026-12-09 10:07:51"
+ },
+ {
+  "id": "185",
+  "file": "185_string_of_silent_tostring.ahk",
+  "claim": "String() of an object whose ToString returns nothing yields no value.",
+  "category": "unset",
+  "source": "examples/alpha30/04_small_fixes.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "70303b2d4f68779524209dc8d0e20daad2bca8445a219998c8f307beb61d3636",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:51"
+ },
+ {
+  "id": "187",
+  "file": "187_base_fixed_with_typed_props.ahk",
+  "claim": "Assigning a struct prototype as the Base of an ordinary object throws ValueError.",
+  "category": "error",
+  "source": "examples/alpha27/03_base_is_fixed.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "d7984ae56d9449beda6eff9d3c23e6bc25ff5bc292983f7bff751a1482a82acf",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\187_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:51"
+ },
+ {
+  "id": "190",
+  "file": "190_objsetcapacity_struct.ahk",
+  "claim": "ObjSetCapacity on a struct instance throws TypeError and leaves the struct intact.",
+  "category": "error",
+  "source": "examples/alpha33/03_struct_guards.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "b98f6c9d2611bd542ce388d6e486e49c5be88c33b12713765f4c7bb54270c94a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\190_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Pixel {"
+  },
+  "verified_at": "2026-12-09 10:07:52"
+ },
+ {
+  "id": "191",
+  "file": "191_index_unset_property.ahk",
+  "claim": "Indexing a property that yields no value throws UnsetError.",
+  "category": "error",
+  "source": "examples/alpha33/03_struct_guards.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "b18d3d86af44c7182fee01c25e582922f0d814ae8ddebc1d1cc8398fbeb33550",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\191_v20.ahk (10) : ==> Syntax error.",
+   "failing_line": "table => unset"
+  },
+  "verified_at": "2026-12-09 10:07:52"
+ },
+ {
+  "id": "192",
+  "file": "192_struct_array_field.ahk",
+  "claim": "A struct field can be an inline array of another struct, and a view over a buffer writes through it.",
+  "category": "struct",
+  "source": "examples/alpha31/05_struct_and_property_fixes.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "19f4d7be1e4fe93a3fc7bf9f43737ba19afedbb16d96a8925431fe1aed53a8f4",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\192_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Inner {"
+  },
+  "verified_at": "2026-12-09 10:07:52"
+ },
+ {
+  "id": "193",
+  "file": "193_handle_wrapper_struct.ahk",
+  "claim": "A fieldless struct with computed properties can wrap a window handle through At.",
+  "category": "struct",
+  "source": "posts/alpha28-unset-mode.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "967038baff2e482284b0682b33904d8ee8743b93c81768d3e7bc952f9e7f6b23",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\193_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Wnd {"
+  },
+  "verified_at": "2026-12-09 10:07:53"
+ },
+ {
+  "id": "195",
+  "file": "195_props_on_array.ahk",
+  "claim": "Props on an Array lists Capacity and Length and does not list the elements.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Capacity\" in posts/alpha*, wiki, examples/alpha*, advent matched only ObjSetCapacity guard text, no Props listing",
+  "sha256": "c3e7930da257ed977704a96980b5fe9f304e8a59cf97614ff8f7d640213bbd65",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\195_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Props",
+   "failing_line": "for k, v in Props([5, 6])"
+  },
+  "verified_at": "2026-12-09 10:07:53"
+ },
+ {
+  "id": "201",
+  "file": "201_typed_array_as_out_buffer.ahk",
+  "claim": "A typed array instance can be passed to DllCall as a Ptr argument and read back as the filled output buffer.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a typed array passed as a DllCall output buffer in posts/alpha*, wiki, examples, advent found only Buffer and struct instances",
+  "sha256": "ff42e2755693ca89a1b541f95deac361e056012dad9f11fd8ef1aec808beaea4",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\201_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: UInt16",
+   "failing_line": "st := UInt16[8]()"
+  },
+  "verified_at": "2026-12-09 10:07:53"
+ },
+ {
+  "id": "202",
+  "file": "202_struct_as_ptr_argument.ahk",
+  "claim": "A struct instance can be passed directly where DllCall expects a Ptr and the callee fills its fields.",
+  "category": "builtin",
+  "source": "posts/alpha30-void-and-removals.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "53e02a839f73fea0548c6b2ee932ec6c18d1ccaf7e6d3424a2a50a27a2539c5a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\202_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct STime {"
+  },
+  "verified_at": "2026-12-09 10:07:53"
+ },
+ {
+  "id": "209",
+  "file": "209_alias_is_same_function.ahk",
+  "claim": "A name imported under an alias is the same function object as the module member.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for identity comparison between an imported alias and a module member in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "6ef8acc9b7bbd63c32bbdb3035406fdd5f5181d80ece8b4ffec484198b07af71",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\209_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:54"
+ },
+ {
+  "id": "210",
+  "file": "210_wildcard_import_live_binding.ahk",
+  "claim": "A variable imported with a wildcard is a live binding, so a change made inside the module is seen by the importer.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a module function mutating a variable that the importer then reads by its imported name in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "8db0cadf7622943cd04a865f949a65fcb64d0e67bb68bf66c2b0b536b54cd34e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\210_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:07:54"
+ },
+ {
+  "id": "211",
+  "file": "211_module_imports_main.ahk",
+  "claim": "A module can import names from the main script with #Import __Main.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"#Import __Main\" in posts, wiki, examples, advent found no match",
+  "sha256": "7599ce1de1dd2da134a6300e34906e8ccaa3944262b526a06d67e7cccd5f9253",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\211_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Helper",
+   "failing_line": "#Module Helper"
+  },
+  "verified_at": "2026-12-09 10:07:54"
+ },
+ {
+  "id": "212",
+  "file": "212_intptr_field_rejects_object.ahk",
+  "claim": "An IntPtr field does not accept a Buffer object in place of an address and throws TypeError.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"got a Buffer\" in posts, wiki, examples, advent found no match",
+  "sha256": "0697d022ae900899c3c7d8086e9ce3d62fa36a87bc790df093316e92e55a2080",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\212_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct HH {"
+  },
+  "verified_at": "2026-12-09 10:07:55"
+ },
+ {
+  "id": "214",
+  "file": "214_struct_memcmp_equality.ahk",
+  "claim": "Two struct instances can be compared by content with msvcrt memcmp by passing them as Ptr arguments.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"memcmp\" in posts, wiki, examples, advent found no match",
+  "sha256": "47b7cd4e87981834ba966429cb2b71352eeb713c68646d091831b35aa29a43d1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\214_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:55"
+ },
+ {
+  "id": "215",
+  "file": "215_struct_crc32.ahk",
+  "claim": "A struct's bytes can be checksummed in place by passing the instance to ntdll RtlComputeCrc32.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Crc32\" in posts, wiki, examples, advent found no match",
+  "sha256": "16bb0f658af6c8716444326f054cbb9c7e58a5c0cef060b1b69b1de9b601e9ab",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\215_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:55"
+ },
+ {
+  "id": "216",
+  "file": "216_struct_zero_memory.ahk",
+  "claim": "A struct instance can be reset in place by passing it to RtlZeroMemory as a Ptr argument.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"RtlZeroMemory|ZeroMemory\" in posts, wiki, examples, advent found no match",
+  "sha256": "dbbaba57401dd81e1f8ea78ac831e8db5c105dd101a06f599bd276b93d0b1620",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\216_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:55"
+ },
+ {
+  "id": "217",
+  "file": "217_array_slice_view.ahk",
+  "claim": "A typed array view made with At at an offset pointer acts as a slice that writes into the original array.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.At\\(\\w+\\.Ptr \\+\" in posts/alpha*, wiki, examples, advent matched only struct views, no typed array slice",
+  "sha256": "908c11377790fbb6fd41d35fcb1aa4b360d352cd2394b734ce678afeb65255eb",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\217_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "a := Int32[4]()"
+  },
+  "verified_at": "2026-12-09 10:07:56"
+ },
+ {
+  "id": "218",
+  "file": "218_reinterpret_bytes.ahk",
+  "claim": "A view of a different element type over the same memory reinterprets the bytes, exposing a float's bit pattern.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a typed array view laid over another typed array in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "991830f7cc3c816c0e7b37addbc4558e8560cbdb6b9d12fec9fd9edae8318575",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\218_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Float32 <path>",
+   "failing_line": "f := Float32[1]()"
+  },
+  "verified_at": "2026-12-09 10:07:56"
+ },
+ {
+  "id": "219",
+  "file": "219_struct_view_over_array.ahk",
+  "claim": "A struct view can be laid over a typed array's memory so its fields alias the array elements.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for StructClass.At over a typed array pointer in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "6ae882c5df08d4bbe6939f1459a7afc5c74da6f3e5e71e678371c62f92c43ab0",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\219_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:56"
+ },
+ {
+  "id": "220",
+  "file": "220_inline_string_field.ahk",
+  "claim": "A UInt16 array field works as an inline fixed-size string that StrPut fills and StrGet reads from the array object.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"StrPut\\(.*\\.Ptr\" and \"StrGet\\(\\w+\\.\\w+\\)\" in posts/alpha*, wiki, examples, advent found no struct field case",
+  "sha256": "a5bf85c31452bb7dcb32d2f528057fedec67cdd876e3b7d5e76a8ff59339b1ce",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\220_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Rec {"
+  },
+  "verified_at": "2026-12-09 10:07:56"
+ },
+ {
+  "id": "222",
+  "file": "222_callback_returns_struct.ahk",
+  "claim": "A typed callback can return a struct by value when a struct class is the last entry of its signature.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"CallbackCreate\\([^)]*, *(PT|POINT|RECT)\\]\" in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "5e13b6a1d090bca1501ba191c0ecc7987ca4220e5ed194ef856fb41a7a14004b",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\222_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:07:57"
+ },
+ {
+  "id": "223",
+  "file": "223_callback_float_signature.ahk",
+  "claim": "A typed callback signature can use Float64 for parameters and the return value.",
+  "category": "builtin",
+  "source": "wiki/ahk2-wiki.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "43f51c6d82316cbb43b8adfe7626b7ae969b0477b44d471a42f6a9f29973a95d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\223_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Float64",
+   "failing_line": "cb := CallbackCreate(Sum, , [Float64, Float64, Float64])"
+  },
+  "verified_at": "2026-12-09 10:07:57"
+ },
+ {
+  "id": "224",
+  "file": "224_map_get_miss_unset.ahk",
+  "claim": "Map.Get without a default returns no value for a missing key instead of throwing UnsetItemError.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.Get\\(\" in posts/alpha*, wiki, examples/alpha*, advent found no Map.Get miss without a default",
+  "sha256": "992a3b188c0663db89847215a4e209997eacfe4ac62ea1b2fc9f8c823c81b833",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:57"
+ },
+ {
+  "id": "225",
+  "file": "225_getmethod_miss_unset.ahk",
+  "claim": "GetMethod returns no value for a missing method instead of throwing MethodError.",
+  "category": "changed-behavior",
+  "source": "examples/alpha29/03_builtins_unset.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "a12c3221409f527a69e2897090dfc7c9bf375c88bf95951488f0c100b35c71f6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:58"
+ },
+ {
+  "id": "226",
+  "file": "226_getownpropdesc_miss_unset.ahk",
+  "claim": "GetOwnPropDesc returns no value for a missing property instead of throwing PropertyError.",
+  "category": "changed-behavior",
+  "source": "examples/alpha29/03_builtins_unset.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "18af7f25c577b65f6dd05551efdabdd0fdfd544f9db4154e433184675f73d17f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:07:58"
+ },
+ {
+  "id": "227",
+  "file": "227_struct_in_module.ahk",
+  "claim": "A struct defined inside a module is constructed through the module object and keeps its own type name.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a struct definition after a #Module line in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "8afae24e3934e1b6187ac12b15d8c1b0064dca85183f1291fdcbc43a72496e21",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\227_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:58"
+ },
+ {
+  "id": "228",
+  "file": "228_module_qualified_field_type.ahk",
+  "claim": "A struct field can name its type through a module object or an imported alias of a struct from another module.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a field typed \"Module.Struct\" in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "13ef6b4061460044d74ace09c8b8db37eae4b6de0a4fad4aab678db25df508c1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\228_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module Geo",
+   "failing_line": "#Module Geo"
+  },
+  "verified_at": "2026-12-09 10:07:58"
+ },
+ {
+  "id": "229",
+  "file": "229_typed_class_inheritance.ahk",
+  "claim": "A class that extends a class with typed properties appends its own typed properties to the inherited data block.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for an ordinary class with typed properties being extended in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "acc253a4c2f42e6cff59fb0006f0591268f85c2a292e472b0ce4653d7770c41a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\229_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: x : Int32",
+   "failing_line": "x : Int32"
+  },
+  "verified_at": "2026-12-09 10:07:59"
+ },
+ {
+  "id": "230",
+  "file": "230_typed_class_no_ptr.ahk",
+  "claim": "An instance of an ordinary class with typed properties has no Ptr or Size property, so its address comes from ObjGetDataPtr.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"HasProp\\(\" in posts, wiki, examples, advent found no match",
+  "sha256": "affbf350400b4addf70825a4f2d09f94cba979189333c936b8a74b7ba3f7f919",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\230_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: x : Int32",
+   "failing_line": "x : Int32"
+  },
+  "verified_at": "2026-12-09 10:07:59"
+ },
+ {
+  "id": "231",
+  "file": "231_runtime_typed_class.ahk",
+  "claim": "A class created with Class(name, Object) gains a data block when DefineProp adds a typed property to its prototype.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep 'Class\\(\"' in posts/alpha*, wiki, examples, advent found no run-time class creation call",
+  "sha256": "eaa8fe197217327955dba37d526616223b243e7b50aecb5070436ba697d5b207",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME Error: Too many parameters passed to function. @line 9 tmp\\231_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32 <path>",
+   "failing_line": "K.Prototype.DefineProp(\"n\", {Type: Int32})"
+  },
+  "verified_at": "2026-12-09 10:07:59"
+ },
+ {
+  "id": "232",
+  "file": "232_typed_prop_on_instance_refused.ahk",
+  "claim": "DefineProp refuses to add a typed property to an existing plain object and throws \"Cannot add typed property.\"",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Cannot add typed\" in posts, wiki, examples, advent found no match",
+  "sha256": "50477f7a3626e271d798256544bd6565576b27b189c138544ccd6c4ea24fd1d0",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "tmp\\232_v20.ahk (11) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "try o.DefineProp(\"n\", {Type: Int32})"
+  },
+  "verified_at": "2026-12-09 10:08:00"
+ },
+ {
+  "id": "233",
+  "file": "233_isset_missing_module_member.ahk",
+  "claim": "IsSet on a missing module member returns 0, while reading that member throws PropertyError.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"IsSet\\(\\w+\\.\\w+\\)\" on module objects in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "7910b55634a3b6d71e9606dfc3ce214bd6600f5789b8577cc2645edc725dff18",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\233_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:08:00"
+ },
+ {
+  "id": "235",
+  "file": "235_dynamic_struct_field_access.ahk",
+  "claim": "Typed struct fields can be read and written through dynamic property names.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.%\\w+% :=\" in posts/alpha*, wiki, examples, advent found no struct instance target",
+  "sha256": "031d02c24b5658b31678a8a230f453becca2b26a5e0b3058dc786f4446a6b3ec",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\235_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:08:00"
+ },
+ {
+  "id": "236",
+  "file": "236_reference_to_struct_field.ahk",
+  "claim": "The & operator on a typed struct field yields a reference that a ByRef parameter can write through.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"&\\w+\\.\\w+\" in posts/alpha*, wiki, examples, advent matched only module variables and plain objects",
+  "sha256": "28f404f942f4666d7babf7c14031c4fe0ee2098288ce3662e11ff4059ba70fc9",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\236_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:08:00"
+ },
+ {
+  "id": "248",
+  "file": "248_named_offset_overlay.ahk",
+  "claim": "DefineProp accepts another field's name as Offset and overlays the new typed field at that field's position.",
+  "category": "struct",
+  "source": "wiki/ahk2-wiki.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "aa0d243ebbac7856fc78820b64b4126318fda24a08a3c69748ca91b1941c1dae",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\248_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Reg {"
+  },
+  "verified_at": "2026-12-09 10:08:01"
+ },
+ {
+  "id": "250",
+  "file": "250_objcreatewithdataptr_buffer.ahk",
+  "claim": "ObjCreateWithDataPtr accepts a Buffer object in place of an address.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ca733c46d0ced0ffaca15ef7c733ff4354d9fcc9fc0047235671c7244a0e57cc",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\250_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: n : Int32",
+   "failing_line": "n : Int32"
+  },
+  "verified_at": "2026-12-09 10:08:01"
+ },
+ {
+  "id": "251",
+  "file": "251_objcreatewithdataptr_no_ptr.ahk",
+  "claim": "ObjCreateWithDataPtr throws PropertyError when given an object that has no Ptr property.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "86ba94642f347fa836e86696c1958fd47a34173e4bd5822be5c3cfa83ccfa08c",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\251_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: n : Int32",
+   "failing_line": "n : Int32"
+  },
+  "verified_at": "2026-12-09 10:08:01"
+ },
+ {
+  "id": "262",
+  "file": "262_block_function_iife.ahk",
+  "claim": "A block-bodied anonymous function can be called immediately where it is defined.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\}\\)\\(\" in posts/alpha*, wiki, examples, advent found no immediately invoked block function",
+  "sha256": "dc16dae2e1d86b6a61c40496d0c941f1ddd72b88e29746bb77b32b466958d177",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\262_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "v := ((x) {"
+  },
+  "verified_at": "2026-12-09 10:08:02"
+ },
+ {
+  "id": "270",
+  "file": "270_map_has_float.ahk",
+  "claim": "Map.Has throws TypeError for a Float key instead of returning false.",
+  "category": "changed-behavior",
+  "source": "posts/alpha35-strict-keys-search-path.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ed31db40264afa69f506cdc29678270b231b4fc79c94d4165bf2753d6dc38383",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:02"
+ },
+ {
+  "id": "277",
+  "file": "277_prototype_size_throws.ahk",
+  "claim": "Reading Size from a struct prototype throws TypeError because the property expects an instance.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Expected a Struct\" in posts, wiki, examples, advent found no match",
+  "sha256": "e5507c6af8acf1bdea2263429e26e28cdfcff11e99aea2e24f45bff6b3ad262c",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\277_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct PT {"
+  },
+  "verified_at": "2026-12-09 10:08:02"
+ },
+ {
+  "id": "298",
+  "file": "298_two_union_blocks.ahk",
+  "claim": "A struct can contain more than one union block, each overlaying its own members in sequence.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a struct with two union blocks in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "19bedb4db1907363525da64814c8f415ca78912bd198460d5c8e6e8940ca66cd",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\298_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Two {"
+  },
+  "verified_at": "2026-12-09 10:08:02"
+ },
+ {
+  "id": "304",
+  "file": "304_deleteprop_miss_unset.ahk",
+  "claim": "DeleteProp returns no value when the property does not exist, where v2.0 returned an empty string.",
+  "category": "changed-behavior",
+  "source": "examples/alpha29/03_builtins_unset.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c85b17a007cccaa00ae112cc33d11c803aa97773a900d9340bd638af15719e93",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:03"
+ },
+ {
+  "id": "310",
+  "file": "310_dllcall_class_type_plain_number.ahk",
+  "claim": "DllCall accepts a numeric class as a parameter type together with a plain number argument.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"DllCall\\([^)]*, Int32, -?\\d\" in posts/alpha*, wiki, examples, advent found no match",
+  "sha256": "ef084444d2ab8f87f6e418ad887cd8db8b7ec7fb3e5eca9d648a24b1e47ca1df",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\310_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "v := DllCall(\"msvcrt\\abs\", Int32, -7, \"Int\")"
+  },
+  "verified_at": "2026-12-09 10:08:03"
+ },
+ {
+  "id": "312",
+  "file": "312_typed_class_not_ptr_argument.ahk",
+  "claim": "An instance of an ordinary class with typed properties cannot be passed as a DllCall Ptr argument and throws PropertyError.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a typed class instance passed to DllCall in posts/alpha*, wiki, examples, advent found only struct instances and Buffers",
+  "sha256": "40426d700aef23288c97aedf830f28786926d521010a89988889e75d4b255898",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\312_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: x : Int32",
+   "failing_line": "x : Int32"
+  },
+  "verified_at": "2026-12-09 10:08:03"
+ },
+ {
+  "id": "313",
+  "file": "313_module_as_map_key.ahk",
+  "claim": "A Module object can be used as a Map key.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep for a module object used as a Map key in posts/alpha*, wiki, examples, advent found none",
+  "sha256": "221f1a5e4f87cbb80527ae906446b047a6f44b520dcfa6e201ad17b7bef55e20",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\313_v20.ahk (9) : ==> This line does not contain a recognized action. Specifically: #Module St",
+   "failing_line": "#Module St"
+  },
+  "verified_at": "2026-12-09 10:08:03"
+ },
+ {
+  "id": "314",
+  "file": "314_ternary_void_dispatch.ahk",
+  "claim": "A standalone ternary, nested or not, can run calls that return no value in any arm; alpha.39 threw UnsetError unless the call that ran was the last one written.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.40.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "043df82802750142e520bd05d54c62f783080e9bcbf03edf89c0adf0c64b7c40",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\314_v20.ahk (21) : ==> IsSet requires a variable. Specifically: IsSet(FA()) && log = \"ABCA\")",
+   "failing_line": "Chk(!IsSet(FA()) && log = \"ABCA\")"
+  },
+  "verified_at": "2026-12-09 10:08:04"
+ },
+ {
+  "id": "315",
+  "file": "315_ternary_unset_arm.ahk",
+  "claim": "A standalone ternary accepts unset as an arm, which gives a one-line conditional call to a function that returns no value.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\? *[\\w.]+\\([^)]*\\) *: *unset\" in fork docs/alpha, qa/tests and examples found no match",
+  "sha256": "5581202681e246bf6566348ce4607c5fd60e7d895849b193da3a7b57b463abf3",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\315_v20.ahk (16) : ==> IsSet requires a variable. Specifically: IsSet(Warn(\"\")) && log = \"big\")",
+   "failing_line": "Chk(!IsSet(Warn(\"\")) && log = \"big\")"
+  },
+  "verified_at": "2026-12-09 10:08:04"
+ },
+ {
+  "id": "316",
+  "file": "316_ternary_paren_value_arm.ahk",
+  "claim": "A standalone ternary can pair a call that returns no value with a plain value in the other arm; alpha.39 threw UnsetError when the call ran.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"^\\s*\\(.*\\?.*\\(.*\\) *: *\\w+\\)\\s*$\" in fork docs/alpha, qa/tests and examples found no statement of this shape",
+  "sha256": "7b87c57b8de188720ea613a5d1a831771d6316b20e75d369a0534b7fa4388c2c",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\316_v20.ahk (16) : ==> IsSet requires a variable. Specifically: IsSet(Note(\"\")) && log = \"a\")",
+   "failing_line": "Chk(!IsSet(Note(\"\")) && log = \"a\")"
+  },
+  "verified_at": "2026-12-09 10:08:04"
+ },
+ {
+  "id": "317",
+  "file": "317_ternary_value_context_throws.ahk",
+  "claim": "A ternary whose chosen arm returns no value throws UnsetError in return, an assignment and a fat-arrow body, although a fat arrow that calls the same function directly returns no value.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"=> *\\w+ *\\? *\\w+\\(\\) *:\" and \"return \\w+ \\? \\w+\\(\\) :\" in fork docs/alpha, qa/tests and examples found no match",
+  "sha256": "c426549e2107a321929a7233d0b0a94e763dbd17d062c83eaaf7ea4d1e896eda",
+  "min_alpha": 39,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\317_v20.ahk (28) : ==> IsSet requires a variable. Specifically: IsSet(T()))",
+   "failing_line": "Chk(n = 3 && R(0) = 5 && F(0) = 5 && !IsSet(T()))"
+  },
+  "verified_at": "2026-12-09 10:08:05"
+ },
+ {
+  "id": "318",
+  "file": "318_module_runs_on_call.ahk",
+  "claim": "Calling an imported function from a module that runs earlier runs the providing module's body first, at the point of the call.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.40.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e43e627aec483b09277e7ebf7db870d01c6aba48c61bf525c1296f361d0d9e78",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\318_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module B",
+   "failing_line": "#Module B"
+  },
+  "verified_at": "2026-12-09 10:08:05"
+ },
+ {
+  "id": "319",
+  "file": "319_module_runs_on_reference.ahk",
+  "claim": "Reading an imported function as a value, without calling it, runs the providing module's body at that point.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.40.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7c420535a7d46bde4f0dfc42a7c9ec3df078462deaf26ada1c12e417e62ae951",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\319_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module B",
+   "failing_line": "#Module B"
+  },
+  "verified_at": "2026-12-09 10:08:05"
+ },
+ {
+  "id": "320",
+  "file": "320_module_run_order.ahk",
+  "claim": "Module bodies run in reverse order of definition with __Main last, and an import by itself does not run the imported module early.",
+  "category": "module",
+  "source": "fork examples/alpha21/05_lazy_module_init.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "3a8505db39da24bf2dae38d4823db01d16dbe243e0ce3ed1f85977c798d67126",
+  "min_alpha": 39,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\320_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module B",
+   "failing_line": "#Module B"
+  },
+  "verified_at": "2026-12-09 10:08:05"
+ },
+ {
+  "id": "321",
+  "file": "321_module_trigger_is_execution.ahk",
+  "claim": "An imported function reference inside an untaken branch or an uncalled function does not run the providing module; the module runs when the reference executes.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"untaken|uncalled|when the reference executes\" in fork docs/alpha, qa/tests and examples found no match; test_alpha40.ahk only pins a top-level reference",
+  "sha256": "a49c883fd5386f0b87d3943cdfb8d0c490f6a9c312a9f8b476e8d2a822890ba4",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\321_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module B",
+   "failing_line": "#Module B"
+  },
+  "verified_at": "2026-12-09 10:08:06"
+ },
+ {
+  "id": "322",
+  "file": "322_module_cycle.ahk",
+  "claim": "Two modules can hold references to each other's functions; the second module's body runs once in the middle of the first and does not re-enter it.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"import cycle|circular import|each other's functions\" in fork docs/alpha, qa/tests and examples found no match",
+  "sha256": "877bbb96d90bc57bf784c93161a2bb43bf37c06b8402449e0875908ebe6c7740",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\322_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module B",
+   "failing_line": "#Module B"
+  },
+  "verified_at": "2026-12-09 10:08:06"
+ },
+ {
+  "id": "323",
+  "file": "323_dllcall_big_struct_five_args.ahk",
+  "claim": "DllCall passes five integer arguments intact to a function that returns a 16-byte struct through a hidden return pointer.",
+  "category": "builtin",
+  "source": "fork qa/tests/test_alpha40.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7c2c0a69f62ded6a215a29f5574c7ab3b88e26a4ba2e4b961a496665078775c7",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\323_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Pair {"
+  },
+  "verified_at": "2026-12-09 10:08:06"
+ },
+ {
+  "id": "324",
+  "file": "324_callback_big_struct_float_params.ahk",
+  "claim": "A typed callback that returns a struct over 8 bytes reads mixed Float32 and Float64 parameters from the registers of their shifted argument slots.",
+  "category": "builtin",
+  "source": "fork qa/tests/test_alpha40.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "9122913de7f7b61e04e442d346a7b4dc1f33237accf065e2efd738f87715f247",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\324_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct V3 {"
+  },
+  "verified_at": "2026-12-09 10:08:06"
+ },
+ {
+  "id": "325",
+  "file": "325_callback_float_native_caller.ahk",
+  "claim": "On x64 a typed callback reads Float64 parameters from the xmm registers, so a native caller that leaves the integer registers empty still delivers them.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.40.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "1b23f09f8998bf37fbad607e67d1a7ea711d18af017d10e97a6ad79395a1b0ab",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 12 tmp\\325_v20.ahk (12) : ==> Warning: This global variable appears to never be assigned a value. Specifically: UInt8 <path>",
+   "failing_line": "thunk := UInt8[code.Length].At(p)"
+  },
+  "verified_at": "2026-12-09 10:08:07"
+ },
+ {
+  "id": "326",
+  "file": "326_hotstring_invalid_option.ahk",
+  "claim": "Hotstring() throws \"Invalid option.\" for an unrecognised option and puts the text from the first bad character in Extra (also in v2.0.32 and later).",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.40.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e25f44c3fc1df1ed977b723e00a1dc9b0c1395caec7dcf5fd7abab36d5c18a9e",
+  "min_alpha": 40,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:07"
+ },
+ {
+  "id": "327",
+  "file": "327_module_no_a_args.ahk",
+  "claim": "A_Args is a global of __Main and not a built-in variable, so code in another module cannot see it.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"A_Args\" in fork docs/alpha and qa/tests found no statement about module visibility",
+  "sha256": "67c4687b94335d1140ef9b45bd29e6ebe084b9dcf700dd81939aef44ce61a8c2",
+  "min_alpha": 39,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\327_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module M",
+   "failing_line": "#Module M"
+  },
+  "verified_at": "2026-12-09 10:08:07"
+ },
+ {
+  "id": "328",
+  "file": "328_callback_typed_array_param.ahk",
+  "claim": "CallbackCreate accepts a typed array class as a pointer-passed parameter type and rejects it as a return type with ValueError.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"CallbackCreate[^\\n]*\\[[^\\]]*\\[\" in posts, wiki, examples, docs/alpha and qa/tests found no match; docs/alpha/v2.1-alpha.37.md notes it was unverified",
+  "sha256": "435ac6ff4d2d83aa69889146554389cec13167e23f04eea422cd674eb466aa59",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\328_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "cb := CallbackCreate((a) => a[1] * 10 + a[2], , [Int32[2], Int32])"
+  },
+  "verified_at": "2026-12-09 10:08:08"
+ },
+ {
+  "id": "329",
+  "file": "329_ref_nested_struct_vs_scalar.ahk",
+  "claim": "Taking & of a nested struct or numeric-subclass field returns the embedded object itself at its byte offset, while & on a primitive or pointer field returns a PropRef.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Type\\(&\\w+\\.\\w+|&\\w+\\.\\w+.*Ptr\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "9a91ae860eb679f765f28258a07a9bcd4ad6f5d998de31b9c4a9e4ef2a7bab0e",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\329_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Pt {"
+  },
+  "verified_at": "2026-12-09 10:08:08"
+ },
+ {
+  "id": "330",
+  "file": "330_array_decay_ptr_field_vs_view.ahk",
+  "claim": "Assigning a typed array to a T.Ptr struct field decays it to a pointer while reads from the owner return the array and an unowned At view over the same bytes reads element 1 as T.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "docs/alpha/v2.1-alpha.34.md mentions array-to-pointer decay, but no doc, post, example or qa/test checks that owning reads return the array while an unowned At view returns T",
+  "sha256": "f72541611df2bf5667118e1de1078e41b06d8434d6f33641d1c24030ff77740d",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\330_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Pair {"
+  },
+  "verified_at": "2026-12-09 10:08:08"
+ },
+ {
+  "id": "331",
+  "file": "331_dllcall_array_decay_ptr.ahk",
+  "claim": "DllCall allows a typed array instance to decay to its element type's Ptr parameter type.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.34.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "4df103d363ea38feb625c430d90d89ed747d9ead50b2e548e44ff0e66d486038",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 9 tmp\\331_v20.ahk (9) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32",
+   "failing_line": "ia := Int32[2]()"
+  },
+  "verified_at": "2026-12-09 10:08:08"
+ },
+ {
+  "id": "332",
+  "file": "332_custom_ptr_subclass_field.ahk",
+  "claim": "A Class(StructClass.Ptr) subclass with its own __Value getter can be used as a struct field type and runs that getter on read.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "bab3d032bd7e87c689b468ff2d63b2a9f01ea5744efedea1e4d209583f076e71",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\332_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Box {"
+  },
+  "verified_at": "2026-12-09 10:08:09"
+ },
+ {
+  "id": "333",
+  "file": "333_custom_num_subclass_field.ahk",
+  "claim": "A Class(Int32) subclass with custom __Value accessors can be used as a struct field type, transforming reads and writes over its 4-byte storage.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c5eab932c36629ecfc4b1ff55ef89b9174dbf4c04d6a4fed1bde1df6c6a36b5d",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\333_v20.ahk (14) : ==> Unexpected \"{\"",
+   "failing_line": "struct Meter {"
+  },
+  "verified_at": "2026-12-09 10:08:09"
+ },
+ {
+  "id": "334",
+  "file": "334_open_struct_desc_before_after_close.ahk",
+  "claim": "Before a struct closes, GetOwnPropDesc omits calculated Offset and preserves a field-name Offset and Pack; after ObjGetDataSize closes it, Offset becomes the integer byte offset.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "2a5c091af3b07cb06e1e03e9b3bdfc70a21c19c881c028ea3821d789a1f462b2",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\334_v20.ahk (10) : ==> Unexpected \"{\"",
+   "failing_line": "struct Lazy {"
+  },
+  "verified_at": "2026-12-09 10:08:09"
+ },
+ {
+  "id": "335",
+  "file": "335_self_ref_struct_invalid_on_close.ahk",
+  "claim": "Structs that contain themselves directly, through a typed array, or mutually by value parse cleanly while open and throw TypeError \"Invalid struct.\" when closed.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7dc078fe4b33e0b3fc4112e6a690e6a6245abd0ea4c46ed6660046db89291c7e",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\335_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Self1 {"
+  },
+  "verified_at": "2026-12-09 10:08:09"
+ },
+ {
+  "id": "336",
+  "file": "336_structpack_scoped_and_reset.ahk",
+  "claim": "#StructPack inside a struct body scopes packing to that struct without leaking to later structs, and bare #StructPack resets packing to natural alignment mid-struct.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"^\\s+#StructPack\" and \"#StructPack\\s*$\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "fb408b09ba0d2c7083717814557e6706232ab161f04cfb46961b56effc095f69",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\336_v20.ahk (10) : ==> Illegal character in expression. Specifically: #StructPack 1 a : UInt8 b : Int32 })",
+   "failing_line": "struct Packed1 {"
+  },
+  "verified_at": "2026-12-09 10:08:10"
+ },
+ {
+  "id": "337",
+  "file": "337_defineprop_per_field_pack.ahk",
+  "claim": "DefineProp accepts a per-field Pack option on a typed property so a single field overrides natural alignment without #StructPack.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7b34db906eaad8b9e3150c7023778eeb2529134494cba13249fb671d2ee7f39b",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\337_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct S1 {"
+  },
+  "verified_at": "2026-12-09 10:08:10"
+ },
+ {
+  "id": "338",
+  "file": "338_typed_field_enumerable_false.ahk",
+  "claim": "A typed struct property defined with Enumerable false is omitted by Props while staying part of the struct layout and readable by name.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Type\\s*:[^\\n]*Enumerable|Enumerable[^\\n]*Type\\s*:\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "4567e9020ac89d7fab290f5e7a00d244c0a95b70aaf1390fbb1d9959e4eb1f47",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\338_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Sec {"
+  },
+  "verified_at": "2026-12-09 10:08:10"
+ },
+ {
+  "id": "339",
+  "file": "339_clone_typed_class_throws_typeerror.ahk",
+  "claim": "Calling Clone on an ordinary class instance that has typed properties throws TypeError instead of copying or throwing MethodError.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.34.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "931daa60e26498a60653ee5e4630d065293e898112429bfda54e2590d8cf9ea5",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\339_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: n : Int32",
+   "failing_line": "n : Int32"
+  },
+  "verified_at": "2026-12-09 10:08:10"
+ },
+ {
+  "id": "340",
+  "file": "340_at_skips_delete_createwithdataptr_runs_it.ahk",
+  "claim": "ObjCreateWithDataPtr runs a struct's __Delete on release (including for address 0), whereas StructClass.At skips __Delete.",
+  "category": "struct",
+  "source": "fork docs/alpha/v2.1-alpha.36.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ad73355d988ecdf906ddc5b060f0a8fd1b7552ebee5951a412d680c31f5cca8b",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\340_v20.ahk (10) : ==> Unexpected \"{\"",
+   "failing_line": "struct Tracked {"
+  },
+  "verified_at": "2026-12-09 10:08:11"
+ },
+ {
+  "id": "341",
+  "file": "341_createwithdataptr_on_map_subclass.ahk",
+  "claim": "ObjCreateWithDataPtr can construct a Map subclass with an attached data pointer while skipping __New and preserving both map entries and own properties.",
+  "category": "builtin",
+  "source": "fork qa/tests/test_alpha36.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c0ce2a46d3575a24900604d6ea96cd668085a3fb1c970b8878eb56770ee8bd16",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 15 tmp\\341_v20.ahk (15) : ==> Warning: This global variable appears to never be assigned a value. Specifically: ObjCreateWithDataPtr",
+   "failing_line": "m := ObjCreateWithDataPtr(TagMap, buf)"
+  },
+  "verified_at": "2026-12-09 10:08:11"
+ },
+ {
+  "id": "342",
+  "file": "342_sealed_array_prototypes.ahk",
+  "claim": "Both Struct.Array.Prototype and individual typed array class prototypes reject new typed properties via DefineProp even before any instance exists.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "dd1b809bccb00d25efc95e536e7b504600f18df983989b09216554987507a5ec",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\342_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Struct <path>",
+   "failing_line": "for proto in [Struct.Array.Prototype, Int32[2].Prototype] {"
+  },
+  "verified_at": "2026-12-09 10:08:11"
+ },
+ {
+  "id": "343",
+  "file": "343_numget_numput_reject_subclass_and_struct.ahk",
+  "claim": "NumGet and NumPut throw ValueError when given a numeric subclass created with Class(Int32) or a field-bearing Struct class as the type.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7b68767ae63bd79a010ae3d97e7d411f08c14f555d7f63d70f3fb252211db49e",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\343_v20.ahk (10) : ==> Unexpected \"{\"",
+   "failing_line": "struct P2 {"
+  },
+  "verified_at": "2026-12-09 10:08:11"
+ },
+ {
+  "id": "344",
+  "file": "344_struct_ctor_reverse_assignment_order.ahk",
+  "claim": "Struct.Prototype.__New assigns typed fields in reverse declaration order, so in a union the earlier-declared field overwrites the later one.",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"__New.*reverse|reverse.*field|union.*__New|last.*first.*struct\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "57ff2c3626099c1d1818c2ce700ad42b739dc4f02ee439d0cc2d9608c0a9c36d",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\344_v20.ahk (20) : ==> Unexpected \"{\"",
+   "failing_line": "struct Tr {"
+  },
+  "verified_at": "2026-12-09 10:08:12"
+ },
+ {
+  "id": "345",
+  "file": "345_struct_ctor_defaults_reject_partial_or_unset.ahk",
+  "claim": "Even when struct fields declare default initializers, the struct constructor still requires all field arguments and throws TypeError if unset is passed for a field.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Invalid number of parameters|Expected a Number but got an unset\" with default struct initializers in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "b4b423abeb0e72ae19a41d913f618f99462ac434dc922a7a2f50d9732e703104",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\345_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Defs {"
+  },
+  "verified_at": "2026-12-09 10:08:12"
+ },
+ {
+  "id": "346",
+  "file": "346_objgetdatasize_returns_zero_for_untyped.ahk",
+  "claim": "ObjGetDataSize returns 0 for plain objects and Buffers without throwing, and returns the padded layout size for struct instances, typed class prototypes and typed array prototypes.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"ObjGetDataSize\\(\\{\\}|ObjGetDataSize\\(Buffer\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "053b8abaf0ae91960643958ebc13fb2602de3c0d7307e54e8e3725fbc73c9691",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\346_v20.ahk (13) : ==> Not a valid method, class or property definition. Specifically: a : Int32",
+   "failing_line": "a : Int32"
+  },
+  "verified_at": "2026-12-09 10:08:12"
+ },
+ {
+  "id": "347",
+  "file": "347_open_typed_class_rebase_vs_closed.ahk",
+  "claim": "While a typed class is still open its prototype's Base is writable, once instantiated assigning Base throws \"Property is read-only.\", and assigning a Struct prototype as Base throws \"Invalid base.\".",
+  "category": "struct",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.Prototype\\.Base\\s*:=\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "b22df4b9910e6284674a901cf55e0af3fa0acbdcd3c1bf1f76205813f0a232a8",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\347_v20.ahk (13) : ==> Not a valid method, class or property definition. Specifically: b : Int32",
+   "failing_line": "b : Int32"
+  },
+  "verified_at": "2026-12-09 10:08:12"
+ },
+ {
+  "id": "348",
+  "file": "348_propref_constructor_and_issetref_rejects.ahk",
+  "claim": "PropRef(obj, name) constructs a property reference that works with dereference and ByRef, while IsSetRef rejects a PropRef with TypeError.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"PropRef\\(\" and \"IsSetRef\\(\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "d2a233a96f17d011d6da189d038fa56e8b0d0c33b1741b4d1e48c18c84499ebb",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\348_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: PropRef",
+   "failing_line": "pr := PropRef(o, \"a\")"
+  },
+  "verified_at": "2026-12-09 10:08:13"
+ },
+ {
+  "id": "349",
+  "file": "349_custom___ref_metamethod.ahk",
+  "claim": "Defining __Ref(name) on a user class intercepts &obj.prop and can return any custom object with a __Value property for ByRef and dereference.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"__Ref\\(\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "50f319b48093a1bd683e30f2d2510aea74383de9f75695be5cf307c7fabe3b7f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\349_v20.ahk (20) : ==> \"&\" requires a variable.",
+   "failing_line": "r := &cr.anything"
+  },
+  "verified_at": "2026-12-09 10:08:13"
+ },
+ {
+  "id": "350",
+  "file": "350_ref_zero_arg_item.ahk",
+  "claim": "Taking &obj[] produces a PropRef bound to __Item, so dereference and ByRef read and write through a parameterless __Item property.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"&\\w+\\[\\]\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "9153f56f3d7294c265f7c8ec17274556818ebadc8e0fa14a3b1bb275a12c6f3f",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\350_v20.ahk (17) : ==> \"&\" requires a variable.",
+   "failing_line": "rz := &z[]"
+  },
+  "verified_at": "2026-12-09 10:08:13"
+ },
+ {
+  "id": "351",
+  "file": "351_fat_arrow_blank_vs_unset_standalone.ahk",
+  "claim": "A standalone call to a fat-arrow wrapper succeeds when the wrapped function never returns a value, but throws UnsetError when it has a return expression and falls through.",
+  "category": "unset",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"mHasExplicitReturn|throw UnsetError.*=>|=> .*Maybe\" in posts, wiki, examples, docs/alpha and qa/tests found no match for this standalone distinction",
+  "sha256": "7952c9f3d637141662d27f42ed3e226a46a7077481c06977050b417001a158df",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:13"
+ },
+ {
+  "id": "352",
+  "file": "352_fat_arrow_unset_property_throws.ahk",
+  "claim": "Fat-arrow blank-unset propagation does not extend to property getters, so calling a fat-arrow function that reads an unset property throws UnsetError even standalone.",
+  "category": "unset",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "f5a91e845962300df53b78490207a92d45cc526caf7641dfa562e7fc0548c851",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\352_v20.ahk (10) : ==> Syntax error.",
+   "failing_line": "o.DefineProp(\"u\", {Get: (*) => unset})"
+  },
+  "verified_at": "2026-12-09 10:08:14"
+ },
+ {
+  "id": "353",
+  "file": "353_return_maybe_and_return_unset.ahk",
+  "claim": "Explicit return (a?) and return unset yield no value to callers while still allowing standalone calls without throwing.",
+  "category": "unset",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "55b5f0bb333b31952226ee1a6f178e4f5f334fa2895ac1dba03a27e1339a7007",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\353_v20.ahk (17) : ==> IsSet requires a variable. Specifically: IsSet(F()) = 0 && F(9) = 9 && IsSet(G()) = 0)",
+   "failing_line": "Chk(IsSet(F()) = 0 && F(9) = 9 && IsSet(G()) = 0)"
+  },
+  "verified_at": "2026-12-09 10:08:14"
+ },
+ {
+  "id": "354",
+  "file": "354_maybe_short_circuits_comparisons_and_logical.ahk",
+  "claim": "An unset maybe-variable short-circuits comparisons and logical operators to no value, including (u? || 5) and (u? && 1), while short-circuited right arms (1 || u?) and (0 && u?) still yield 1 and 0.",
+  "category": "unset",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e5081c0b7d50ac8e60ee6b3925d320aed7aba0d5132f2f0cb0f90cb91fbe9844",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\354_v20.ahk (12) : ==> Missing operand. Specifically: ? > 0) && !IsSet(u? = 1) && !IsSet(u? != 1) && !IsSet(u? || 5) && !IsSet(u? && 1) && o1 = 1 && a0 = 0)",
+   "failing_line": "Chk(!IsSet(u? > 0) && !IsSet(u? = 1) && !IsSet(u? != 1) && !IsSet(u? || 5) && !IsSet(u? && 1) && o1 = 1 && a0 = 0)"
+  },
+  "verified_at": "2026-12-09 10:08:14"
+ },
+ {
+  "id": "355",
+  "file": "355_maybe_short_circuits_unary_concat_bitwise_ternary_is.ahk",
+  "claim": "An unset maybe-variable propagates no value through unary, concatenation, bitwise, ternary condition, taken ternary arm and is operators, while an untaken ternary arm is skipped.",
+  "category": "unset",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "d97cd0359dae5a5971f478ea6ccd0600c566700be880f00a21551ba77cf81013",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\355_v20.ahk (11) : ==> IsSet requires a variable. Specifically: IsSet(!u?) && !IsSet(-u?) && !IsSet(~u?) && !IsSet(\"a\" u?) && !IsSet(u? | 1) && !IsSet(u? ? 1 : 2) && !IsSet(0 ? 42 : u?) && !IsSet(u? is Inte",
+   "failing_line": "Chk(!IsSet(!u?) && !IsSet(-u?) && !IsSet(~u?) && !IsSet(\"a\" u?) && !IsSet(u? | 1) && !IsSet(u? ? 1 : 2) && !IsSet(0 ? 42 : u?) && !IsSet(u? is Integer) && t1 = 42)"
+  },
+  "verified_at": "2026-12-09 10:08:14"
+ },
+ {
+  "id": "356",
+  "file": "356_maybe_pre_and_post_increment.ahk",
+  "claim": "Both ++(x?) and (x?)++ short-circuit to no value without throwing and leave x unset, while incrementing a set variable normally.",
+  "category": "unset",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\+\\+\\s*\\([^)]*\\?\\)|\\([^)]*\\?\\)\\s*\\+\\+\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "8ccf51787e4147884eecce7572d157883fd90f6f9a71dc44c0095f349d69b509",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\356_v20.ahk (11) : ==> Syntax error. Specifically: ?? \"U\"",
+   "failing_line": "r1 := ((x?)++) ?? \"U\""
+  },
+  "verified_at": "2026-12-09 10:08:15"
+ },
+ {
+  "id": "357",
+  "file": "357_array_delete_empty_slot_returns_unset.ahk",
+  "claim": "In v2.1 mode Array.Delete on an empty slot returns no value instead of an empty string, so assigning its result throws UnsetError.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "71894e0d981bbbcf58ec5bd9bc1b8a407529d91f2133e022675caab4de3ba942",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:15"
+ },
+ {
+  "id": "358",
+  "file": "358_array_removeat_empty_slot_returns_unset.ahk",
+  "claim": "In v2.1 mode Array.RemoveAt on an empty slot returns no value instead of an empty string, so assigning its result throws UnsetError.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "cacb16a63a8cd3eaf5b5f008b47f06d39897db99b508b3d45c30ef096ed508aa",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:15"
+ },
+ {
+  "id": "359",
+  "file": "359_array_get_empty_slot_returns_unset.ahk",
+  "claim": "In v2.1 mode Array.Get without a default returns no value for an empty slot instead of throwing UnsetItemError.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Array\\.Get|Array\\.Prototype\\.Get\" in posts, wiki, examples, docs/alpha and qa/tests found no match describing unset return on an empty slot",
+  "sha256": "f5578fc27244c61b9e4dc01b7cc83dcb86347f7e971866b3a0e642babe9a0980",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:15"
+ },
+ {
+  "id": "360",
+  "file": "360_map_delete_missing_returns_unset.ahk",
+  "claim": "In v2.1 mode Map.Delete on a missing key returns no value instead of throwing UnsetItemError.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Map\\.Delete|Map\\.Prototype\\.Delete\" in posts, wiki, examples, docs/alpha and qa/tests found no match describing unset return on a missing key",
+  "sha256": "6ec4162d9f19bd1608d4c50470a209ee18f727572dad2bbb4d543513d7b53588",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:16"
+ },
+ {
+  "id": "361",
+  "file": "361_any_prototype_base_returns_unset.ahk",
+  "claim": "In v2.1 mode reading Any.Prototype.Base returns no value instead of an empty string.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c3402859fcf95c74bbed9aa01de5a5b2c75e1b852323bb8b88b15848c0a026b6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:16"
+ },
+ {
+  "id": "362",
+  "file": "362_inputhook_handlers_unset.ahk",
+  "claim": "In v2.1 mode unassigned InputHook callback properties such as OnEnd and OnChar return no value instead of an empty string.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "5df26cb671075044d7e01f9a6dd55b03b9ca69f39fd41ccd3537768d2f890a3b",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:16"
+ },
+ {
+  "id": "363",
+  "file": "363_handle_lookups_return_unset.ahk",
+  "claim": "In v2.1 mode GuiFromHwnd, GuiCtrlFromHwnd and MenuFromHandle return no value instead of an empty string when given an unowned handle such as 0.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.29.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "a2be20b2a17ff92b5264d0c77f853bd6f6100cacf63bf26041aad0d8ad34dfa6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:17"
+ },
+ {
+  "id": "364",
+  "file": "364_array_bad_index_type_throws_typeerror.ahk",
+  "claim": "In v2.1 mode indexing an Array with a non-numeric string or object throws TypeError instead of IndexError, while numeric strings still convert.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.35.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7e3cb900c5b8141a90c02cebdcb5c3ccfe67e1b9c801c2c49a7abf743fb9c505",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:17"
+ },
+ {
+  "id": "365",
+  "file": "365_array_methods_reject_float_index.ahk",
+  "claim": "In v2.1 mode Array.Has, Array.Delete, Array.InsertAt and Array.RemoveAt all reject a Float index with TypeError where v2.0 truncated it to an integer.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.(Has|Delete|InsertAt|RemoveAt)\\(1\\.0\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "596145fedb92825673956589e2f60e60e9a96578b32439a1c3f56c5e9f2db7fd",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:17"
+ },
+ {
+  "id": "366",
+  "file": "366_map_get_and_delete_reject_float_key.ahk",
+  "claim": "In v2.1 mode Map.Get and Map.Delete throw TypeError for a Float key instead of UnsetItemError, while the equivalent string key remains valid.",
+  "category": "changed-behavior",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.(Get|Delete)\\(1\\.5\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "952b5e7b879217c2980712fe16092e208ca3bdfc0ded387e41c91e438b30037d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:17"
+ },
+ {
+  "id": "367",
+  "file": "367_method_indexing_throws_propertyerror.ahk",
+  "claim": "Indexing a method property such as obj.M[1] throws PropertyError because Func has no __Item, whereas v2.0 threw TypeError.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.37.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "292f377486debde401f19fd59fc16e298a4fd3155ef27348902ad2b4c4b7a7b8",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:18"
+ },
+ {
+  "id": "368",
+  "file": "368_isset_only_final_access_optional.ahk",
+  "claim": "IsSet(o.x.y) makes only the final member optional so a missing intermediate throws PropertyError, and IsSet(arr[i]) still throws IndexError for out-of-bounds or zero indexes.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.37.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "1eacb29649c070456d52648d06ba54ca548b80595354450d3b01fcf6812301bd",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\368_v20.ahk (12) : ==> IsSet requires a variable. Specifically: IsSet(o.x.y)",
+   "failing_line": "try IsSet(o.x.y)"
+  },
+  "verified_at": "2026-12-09 10:08:18"
+ },
+ {
+  "id": "369",
+  "file": "369_dyn_maybe_prop_skips_default_item.ahk",
+  "claim": "Dynamic property access obj.%k?% with an unset key short-circuits to no value without invoking __Item.",
+  "category": "unset",
+  "source": "fork docs/alpha/v2.1-alpha.34.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "31b4798cd0faf51d026fb25b07b5f2b8918bf282f844840a7653520fe69abb0d",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\369_v20.ahk (20) : ==> Syntax error. Specifically: ?? \"miss\"",
+   "failing_line": "r := b.%k?% ?? \"miss\""
+  },
+  "verified_at": "2026-12-09 10:08:18"
+ },
+ {
+  "id": "370",
+  "file": "370_func_expr_in_else_loop_try.ahk",
+  "claim": "Block-bodied function expressions are accepted in the single-statement bodies of else, loop and try.",
+  "category": "syntax",
+  "source": "fork docs/alpha/v2.1-alpha.39.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "db87139a8ba31b1241071dfd5a6903e8bb4181ddccf20b8b9e6cac56eed72661",
+  "min_alpha": 39,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\370_v20.ahk (11) : ==> Return's parameter should be blank except inside a function.",
+   "failing_line": "return \"if\""
+  },
+  "verified_at": "2026-12-09 10:08:19"
+ },
+ {
+  "id": "371",
+  "file": "371_named_func_expr_closure_recursion.ahk",
+  "claim": "A named function expression returned from an outer function captures outer locals as a closure while recursing on its own name and preserving Name.",
+  "category": "syntax",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"return\\s+[A-Z]\\w*\\([^)]*\\)\\s*\\{\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "08f7a044e0f3e7ed523f5427a20d550b53ee74d1d37e13418cf5e3bdb7ac450a",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\371_v20.ahk (13) : ==> Unexpected \"}\"",
+   "failing_line": "}"
+  },
+  "verified_at": "2026-12-09 10:08:19"
+ },
+ {
+  "id": "372",
+  "file": "372_per_module_requires_v20_compat.ahk",
+  "claim": "Placing #Requires AutoHotkey v2.0 inside a #Module gives that module v2.0 compatibility mode (empty-string returns and Float Map keys) while restoring #Requires v2.1 in __Main keeps __Main in v2.1 mode.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"#Module[^\\n]*\\r?\\n#Requires AutoHotkey v2\\.0\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "c25a56f1c402d6c918ddf2fa07fd3b74f2b070a5b17583b215c0e84cd8063362",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\372_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module Legacy",
+   "failing_line": "#Module Legacy"
+  },
+  "verified_at": "2026-12-09 10:08:19"
+ },
+ {
+  "id": "373",
+  "file": "373_func_scoped_requires_v20_reverts.ahk",
+  "claim": "Placing #Requires AutoHotkey v2.0 inside a function puts nested functions declared after it in v2.0 mode (allowing Float Map keys and empty returns) and automatically reverts to v2.1 mode when the enclosing function ends.",
+  "category": "changed-behavior",
+  "source": "fork docs/alpha/v2.1-alpha.34.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "49b5b956b5073a3da1d97595027060eb328f797d4ccb13dfa1017d4ecba13a10",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:20"
+ },
+ {
+  "id": "374",
+  "file": "374_nested_func_inherits_outer_wildcard_over_global.ahk",
+  "claim": "A nested function with no #Import of its own inherits its enclosing function's wildcard #Import over the module's global wildcard import, while module-level code still reads the global import.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "9945c16e94e312d532e3a47d7667ba90f81abd40cb992da2222f381b97548acd",
+  "min_alpha": 39,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\374_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module GlobalM",
+   "failing_line": "#Module GlobalM"
+  },
+  "verified_at": "2026-12-09 10:08:20"
+ },
+ {
+  "id": "375",
+  "file": "375_import_underscore_explicit.ahk",
+  "claim": "Although wildcard imports skip underscore-prefixed module names, an explicit #Import Mod {_name} brings those underscore names into scope.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.31.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "07922fe218fb750c424c813c25e6fcb53b49e39439105d1b51712713d1d018d5",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\375_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module Secret",
+   "failing_line": "#Module Secret"
+  },
+  "verified_at": "2026-12-09 10:08:20"
+ },
+ {
+  "id": "376",
+  "file": "376_import_empty_braces_binds_module_only.ahk",
+  "claim": "#Import Mod {} binds only the Module object into scope without importing any of the module's members.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.20.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c90df6a7a93fa53935e6adc4a5cd5f56a3cf402fcba58f0f5aaa933295ff1fc1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\376_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module ModA",
+   "failing_line": "#Module ModA"
+  },
+  "verified_at": "2026-12-09 10:08:20"
+ },
+ {
+  "id": "377",
+  "file": "377_import_export_wildcard_reexport.ahk",
+  "claim": "#Import Export BaseM {*} re-exports all non-underscore names from BaseM through a facade module while keeping underscore names private.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.24.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "c58b69f638bb764301667bdc557063113b4b125b63e9ceb8e712213251542e19",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\377_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module BaseM",
+   "failing_line": "#Module BaseM"
+  },
+  "verified_at": "2026-12-09 10:08:21"
+ },
+ {
+  "id": "378",
+  "file": "378_module_early_init_a_thisfunc_blank.ahk",
+  "claim": "When a module's body runs early because of a reference inside a function, A_ThisFunc in the module body is blank rather than the calling function's name.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "a4b5a4090c0be50cf83c1d68b38086555a8f073bb6b3ba98cdf06e4a71421ef7",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\378_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module LazyM",
+   "failing_line": "#Module LazyM"
+  },
+  "verified_at": "2026-12-09 10:08:21"
+ },
+ {
+  "id": "379",
+  "file": "379_module_subclass_imported_class_and_struct.ahk",
+  "claim": "Both a class and a struct can extend an imported class or struct alias from another module while preserving super calls, memory layout and is checks.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"#Import.*\\n.*extends|extends.*#Import\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "9ba61d66c411c647dd9216c17ed906faf8ce56d5314c54cf82ad8d21f041e016",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\379_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module TypesM",
+   "failing_line": "#Module TypesM"
+  },
+  "verified_at": "2026-12-09 10:08:21"
+ },
+ {
+  "id": "380",
+  "file": "380_module_ref_method_returns_varref.ahk",
+  "claim": "Calling Module.__Ref(name) directly returns a VarRef (which IsSetRef accepts), unlike Object.__Ref which returns a PropRef.",
+  "category": "module",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"\\.__Ref\\(\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "9a4c5c1c926a3c83acf5bfd5b48b123c2792640dbd99fb6c0c5c19408ada61d1",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\380_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module StoreM",
+   "failing_line": "#Module StoreM"
+  },
+  "verified_at": "2026-12-09 10:08:22"
+ },
+ {
+  "id": "381",
+  "file": "381_module_var_early_direct_assign.ahk",
+  "claim": "Directly assigning an imported module variable (copied := x) in a module that runs earlier triggers the providing module's body before reading x.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "e1a520b988ae13ed645f9ca114cbc2fe4bd136c5c7c62aff802589c59a524ec7",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\381_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module SrcM",
+   "failing_line": "#Module SrcM"
+  },
+  "verified_at": "2026-12-09 10:08:22"
+ },
+ {
+  "id": "382",
+  "file": "382_module_until_last_line.ahk",
+  "claim": "A loop ending with until as the last line of a #Module section loads and executes cleanly.",
+  "category": "module",
+  "source": "fork docs/alpha/v2.1-alpha.32.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "164811f8b0d1ab0ad5f4ba66430bd81e1d1c426fe01b8da6ce7545673a0a63f7",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\382_v20.ahk (8) : ==> This line does not contain a recognized action. Specifically: #Module LoopM",
+   "failing_line": "#Module LoopM"
+  },
+  "verified_at": "2026-12-09 10:08:22"
+ },
+ {
+  "id": "383",
+  "file": "383_props_primitive_and_var_snapshot.ahk",
+  "claim": "Props on a primitive yields an empty enumerator, and Props(v) snapshots the variable's value so reassigning v mid-loop does not switch the enumerated object.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"Props\\(\\d+\\)\" in posts, wiki, examples, docs/alpha and qa/tests found no match; docs/alpha/v2.1-alpha.31.md mentions Props(v) copying v",
+  "sha256": "e24f5c46f3b91ac95c75dbdf5bbed6a06c157050bdc08a0d347de9e77a54e563",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\383_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Props",
+   "failing_line": "for k in Props(42)"
+  },
+  "verified_at": "2026-12-09 10:08:22"
+ },
+ {
+  "id": "384",
+  "file": "384_props_enum_false_getter_not_in_desc.ahk",
+  "claim": "A dynamic getter defined with Enumerable false is omitted by Props while still callable by name, and GetOwnPropDesc omits the Enumerable key from its returned descriptor.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"dHid\\.Enumerable|Enumerable.*GetOwnPropDesc\" in posts, wiki, examples, docs/alpha and qa/tests found no match",
+  "sha256": "33330143d5fec9c40906389e89007ef7e430cd308621c0e1d2473a5486dfcbb6",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 14 tmp\\384_v20.ahk (14) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Props",
+   "failing_line": "for k in Props(o)"
+  },
+  "verified_at": "2026-12-09 10:08:23"
+ },
+ {
+  "id": "385",
+  "file": "385_dllcall_rejects_any_prototype_and_plain_obj.ahk",
+  "claim": "DllCall throws TypeError when passed Any.Prototype for a typed Ptr parameter or a plain object for an IntPtr parameter.",
+  "category": "error",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "0edb58dd572ab6e4e42596a66f09d7d0fab10aed5fd9f3f15c8d74a929054aae",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "tmp\\385_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32 tmp\\385_v20.ahk (13) : ==> Warning: This glob",
+   "failing_line": "try DllCall(\"kernel32\\GetExitCodeProcess\", \"Ptr\", -1, Int32.Ptr, Any.Prototype)"
+  },
+  "verified_at": "2026-12-09 10:08:23"
+ },
+ {
+  "id": "386",
+  "file": "386_callback_float32_and_ptr_in_place_mutate.ahk",
+  "claim": "Typed callbacks support Float32 parameters and return values, and a StructClass.Ptr callback parameter can mutate the caller's struct fields in place.",
+  "category": "builtin",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "grep \"CallbackCreate[^\\n]*\\.Ptr\" in posts, wiki, examples, docs/alpha and qa/tests found no proof mutating caller struct fields in place through a Ptr callback parameter",
+  "sha256": "2d8b4e96582b6e791c754ece2b88621d46704096956c4a056e156c3ad039d89e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\386_v20.ahk (12) : ==> Unexpected \"{\"",
+   "failing_line": "struct Pair2 {"
+  },
+  "verified_at": "2026-12-09 10:08:23"
+ },
+ {
+  "id": "387",
+  "file": "387_callback_derived_struct_inherited_fields_only.ahk",
+  "claim": "CallbackCreate accepts a derived struct class that declares no typed fields of its own (only inherited fields and methods) even before any instance exists.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.38.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "0758ac1e352fc1469f274ae10ab12e7306eb6c0ea41e7a48f8b253c179c25ff9",
+  "min_alpha": 38,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\387_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct Base2 {"
+  },
+  "verified_at": "2026-12-09 10:08:24"
+ },
+ {
+  "id": "388",
+  "file": "388_numput_chained_numeric_classes.ahk",
+  "claim": "NumPut accepts multiple heterogeneous numeric class pairs in a single call and NumGet reads each back with its class.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.34.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "ce1c879e3d0b4c9a0da58a42c2e441f2697ef366e4d631130d00d3f2a53efb78",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 10,
+   "kind": "runtime",
+   "error": "RUNTIME UnsetError: This global variable has not been assigned a value. @line 10 tmp\\388_v20.ahk (10) : ==> Warning: This global variable appears to never be assigned a value. Specifically: Int32 <path>",
+   "failing_line": "NumPut(Int32, -7, Float32, 2.5, Int64, 0x1122334455, buf)"
+  },
+  "verified_at": "2026-12-09 10:08:24"
+ },
+ {
+  "id": "389",
+  "file": "389_ahk_opt_hidden0_overrides_global.ahk",
+  "claim": "ahk_opt Hidden0 suppresses hidden-window detection for a single WinExist call even when DetectHiddenWindows(true) is active, without changing A_DetectHiddenWindows.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.25.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "4e9ddb1a02cd004b04789bdbc99837788739dcd721b5dd930f25d6c49e8fa77e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:24"
+ },
+ {
+  "id": "390",
+  "file": "390_ahk_opt_group_and_regex.ahk",
+  "claim": "ahk_opt Hidden forwards through ahk_group lookups and combines with ahk_opt RegEx without altering global DetectHiddenWindows or TitleMatchMode.",
+  "category": "builtin",
+  "source": "fork docs/alpha/v2.1-alpha.25.md",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "a688578dcaa55df8c86a887f251deb57a619dd20ea8d3178dba437addf93008e",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 14,
+   "kind": "assert",
+   "error": "",
+   "failing_line": ""
+  },
+  "verified_at": "2026-12-09 10:08:25"
+ },
+ {
+  "id": "391",
+  "file": "391_nested_struct_in_class.ahk",
+  "claim": "A struct can be declared nested inside an ordinary class, producing an Outer.Inner Struct subclass.",
+  "category": "struct",
+  "source": "fork examples/alpha37/01_struct_constructors.ahk",
+  "novel": false,
+  "novel_check": "",
+  "sha256": "7eb7b77b3f78ed70cfbc5306b7e08f097445c6943f9c4d8504356463880cd8d3",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\391_v20.ahk (10) : ==> Not a valid method, class or property definition. Specifically: struct Inner { v : Int32 }",
+   "failing_line": "struct Inner {"
+  },
+  "verified_at": "2026-12-09 10:08:25"
+ },
+ {
+  "id": "392",
+  "file": "392_struct_proto_lacks_getownpropdesc.ahk",
+  "claim": "Calling GetOwnPropDesc directly on a struct prototype throws MethodError (unlike an ordinary typed class), so struct field descriptors must be queried via Object.Prototype.GetOwnPropDesc.Call.",
+  "category": "error",
+  "source": "novel",
+  "novel": true,
+  "novel_check": "posts/alpha24-callbacks-unions.md and docs/alpha/v2.1-alpha.24.md call Prototype.GetOwnPropDesc directly on a class; no doc, post, example or qa/test tests that a struct prototype throws MethodError",
+  "sha256": "077d2e655e1ea2a44b490201310015c3b39e9ec25fb53900694f043d5e52ffbb",
+  "min_alpha": 37,
+  "gate": "all",
+  "v20": {
+   "exit": 2,
+   "kind": "load",
+   "error": "tmp\\392_v20.ahk (9) : ==> Unexpected \"{\"",
+   "failing_line": "struct S5 {"
+  },
+  "verified_at": "2026-12-09 10:08:25"
+ }
+]

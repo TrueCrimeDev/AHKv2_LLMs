@@ -1,5 +1,39 @@
 [
  {
+  "slug": "alpha-discovery",
+  "title": "AlphaDiscovery: 279 Verified Differences Between v2.1-alpha and v2.0",
+  "preview_title": "AlphaDiscovery: 279 Verified Differences Between v2.1-alpha and v2.0",
+  "date": "2026-12-29",
+  "description": "AlphaDiscovery is a ledger of things AutoHotkey v2.1-alpha can do that v2.0 cannot. Each claim is a script of 40 lines or fewer that passes on a v2.1-alpha engine and fails on v2.0.21, checked by a verifier with parse, run, mutation and differential gates. The ledger holds 279 verified claims, 115 of them not shown in earlier posts or examples. The post covers how a proof works, results by category, ten findings, the six claims that were wrong, two files of tricks and what was not verified. The proofs, verifier and report are in the repository.",
+  "preview": "279 claims about v2.1-alpha, each proved by a short script that passes on alpha and fails on v2.0.21. The proofs, the verifier and the rejected claims are in the repository.",
+  "tags": [
+   "AutoHotkey v2",
+   "v2.1-alpha",
+   "Structs",
+   "Modules",
+   "Unset",
+   "Research"
+  ],
+  "path": "posts/alpha-discovery.md"
+ },
+ {
+  "slug": "alpha38-examples",
+  "title": "AutoHotkey v2.1-alpha.38: Five Scripts for Open Structures and Buffer Views",
+  "preview_title": "Alpha.38 in Five Scripts: Open Structures, Buffer Views, Pointer Types",
+  "date": "2026-12-29",
+  "description": "One runnable script per alpha.38 change: structs that refer to each other in either order and a layout built from a schema table, PE headers read through struct views on a Buffer, ObjGetDataPtr returning unset for objects without typed data, PWSTR and PSTR field types made with Class(X.Ptr), and three module fixes. Each script is shown with its output and what alpha.37 did. The post also lists the other alpha examples copied from the +Console fork: the alpha.21 and alpha.22 folders, the alpha.29 to alpha.31 walkthroughs and four struct demos.",
+  "preview": "Five tested scripts, one per alpha.38 change, with their output and the alpha.37 behaviour. The fork's alpha.21 and alpha.22 examples and four struct demos are added too.",
+  "tags": [
+   "Alpha Release",
+   "Structs",
+   "Modules",
+   "DllCall",
+   "Examples",
+   "+Console"
+  ],
+  "path": "posts/alpha38-examples.md"
+ },
+ {
   "slug": "december-2026-claude-5-6",
   "title": "Claude Opus 5.6 and Sonnet 5.6 Both Score 102 of 103",
   "preview_title": "Claude Opus 5.6 and Sonnet 5.6 on AHK-Eval, Contract and Repair",
