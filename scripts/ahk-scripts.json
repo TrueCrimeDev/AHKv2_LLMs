@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-30T00:13:27.774Z",
-  "totalScripts": 972,
+  "lastUpdated": "2026-12-30T06:09:03.362Z",
+  "totalScripts": 973,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19956,6 +19956,30 @@
       "forks": 0,
       "owner": "xCrazed",
       "code": "```cpp\n; ============================================\n; Repository: xCrazed/tivimate-wsa-shortcuts\n; ============================================\n; URL: https://github.com/xCrazed/tivimate-wsa-shortcuts\n; Stars: 0 | Forks: 0\n; Last Updated: 12/29/2026\n; License: MIT License\n;\n; Description:\n; Keyboard volume, mute and Back shortcuts for TiviMate on Windows Subsystem for Android (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/xCrazed/tivimate-wsa-shortcuts.git\n;\n; Option 2: Download ZIP\n;   https://github.com/xCrazed/tivimate-wsa-shortcuts/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <tivimate-wsa-shortcuts>\n\n; Example initialization\nclass TivimateWsaShortcutsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"tivimate-wsa-shortcuts loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := TivimateWsaShortcutsExample()\n```"
+    },
+    {
+      "id": "github-1517399727",
+      "title": "bannerlord-editor-autodismiss",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script that answers the Bannerlord Modding Kit editor's startup pop-ups (Safe Mode, content warnings, asserts) so you don't have to click them.",
+      "tags": [
+        "github",
+        "repository",
+        "autohotkey",
+        "bannerlord",
+        "modding",
+        "mount-and-blade-ii-bannerlord",
+        "scene-editor"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-30T00:55:37Z",
+      "lastModified": "2026-12-30T00:55:48Z",
+      "source": "github",
+      "url": "https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss",
+      "stars": 0,
+      "forks": 0,
+      "owner": "fiefevictionnotice",
+      "code": "```cpp\n; ============================================\n; Repository: fiefevictionnotice/bannerlord-editor-autodismiss\n; ============================================\n; URL: https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Other\n;\n; Description:\n; AutoHotkey v2 script that answers the Bannerlord Modding Kit editor's startup pop-ups (Safe Mode, content warnings, asserts) so you don't have to click them.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <bannerlord-editor-autodismiss>\n\n; Example initialization\nclass BannerlordEditorAutodismissExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"bannerlord-editor-autodismiss loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BannerlordEditorAutodismissExample()\n```"
     }
   ]
 }
