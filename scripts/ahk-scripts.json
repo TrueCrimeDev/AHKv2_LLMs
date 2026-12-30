@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-30T06:09:03.362Z",
-  "totalScripts": 973,
+  "lastUpdated": "2026-12-30T12:07:12.380Z",
+  "totalScripts": 974,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19980,6 +19980,31 @@
       "forks": 0,
       "owner": "fiefevictionnotice",
       "code": "```cpp\n; ============================================\n; Repository: fiefevictionnotice/bannerlord-editor-autodismiss\n; ============================================\n; URL: https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Other\n;\n; Description:\n; AutoHotkey v2 script that answers the Bannerlord Modding Kit editor's startup pop-ups (Safe Mode, content warnings, asserts) so you don't have to click them.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fiefevictionnotice/bannerlord-editor-autodismiss/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <bannerlord-editor-autodismiss>\n\n; Example initialization\nclass BannerlordEditorAutodismissExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"bannerlord-editor-autodismiss loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BannerlordEditorAutodismissExample()\n```"
+    },
+    {
+      "id": "github-1118407965",
+      "title": "Always-Available-Microsoft-Teams",
+      "category": "GitHub Repository",
+      "description": "Keep your Microsoft Teams status active (green) on Windows: a small AutoHotkey v2 auto-clicker with a GUI, adjustable interval and hotkeys.",
+      "tags": [
+        "github",
+        "repository",
+        "auto-clicker",
+        "autohotkey",
+        "autohotkey-v2",
+        "keep-alive",
+        "microsoft-teams",
+        "ms-teams"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2025-12-17T17:53:44Z",
+      "lastModified": "2026-12-30T10:31:37Z",
+      "source": "github",
+      "url": "https://github.com/vipparla2002/Always-Available-Microsoft-Teams",
+      "stars": 0,
+      "forks": 0,
+      "owner": "vipparla2002",
+      "code": "```cpp\n; ============================================\n; Repository: vipparla2002/Always-Available-Microsoft-Teams\n; ============================================\n; URL: https://github.com/vipparla2002/Always-Available-Microsoft-Teams\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Not specified\n;\n; Description:\n; Keep your Microsoft Teams status active (green) on Windows: a small AutoHotkey v2 auto-clicker with a GUI, adjustable interval and hotkeys.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/vipparla2002/Always-Available-Microsoft-Teams.git\n;\n; Option 2: Download ZIP\n;   https://github.com/vipparla2002/Always-Available-Microsoft-Teams/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Always-Available-Microsoft-Teams>\n\n; Example initialization\nclass AlwaysAvailableMicrosoftTeamsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Always-Available-Microsoft-Teams loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AlwaysAvailableMicrosoftTeamsExample()\n```"
     }
   ]
 }
