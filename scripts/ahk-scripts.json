@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-30T12:07:12.380Z",
-  "totalScripts": 974,
+  "lastUpdated": "2026-12-30T18:05:47.414Z",
+  "totalScripts": 976,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -20005,6 +20005,44 @@
       "forks": 0,
       "owner": "vipparla2002",
       "code": "```cpp\n; ============================================\n; Repository: vipparla2002/Always-Available-Microsoft-Teams\n; ============================================\n; URL: https://github.com/vipparla2002/Always-Available-Microsoft-Teams\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Not specified\n;\n; Description:\n; Keep your Microsoft Teams status active (green) on Windows: a small AutoHotkey v2 auto-clicker with a GUI, adjustable interval and hotkeys.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/vipparla2002/Always-Available-Microsoft-Teams.git\n;\n; Option 2: Download ZIP\n;   https://github.com/vipparla2002/Always-Available-Microsoft-Teams/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Always-Available-Microsoft-Teams>\n\n; Example initialization\nclass AlwaysAvailableMicrosoftTeamsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Always-Available-Microsoft-Teams loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AlwaysAvailableMicrosoftTeamsExample()\n```"
+    },
+    {
+      "id": "github-1518259343",
+      "title": "X-Air_KeyMidi_DEMO",
+      "category": "GitHub Repository",
+      "description": "Open-source AutoHotkey v2 script for controlling Behringer X-Air (XR12/XR16/XR18) mixers via MIDI controllers (like KORG nanoKONTROL) and PC keyboard, with visual faders, EQ, and smooth soft takeover.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-30T15:12:58Z",
+      "lastModified": "2026-12-30T15:23:48Z",
+      "source": "github",
+      "url": "https://github.com/zap50968-sketch/X-Air_KeyMidi_DEMO",
+      "stars": 0,
+      "forks": 0,
+      "owner": "zap50968-sketch",
+      "code": "```cpp\n; ============================================\n; Repository: zap50968-sketch/X-Air_KeyMidi_DEMO\n; ============================================\n; URL: https://github.com/zap50968-sketch/X-Air_KeyMidi_DEMO\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Not specified\n;\n; Description:\n; Open-source AutoHotkey v2 script for controlling Behringer X-Air (XR12/XR16/XR18) mixers via MIDI controllers (like KORG nanoKONTROL) and PC keyboard, with visual faders, EQ, and smooth soft takeover.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/zap50968-sketch/X-Air_KeyMidi_DEMO.git\n;\n; Option 2: Download ZIP\n;   https://github.com/zap50968-sketch/X-Air_KeyMidi_DEMO/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <X-Air_KeyMidi_DEMO>\n\n; Example initialization\nclass XAirKeymidiDemoExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"X-Air_KeyMidi_DEMO loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := XAirKeymidiDemoExample()\n```"
+    },
+    {
+      "id": "github-1507085919",
+      "title": "alt-copy-paste",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 shortcuts for Windows with Left Alt and input language switching.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-22T12:18:13Z",
+      "lastModified": "2026-12-30T12:29:15Z",
+      "source": "github",
+      "url": "https://github.com/Gribbirg/alt-copy-paste",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Gribbirg",
+      "code": "```cpp\n; ============================================\n; Repository: Gribbirg/alt-copy-paste\n; ============================================\n; URL: https://github.com/Gribbirg/alt-copy-paste\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 shortcuts for Windows with Left Alt and input language switching.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Gribbirg/alt-copy-paste.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Gribbirg/alt-copy-paste/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <alt-copy-paste>\n\n; Example initialization\nclass AltCopyPasteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"alt-copy-paste loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AltCopyPasteExample()\n```"
     }
   ]
 }
