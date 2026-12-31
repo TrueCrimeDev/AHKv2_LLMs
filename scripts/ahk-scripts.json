@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-31T00:13:05.779Z",
-  "totalScripts": 977,
+  "lastUpdated": "2026-12-31T06:09:00.152Z",
+  "totalScripts": 980,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -19589,13 +19589,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-27T06:38:28Z",
-      "lastModified": "2026-12-27T06:45:37Z",
+      "lastModified": "2026-12-31T04:45:52Z",
       "source": "github",
       "url": "https://github.com/atherls/Atherls-Macro",
       "stars": 0,
       "forks": 0,
       "owner": "atherls",
-      "code": "```cpp\n; ============================================\n; Repository: atherls/Atherls-Macro\n; ============================================\n; URL: https://github.com/atherls/Atherls-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/27/2026\n; License: Not specified\n;\n; Description:\n; An AutoHotkey v2 macro for Anime Dimensions Simulator featuring automated raids, infinite mode, dimensions and Discord webhooks.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/atherls/Atherls-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/atherls/Atherls-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Atherls-Macro>\n\n; Example initialization\nclass AtherlsMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Atherls-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AtherlsMacroExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: atherls/Atherls-Macro\n; ============================================\n; URL: https://github.com/atherls/Atherls-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Not specified\n;\n; Description:\n; An AutoHotkey v2 macro for Anime Dimensions Simulator featuring automated raids, infinite mode, dimensions and Discord webhooks.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/atherls/Atherls-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/atherls/Atherls-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Atherls-Macro>\n\n; Example initialization\nclass AtherlsMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Atherls-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AtherlsMacroExample()\n```"
     },
     {
       "id": "github-1514031342",
@@ -20062,6 +20062,63 @@
       "forks": 0,
       "owner": "ZachCoder888",
       "code": "```cpp\n; ============================================\n; Repository: ZachCoder888/CSOL-Idle-Plugin\n; ============================================\n; URL: https://github.com/ZachCoder888/CSOL-Idle-Plugin\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Not specified\n;\n; Description:\n; Windows control panel for CSOL with movement controls, timers and HUD kill tracking. AutoHotkey v2 · English / 简体中文\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ZachCoder888/CSOL-Idle-Plugin.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ZachCoder888/CSOL-Idle-Plugin/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CSOL-Idle-Plugin>\n\n; Example initialization\nclass CsolIdlePluginExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CSOL-Idle-Plugin loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CsolIdlePluginExample()\n```"
+    },
+    {
+      "id": "github-1519073211",
+      "title": "autohotkey-tools",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 scripts: a dead-key remapper and a game dialogue auto-advance",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-31T06:00:50Z",
+      "lastModified": "2026-12-31T06:00:59Z",
+      "source": "github",
+      "url": "https://github.com/phumapanther/autohotkey-tools",
+      "stars": 0,
+      "forks": 0,
+      "owner": "phumapanther",
+      "code": "```cpp\n; ============================================\n; Repository: phumapanther/autohotkey-tools\n; ============================================\n; URL: https://github.com/phumapanther/autohotkey-tools\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Other\n;\n; Description:\n; AutoHotkey v2 scripts: a dead-key remapper and a game dialogue auto-advance\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/phumapanther/autohotkey-tools.git\n;\n; Option 2: Download ZIP\n;   https://github.com/phumapanther/autohotkey-tools/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <autohotkey-tools>\n\n; Example initialization\nclass AutohotkeyToolsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"autohotkey-tools loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutohotkeyToolsExample()\n```"
+    },
+    {
+      "id": "github-1518938749",
+      "title": "hover-dots",
+      "category": "GitHub Repository",
+      "description": "Windows 桌面悬浮圆点控制器（AutoHotkey v2）",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-31T03:17:56Z",
+      "lastModified": "2026-12-31T03:18:28Z",
+      "source": "github",
+      "url": "https://github.com/kevin-chen-2022/hover-dots",
+      "stars": 0,
+      "forks": 0,
+      "owner": "kevin-chen-2022",
+      "code": "```cpp\n; ============================================\n; Repository: kevin-chen-2022/hover-dots\n; ============================================\n; URL: https://github.com/kevin-chen-2022/hover-dots\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Not specified\n;\n; Description:\n; Windows 桌面悬浮圆点控制器（AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/kevin-chen-2022/hover-dots.git\n;\n; Option 2: Download ZIP\n;   https://github.com/kevin-chen-2022/hover-dots/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <hover-dots>\n\n; Example initialization\nclass HoverDotsExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"hover-dots loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := HoverDotsExample()\n```"
+    },
+    {
+      "id": "github-1518899280",
+      "title": "8bitdo-ultimate-2c-media-control",
+      "category": "GitHub Repository",
+      "description": "Control background media playback and system volume on Windows using 8BitDo Ultimate 2C L4/R4 buttons (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-31T02:26:33Z",
+      "lastModified": "2026-12-31T02:28:11Z",
+      "source": "github",
+      "url": "https://github.com/crearif/8bitdo-ultimate-2c-media-control",
+      "stars": 0,
+      "forks": 0,
+      "owner": "crearif",
+      "code": "```cpp\n; ============================================\n; Repository: crearif/8bitdo-ultimate-2c-media-control\n; ============================================\n; URL: https://github.com/crearif/8bitdo-ultimate-2c-media-control\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: MIT License\n;\n; Description:\n; Control background media playback and system volume on Windows using 8BitDo Ultimate 2C L4/R4 buttons (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/crearif/8bitdo-ultimate-2c-media-control.git\n;\n; Option 2: Download ZIP\n;   https://github.com/crearif/8bitdo-ultimate-2c-media-control/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <8bitdo-ultimate-2c-media-control>\n\n; Example initialization\nclass 8bitdoUltimate2cMediaControlExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"8bitdo-ultimate-2c-media-control loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := 8bitdoUltimate2cMediaControlExample()\n```"
     }
   ]
 }
