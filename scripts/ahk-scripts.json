@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-31T06:09:00.152Z",
-  "totalScripts": 980,
+  "lastUpdated": "2026-12-31T12:07:15.448Z",
+  "totalScripts": 982,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -11690,13 +11690,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-10-06T05:28:55Z",
-      "lastModified": "2026-12-28T04:00:21Z",
+      "lastModified": "2026-12-31T10:59:49Z",
       "source": "github",
       "url": "https://github.com/ryanduguid/au-accounting-hotkeys",
       "stars": 0,
       "forks": 0,
       "owner": "ryanduguid",
-      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/28/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: ryanduguid/au-accounting-hotkeys\n; ============================================\n; URL: https://github.com/ryanduguid/au-accounting-hotkeys\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Apache License 2.0\n;\n; Description:\n; Windows AutoHotkey v2 shortcuts for Australian accountants: financial-year dates, a searchable picker of period labels, ABN and ACN formatting, and draft workpaper snippets.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ryanduguid/au-accounting-hotkeys.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ryanduguid/au-accounting-hotkeys/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <au-accounting-hotkeys>\n\n; Example initialization\nclass AuAccountingHotkeysExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"au-accounting-hotkeys loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AuAccountingHotkeysExample()\n```"
     },
     {
       "id": "github-1406750718",
@@ -18312,13 +18312,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-29T01:43:21Z",
+      "lastModified": "2026-12-31T12:05:04Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
-      "stars": 4,
-      "forks": 0,
+      "stars": 5,
+      "forks": 2,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 4 | Forks: 0\n; Last Updated: 12/29/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 5 | Forks: 2\n; Last Updated: 12/31/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     },
     {
       "id": "github-1496761742",
@@ -20119,6 +20119,44 @@
       "forks": 0,
       "owner": "crearif",
       "code": "```cpp\n; ============================================\n; Repository: crearif/8bitdo-ultimate-2c-media-control\n; ============================================\n; URL: https://github.com/crearif/8bitdo-ultimate-2c-media-control\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: MIT License\n;\n; Description:\n; Control background media playback and system volume on Windows using 8BitDo Ultimate 2C L4/R4 buttons (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/crearif/8bitdo-ultimate-2c-media-control.git\n;\n; Option 2: Download ZIP\n;   https://github.com/crearif/8bitdo-ultimate-2c-media-control/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <8bitdo-ultimate-2c-media-control>\n\n; Example initialization\nclass 8bitdoUltimate2cMediaControlExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"8bitdo-ultimate-2c-media-control loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := 8bitdoUltimate2cMediaControlExample()\n```"
+    },
+    {
+      "id": "github-1519211626",
+      "title": "AutoClicker",
+      "category": "GitHub Repository",
+      "description": "automatic mouse clicker（AutoHotkey v2 / Portable）",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-31T08:28:12Z",
+      "lastModified": "2026-12-31T08:47:51Z",
+      "source": "github",
+      "url": "https://github.com/DanielLam1111/AutoClicker",
+      "stars": 0,
+      "forks": 0,
+      "owner": "DanielLam1111",
+      "code": "```cpp\n; ============================================\n; Repository: DanielLam1111/AutoClicker\n; ============================================\n; URL: https://github.com/DanielLam1111/AutoClicker\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Not specified\n;\n; Description:\n; automatic mouse clicker（AutoHotkey v2 / Portable）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/DanielLam1111/AutoClicker.git\n;\n; Option 2: Download ZIP\n;   https://github.com/DanielLam1111/AutoClicker/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AutoClicker>\n\n; Example initialization\nclass AutoclickerExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AutoClicker loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AutoclickerExample()\n```"
+    },
+    {
+      "id": "github-1519248780",
+      "title": "AppVolumeKnob",
+      "category": "GitHub Repository",
+      "description": "Make your keyboard's volume knob control the focused app's volume on Windows (AutoHotkey v2)",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-31T09:05:47Z",
+      "lastModified": "2026-12-31T09:10:26Z",
+      "source": "github",
+      "url": "https://github.com/ESSAN-del/AppVolumeKnob",
+      "stars": 2,
+      "forks": 0,
+      "owner": "ESSAN-del",
+      "code": "```cpp\n; ============================================\n; Repository: ESSAN-del/AppVolumeKnob\n; ============================================\n; URL: https://github.com/ESSAN-del/AppVolumeKnob\n; Stars: 2 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Not specified\n;\n; Description:\n; Make your keyboard's volume knob control the focused app's volume on Windows (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ESSAN-del/AppVolumeKnob.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ESSAN-del/AppVolumeKnob/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AppVolumeKnob>\n\n; Example initialization\nclass AppvolumeknobExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AppVolumeKnob loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AppvolumeknobExample()\n```"
     }
   ]
 }
