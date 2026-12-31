@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-30T18:05:47.414Z",
-  "totalScripts": 976,
+  "lastUpdated": "2026-12-31T00:13:05.779Z",
+  "totalScripts": 977,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -2671,13 +2671,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-02-11T10:06:59Z",
-      "lastModified": "2026-12-03T16:13:38Z",
+      "lastModified": "2026-12-26T20:24:37Z",
       "source": "github",
       "url": "https://github.com/CYoJkoY/CapsLock-",
-      "stars": 12,
+      "stars": 13,
       "forks": 0,
       "owner": "CYoJkoY",
-      "code": "```cpp\n; ============================================\n; Repository: CYoJkoY/CapsLock-\n; ============================================\n; URL: https://github.com/CYoJkoY/CapsLock-\n; Stars: 12 | Forks: 0\n; Last Updated: 12/3/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; A lightweight AutoHotkey v2 script to supercharge your CapsLock key. Includes navigation shortcuts, window management, transparency control, and auto-start management.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/CYoJkoY/CapsLock-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/CYoJkoY/CapsLock-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapsLock->\n\n; Example initialization\nclass CapslockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapsLock- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslockExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: CYoJkoY/CapsLock-\n; ============================================\n; URL: https://github.com/CYoJkoY/CapsLock-\n; Stars: 13 | Forks: 0\n; Last Updated: 12/26/2026\n; License: GNU General Public License v3.0\n;\n; Description:\n; A lightweight AutoHotkey v2 script to supercharge your CapsLock key. Includes navigation shortcuts, window management, transparency control, and auto-start management.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/CYoJkoY/CapsLock-.git\n;\n; Option 2: Download ZIP\n;   https://github.com/CYoJkoY/CapsLock-/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CapsLock->\n\n; Example initialization\nclass CapslockExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CapsLock- loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CapslockExample()\n```"
     },
     {
       "id": "github-1155505060",
@@ -20043,6 +20043,25 @@
       "forks": 0,
       "owner": "Gribbirg",
       "code": "```cpp\n; ============================================\n; Repository: Gribbirg/alt-copy-paste\n; ============================================\n; URL: https://github.com/Gribbirg/alt-copy-paste\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 shortcuts for Windows with Left Alt and input language switching.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Gribbirg/alt-copy-paste.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Gribbirg/alt-copy-paste/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <alt-copy-paste>\n\n; Example initialization\nclass AltCopyPasteExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"alt-copy-paste loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AltCopyPasteExample()\n```"
+    },
+    {
+      "id": "github-1518599854",
+      "title": "CSOL-Idle-Plugin",
+      "category": "GitHub Repository",
+      "description": "Windows control panel for CSOL with movement controls, timers and HUD kill tracking. AutoHotkey v2 · English / 简体中文",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-30T20:13:14Z",
+      "lastModified": "2026-12-30T20:15:10Z",
+      "source": "github",
+      "url": "https://github.com/ZachCoder888/CSOL-Idle-Plugin",
+      "stars": 0,
+      "forks": 0,
+      "owner": "ZachCoder888",
+      "code": "```cpp\n; ============================================\n; Repository: ZachCoder888/CSOL-Idle-Plugin\n; ============================================\n; URL: https://github.com/ZachCoder888/CSOL-Idle-Plugin\n; Stars: 0 | Forks: 0\n; Last Updated: 12/30/2026\n; License: Not specified\n;\n; Description:\n; Windows control panel for CSOL with movement controls, timers and HUD kill tracking. AutoHotkey v2 · English / 简体中文\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ZachCoder888/CSOL-Idle-Plugin.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ZachCoder888/CSOL-Idle-Plugin/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <CSOL-Idle-Plugin>\n\n; Example initialization\nclass CsolIdlePluginExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"CSOL-Idle-Plugin loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CsolIdlePluginExample()\n```"
     }
   ]
 }
