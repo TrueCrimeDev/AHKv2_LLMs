@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2027-01-01T00:14:55.947Z",
-  "totalScripts": 983,
+  "lastUpdated": "2027-01-01T06:09:20.887Z",
+  "totalScripts": 987,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -20176,6 +20176,82 @@
       "forks": 0,
       "owner": "sandraschi",
       "code": "```cpp\n; ============================================\n; Repository: sandraschi/ahkcraft\n; ============================================\n; URL: https://github.com/sandraschi/ahkcraft\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Apache License 2.0\n;\n; Description:\n; Library window, checker and command line for AutoHotkey v2 scripts. Windows, written in Rust.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/sandraschi/ahkcraft.git\n;\n; Option 2: Download ZIP\n;   https://github.com/sandraschi/ahkcraft/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahkcraft>\n\n; Example initialization\nclass AhkcraftExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahkcraft loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkcraftExample()\n```"
+    },
+    {
+      "id": "github-1520161389",
+      "title": "liu-auto",
+      "category": "GitHub Repository",
+      "description": "無蝦米自動中英切換：停在中文模式直接打，英文字自動變英文（AutoHotkey v2）",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-01T04:08:40Z",
+      "lastModified": "2027-01-01T04:08:49Z",
+      "source": "github",
+      "url": "https://github.com/maotou316/liu-auto",
+      "stars": 0,
+      "forks": 0,
+      "owner": "maotou316",
+      "code": "```cpp\n; ============================================\n; Repository: maotou316/liu-auto\n; ============================================\n; URL: https://github.com/maotou316/liu-auto\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: MIT License\n;\n; Description:\n; 無蝦米自動中英切換：停在中文模式直接打，英文字自動變英文（AutoHotkey v2）\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/maotou316/liu-auto.git\n;\n; Option 2: Download ZIP\n;   https://github.com/maotou316/liu-auto/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <liu-auto>\n\n; Example initialization\nclass LiuAutoExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"liu-auto loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := LiuAutoExample()\n```"
+    },
+    {
+      "id": "github-1520159705",
+      "title": "Blade-Ball-Macro",
+      "category": "GitHub Repository",
+      "description": "Blade Ball auto clicker and macro recorder with a custom UI, built in AutoHotkey v2.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-01T04:05:35Z",
+      "lastModified": "2027-01-01T04:06:17Z",
+      "source": "github",
+      "url": "https://github.com/Riken-creates/Blade-Ball-Macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "Riken-creates",
+      "code": "```cpp\n; ============================================\n; Repository: Riken-creates/Blade-Ball-Macro\n; ============================================\n; URL: https://github.com/Riken-creates/Blade-Ball-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: MIT License\n;\n; Description:\n; Blade Ball auto clicker and macro recorder with a custom UI, built in AutoHotkey v2.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/Riken-creates/Blade-Ball-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/Riken-creates/Blade-Ball-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Blade-Ball-Macro>\n\n; Example initialization\nclass BladeBallMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Blade-Ball-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := BladeBallMacroExample()\n```"
+    },
+    {
+      "id": "github-1520140367",
+      "title": "WinVimKR",
+      "category": "GitHub Repository",
+      "description": "Windows 앱에서 이동·선택·편집·검색을 위한 Vim 단축키와 한영 모드 표시 · Vim shortcuts for navigation, selection, editing and search across Windows apps, with Korean IME support (AutoHotkey v2).",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-01T03:30:25Z",
+      "lastModified": "2027-01-01T03:42:21Z",
+      "source": "github",
+      "url": "https://github.com/popomany/WinVimKR",
+      "stars": 0,
+      "forks": 0,
+      "owner": "popomany",
+      "code": "```cpp\n; ============================================\n; Repository: popomany/WinVimKR\n; ============================================\n; URL: https://github.com/popomany/WinVimKR\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: MIT License\n;\n; Description:\n; Windows 앱에서 이동·선택·편집·검색을 위한 Vim 단축키와 한영 모드 표시 · Vim shortcuts for navigation, selection, editing and search across Windows apps, with Korean IME support (AutoHotkey v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/popomany/WinVimKR.git\n;\n; Option 2: Download ZIP\n;   https://github.com/popomany/WinVimKR/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <WinVimKR>\n\n; Example initialization\nclass WinvimkrExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"WinVimKR loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := WinvimkrExample()\n```"
+    },
+    {
+      "id": "github-1520061056",
+      "title": "Fantastic-Frontier-Fishing-Macro",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 fishing macro for Fantastic Frontier (Roblox). Auto casts and reels, keeps rare fish and treasure chests, and drops the rest. Windows only.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-01T01:00:27Z",
+      "lastModified": "2027-01-01T01:02:21Z",
+      "source": "github",
+      "url": "https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro",
+      "stars": 0,
+      "forks": 0,
+      "owner": "QuinnPM",
+      "code": "```cpp\n; ============================================\n; Repository: QuinnPM/Fantastic-Frontier-Fishing-Macro\n; ============================================\n; URL: https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 fishing macro for Fantastic Frontier (Roblox). Auto casts and reels, keeps rare fish and treasure chests, and drops the rest. Windows only.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Fantastic-Frontier-Fishing-Macro>\n\n; Example initialization\nclass FantasticFrontierFishingMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Fantastic-Frontier-Fishing-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := FantasticFrontierFishingMacroExample()\n```"
     }
   ]
 }
