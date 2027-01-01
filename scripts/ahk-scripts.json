@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-31T18:05:43.412Z",
-  "totalScripts": 982,
+  "lastUpdated": "2027-01-01T00:14:55.947Z",
+  "totalScripts": 983,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -20157,6 +20157,25 @@
       "forks": 0,
       "owner": "ESSAN-del",
       "code": "```cpp\n; ============================================\n; Repository: ESSAN-del/AppVolumeKnob\n; ============================================\n; URL: https://github.com/ESSAN-del/AppVolumeKnob\n; Stars: 2 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Not specified\n;\n; Description:\n; Make your keyboard's volume knob control the focused app's volume on Windows (AutoHotkey v2)\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/ESSAN-del/AppVolumeKnob.git\n;\n; Option 2: Download ZIP\n;   https://github.com/ESSAN-del/AppVolumeKnob/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <AppVolumeKnob>\n\n; Example initialization\nclass AppvolumeknobExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"AppVolumeKnob loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AppvolumeknobExample()\n```"
+    },
+    {
+      "id": "github-1488432414",
+      "title": "ahkcraft",
+      "category": "GitHub Repository",
+      "description": "Library window, checker and command line for AutoHotkey v2 scripts. Windows, written in Rust.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2026-12-08T12:27:57Z",
+      "lastModified": "2026-12-31T21:18:31Z",
+      "source": "github",
+      "url": "https://github.com/sandraschi/ahkcraft",
+      "stars": 0,
+      "forks": 0,
+      "owner": "sandraschi",
+      "code": "```cpp\n; ============================================\n; Repository: sandraschi/ahkcraft\n; ============================================\n; URL: https://github.com/sandraschi/ahkcraft\n; Stars: 0 | Forks: 0\n; Last Updated: 12/31/2026\n; License: Apache License 2.0\n;\n; Description:\n; Library window, checker and command line for AutoHotkey v2 scripts. Windows, written in Rust.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/sandraschi/ahkcraft.git\n;\n; Option 2: Download ZIP\n;   https://github.com/sandraschi/ahkcraft/archive/refs/heads/master.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ahkcraft>\n\n; Example initialization\nclass AhkcraftExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ahkcraft loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := AhkcraftExample()\n```"
     }
   ]
 }
