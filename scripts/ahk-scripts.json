@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2027-01-01T06:09:20.887Z",
-  "totalScripts": 987,
+  "lastUpdated": "2027-01-01T12:07:24.534Z",
+  "totalScripts": 988,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -18312,13 +18312,13 @@
       ],
       "difficulty": "varies",
       "dateAdded": "2026-12-15T07:03:23Z",
-      "lastModified": "2026-12-31T12:05:04Z",
+      "lastModified": "2027-01-01T11:57:57Z",
       "source": "github",
       "url": "https://github.com/fuyumura2ono/Stockfisch",
       "stars": 5,
       "forks": 2,
       "owner": "fuyumura2ono",
-      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 5 | Forks: 2\n; Last Updated: 12/31/2026\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
+      "code": "```cpp\n; ============================================\n; Repository: fuyumura2ono/Stockfisch\n; ============================================\n; URL: https://github.com/fuyumura2ono/Stockfisch\n; Stars: 5 | Forks: 2\n; Last Updated: 1/1/2027\n; License: GNU Affero General Public License v3.0\n;\n; Description:\n; Open-source read-only memory macro for Roblox Fisch — Auto Terminus, Hunt Tracker, Stellarwave, Lullaby, Nevermoor, Wishkeeper, Auto Harpoon & frosted-glass Material 3 UI (AHK v2).\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/fuyumura2ono/Stockfisch.git\n;\n; Option 2: Download ZIP\n;   https://github.com/fuyumura2ono/Stockfisch/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Stockfisch>\n\n; Example initialization\nclass StockfischExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Stockfisch loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := StockfischExample()\n```"
     },
     {
       "id": "github-1496761742",
@@ -20252,6 +20252,25 @@
       "forks": 0,
       "owner": "QuinnPM",
       "code": "```cpp\n; ============================================\n; Repository: QuinnPM/Fantastic-Frontier-Fishing-Macro\n; ============================================\n; URL: https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: Not specified\n;\n; Description:\n; AutoHotkey v2 fishing macro for Fantastic Frontier (Roblox). Auto casts and reels, keeps rare fish and treasure chests, and drops the rest. Windows only.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro.git\n;\n; Option 2: Download ZIP\n;   https://github.com/QuinnPM/Fantastic-Frontier-Fishing-Macro/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <Fantastic-Frontier-Fishing-Macro>\n\n; Example initialization\nclass FantasticFrontierFishingMacroExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"Fantastic-Frontier-Fishing-Macro loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := FantasticFrontierFishingMacroExample()\n```"
+    },
+    {
+      "id": "github-1520389431",
+      "title": "catia-sw-mouse",
+      "category": "GitHub Repository",
+      "description": "在 CATIA V5 中使用 SOLIDWORKS 风格的鼠标操作。支持自定义手势、快速缩放、视图旋转和特征树滚动。Windows · AutoHotkey v2",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-01T09:57:56Z",
+      "lastModified": "2027-01-01T09:58:18Z",
+      "source": "github",
+      "url": "https://github.com/WHKLY/catia-sw-mouse",
+      "stars": 0,
+      "forks": 0,
+      "owner": "WHKLY",
+      "code": "```cpp\n; ============================================\n; Repository: WHKLY/catia-sw-mouse\n; ============================================\n; URL: https://github.com/WHKLY/catia-sw-mouse\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: MIT License\n;\n; Description:\n; 在 CATIA V5 中使用 SOLIDWORKS 风格的鼠标操作。支持自定义手势、快速缩放、视图旋转和特征树滚动。Windows · AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/WHKLY/catia-sw-mouse.git\n;\n; Option 2: Download ZIP\n;   https://github.com/WHKLY/catia-sw-mouse/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <catia-sw-mouse>\n\n; Example initialization\nclass CatiaSwMouseExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"catia-sw-mouse loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CatiaSwMouseExample()\n```"
     }
   ]
 }
