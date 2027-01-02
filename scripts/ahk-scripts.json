@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2027-01-02T00:12:29.283Z",
-  "totalScripts": 988,
+  "lastUpdated": "2027-01-02T06:07:53.829Z",
+  "totalScripts": 990,
   "categories": [
     "GUI",
     "Hotkeys",
@@ -20271,6 +20271,44 @@
       "forks": 0,
       "owner": "WHKLY",
       "code": "```cpp\n; ============================================\n; Repository: WHKLY/catia-sw-mouse\n; ============================================\n; URL: https://github.com/WHKLY/catia-sw-mouse\n; Stars: 0 | Forks: 0\n; Last Updated: 1/1/2027\n; License: MIT License\n;\n; Description:\n; 在 CATIA V5 中使用 SOLIDWORKS 风格的鼠标操作。支持自定义手势、快速缩放、视图旋转和特征树滚动。Windows · AutoHotkey v2\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/WHKLY/catia-sw-mouse.git\n;\n; Option 2: Download ZIP\n;   https://github.com/WHKLY/catia-sw-mouse/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <catia-sw-mouse>\n\n; Example initialization\nclass CatiaSwMouseExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"catia-sw-mouse loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := CatiaSwMouseExample()\n```"
+    },
+    {
+      "id": "github-1521357222",
+      "title": "screen-rotator",
+      "category": "GitHub Repository",
+      "description": "AutoHotkey v2 script to rotate the monitor under the mouse cursor with Ctrl+Win+R",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-02T05:35:09Z",
+      "lastModified": "2027-01-02T05:35:28Z",
+      "source": "github",
+      "url": "https://github.com/joiger/screen-rotator",
+      "stars": 0,
+      "forks": 0,
+      "owner": "joiger",
+      "code": "```cpp\n; ============================================\n; Repository: joiger/screen-rotator\n; ============================================\n; URL: https://github.com/joiger/screen-rotator\n; Stars: 0 | Forks: 0\n; Last Updated: 1/2/2027\n; License: MIT License\n;\n; Description:\n; AutoHotkey v2 script to rotate the monitor under the mouse cursor with Ctrl+Win+R\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/joiger/screen-rotator.git\n;\n; Option 2: Download ZIP\n;   https://github.com/joiger/screen-rotator/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <screen-rotator>\n\n; Example initialization\nclass ScreenRotatorExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"screen-rotator loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ScreenRotatorExample()\n```"
+    },
+    {
+      "id": "github-1520747824",
+      "title": "ContentCapture-Pro-Public",
+      "category": "GitHub Repository",
+      "description": "Save web pages and notes under short names, then type the name to paste them anywhere. A free Windows tool built with AutoHotkey v2, with social sharing and one-key title-case cleanup. Test version.",
+      "tags": [
+        "github",
+        "repository"
+      ],
+      "difficulty": "varies",
+      "dateAdded": "2027-01-01T16:34:29Z",
+      "lastModified": "2027-01-02T01:22:11Z",
+      "source": "github",
+      "url": "https://github.com/smogmanus1/ContentCapture-Pro-Public",
+      "stars": 0,
+      "forks": 0,
+      "owner": "smogmanus1",
+      "code": "```cpp\n; ============================================\n; Repository: smogmanus1/ContentCapture-Pro-Public\n; ============================================\n; URL: https://github.com/smogmanus1/ContentCapture-Pro-Public\n; Stars: 0 | Forks: 0\n; Last Updated: 1/2/2027\n; License: MIT License\n;\n; Description:\n; Save web pages and notes under short names, then type the name to paste them anywhere. A free Windows tool built with AutoHotkey v2, with social sharing and one-key title-case cleanup. Test version.\n;\n; ============================================\n; INSTALLATION\n; ============================================\n; Option 1: Clone the repository\n;   git clone https://github.com/smogmanus1/ContentCapture-Pro-Public.git\n;\n; Option 2: Download ZIP\n;   https://github.com/smogmanus1/ContentCapture-Pro-Public/archive/refs/heads/main.zip\n;\n; ============================================\n; USAGE EXAMPLE\n; ============================================\n#Requires AutoHotkey v2.0\n\n; Include the library (adjust path as needed)\n; #Include <ContentCapture-Pro-Public>\n\n; Example initialization\nclass ContentcaptureProPublicExample {\n    __New() {\n        ; Initialize the library\n        ; Refer to repository README for specific usage\n        MsgBox(\"ContentCapture-Pro-Public loaded successfully!\")\n    }\n}\n\n; Uncomment to run:\n; app := ContentcaptureProPublicExample()\n```"
     }
   ]
 }
