@@ -218,6 +218,46 @@ kbd,
   background: var(--accent);
 }
 
+/* Reference dropdown. Below the menu breakpoint its links join the plain list. */
+.nav-group { position: relative; }
+.nav-group-toggle { border: 0; background: none; font-family: inherit; font-feature-settings: inherit; line-height: inherit; cursor: pointer; }
+.nav-chevron { width: 13px; height: 13px; color: var(--text-muted); transition: transform 0.15s; }
+.nav-group-toggle[aria-expanded="true"] .nav-chevron { transform: rotate(180deg); }
+
+@media (min-width: 740.02px) {
+  .nav-group { display: flex; }
+  .nav-menu {
+    position: absolute;
+    top: calc(100% - 6px);
+    left: 0;
+    display: none;
+    min-width: 180px;
+    padding: 6px;
+    background: var(--bg-soft);
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.8);
+  }
+  .nav-group-toggle[aria-expanded="true"] + .nav-menu { display: block; }
+  .nav-menu .nav-link { display: flex; height: 36px; padding: 0 12px; border-radius: 6px; }
+  .nav-menu .nav-link:hover { background: var(--bg-elevated); color: var(--text-primary); }
+  .nav-menu .nav-link[aria-current="page"] { background: var(--bg-elevated); box-shadow: inset 2px 0 0 var(--accent); }
+  .nav-menu .nav-link[aria-current="page"]::after { display: none; }
+  .nav-menu .ext { margin-left: auto; }
+
+  /* On the Prompts and Wiki pages the underline goes on the button. */
+  .nav-group:has([aria-current="page"]) .nav-group-toggle::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    bottom: -1px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+}
+
 /* Featured nav item: the Console fork, as a quiet pill with a status dot */
 .nav-featured { margin-left: 6px; padding: 0 2px; }
 .nav-featured:hover { color: var(--text-primary); }
@@ -307,13 +347,27 @@ kbd,
   .search-button { width: 36px; padding: 0; justify-content: center; }
 }
 
-@media (min-width: 1181px) {
+@media (min-width: 1090.02px) {
   .header-inner { gap: 12px; }
   .nav-link { padding-inline: 6px; }
 }
 
-@media (max-width: 1180px) {
-  .menu-button { display: inline-grid; }
+/* Too narrow for one row: the links move to a second row under the logo. */
+@media (min-width: 740.02px) and (max-width: 1090px) {
+  :root { --header-height: 100px; }
+  .header-inner { flex-wrap: wrap; align-content: flex-start; gap: 0 12px; }
+  .logo { height: 56px; }
+  .header-divider { display: none; }
+  .header-tools { margin-left: auto; }
+  .nav { order: 1; flex: 0 0 100%; height: 44px; margin: 0 0 0 -5px; gap: 0; }
+  .nav-link { height: 44px; padding: 0 5px; font-size: 13px; }
+  .nav-link[aria-current="page"]::after { left: 5px; right: 5px; }
+  .nav-featured { margin-left: auto; padding-right: 0; }
+  .nav-chip { height: 28px; }
+}
+
+@media (max-width: 740px) {
+  .menu-button { display: inline-flex; align-items: center; justify-content: center; }
   .header-divider { display: none; }
   .header-tools { margin-left: auto; }
   .nav {
@@ -342,8 +396,15 @@ kbd,
   .nav-link[aria-current="page"] { color: var(--accent); }
   .nav-link[aria-current="page"]::after { display: none; }
   .nav-featured { order: -1; margin: 0; padding: 0 4px; border-bottom: 1px solid var(--border-muted); }
-  .nav-link:has(+ .nav-featured) { border-bottom: 0; }
+  .nav-group-toggle { display: none; }
+  .nav-menu { display: flex; flex-direction: column; }
   .nav-featured[aria-current="page"] { color: var(--text-primary); }
+}
+
+/* Name the button where there is room for the word. */
+@media (min-width: 481px) and (max-width: 740px) {
+  .menu-button { width: auto; gap: 8px; padding: 0 10px; font: 600 14px var(--font-sans); }
+  .menu-button::before { content: 'Menu'; }
 }
 
 @media (max-width: 640px) {

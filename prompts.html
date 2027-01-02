@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="autohotkey-logo.png">
-  <link rel="stylesheet" href="style.css?v=2026-11c">
+  <link rel="stylesheet" href="style.css?v=2027-01a">
   <style>
     .pr-main { max-width: 880px; width: 100%; margin: 0 auto; padding: 20px 24px; flex: 1; }
     .pr-head h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.3px; margin: 0 0 6px; }
@@ -32,7 +32,7 @@
     summary::-webkit-details-marker { display: none; }
     @media (max-width: 680px) { .pr-main { padding: 14px 12px; } .pr-head h1 { font-size: 21px; } }
   </style>
-  <script src="site.js?v=2026-10a" defer></script>
+  <script src="site.js?v=2027-01a" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -51,11 +51,16 @@
         <a href="index.html#dataset-tools" class="nav-link">Viewer &amp; Tuner</a>
         <a href="benchmarks.html" class="nav-link">Benchmarks</a>
         <a href="leaderboard.html" class="nav-link">Leaderboard</a>
-        <a href="prompts.html" class="nav-link" aria-current="page">Prompts</a>
-        <a href="wiki.html" class="nav-link">Wiki</a>
         <a href="inheritance.html" class="nav-link">Inheritance</a>
         <a href="playground.html" class="nav-link">Playground</a>
-        <a href="https://www.autohotkey.com/docs/v2/" class="nav-link" target="_blank" rel="noopener">AHK Docs <span class="ext" aria-hidden="true">&#8599;</span></a>
+        <div class="nav-group">
+          <button class="nav-link nav-group-toggle" type="button" aria-expanded="false" aria-controls="nav-reference">Reference <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-menu" id="nav-reference">
+            <a href="prompts.html" class="nav-link" aria-current="page">Prompts</a>
+            <a href="wiki.html" class="nav-link">Wiki</a>
+            <a href="https://www.autohotkey.com/docs/v2/" class="nav-link" target="_blank" rel="noopener">AHK Docs <span class="ext" aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
         <a href="console.html" class="nav-link nav-featured" title="AutoHotkey v2.1 +Console fork: stdout, exit codes, headless runs"><span class="nav-chip"><span class="nav-dot" aria-hidden="true"></span>Console</span></a>
       </nav>
       <div class="header-tools">

@@ -4,6 +4,22 @@ LLM Performance in AHK v2 Coding Tasks
 ## Visit the Site
 **[https://truecrimedev.github.io/AHKv2_LLMs](https://truecrimedev.github.io/AHKv2_LLMs)**
 
+### Main pages
+
+| Page | What it has |
+|---|---|
+| [Posts](https://truecrimedev.github.io/AHKv2_LLMs/index.html#posts) | Every article, filterable by tag or text |
+| [Benchmarks](https://truecrimedev.github.io/AHKv2_LLMs/benchmarks.html) | The AHK v2 benchmark suites and how they are graded |
+| [Leaderboard](https://truecrimedev.github.io/AHKv2_LLMs/leaderboard.html) | Every model ranked on AHK-Eval |
+| [Clipboard Leaderboard](https://truecrimedev.github.io/AHKv2_LLMs/clipboard-leaderboard.html) | The GUI clipboard-formatter board |
+| [Prompts](https://truecrimedev.github.io/AHKv2_LLMs/prompts.html) | The exact benchmark prompts |
+| [Wiki](https://truecrimedev.github.io/AHKv2_LLMs/wiki.html) | AHK v2.1 reference on one page |
+| [Inheritance](https://truecrimedev.github.io/AHKv2_LLMs/inheritance.html) | Interactive map of the object hierarchy |
+| [Playground](https://truecrimedev.github.io/AHKv2_LLMs/playground.html) | Run AHK v2 code in the browser |
+| [Console](https://truecrimedev.github.io/AHKv2_LLMs/console.html) | The v2.1 +Console fork: stdout, exit codes, headless runs |
+| [Advent of Hotkeys](https://truecrimedev.github.io/AHKv2_LLMs/advent.html) | Ten two-part puzzles |
+| [Dataset Viewer](https://truecrimedev.github.io/AHKv2_Finetune/) | Browse the AHK v2 fine-tuning dataset |
+
 This project explores using AI assistants like GitHub Copilot, ChatGPT, and Claude for AutoHotkey v2 development.
 
 ## Features

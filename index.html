@@ -9,9 +9,97 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="autohotkey-logo.png">
-  <link rel="stylesheet" href="style.css?v=2026-11c">
+  <link rel="stylesheet" href="style.css?v=2027-01a">
+  <style>
+    /* Post filter: text box, tag chips, and tags on the cards */
+    .filter-bar { margin-bottom: 20px; }
+    .filter-bar[hidden] { display: none; }
+
+    .filter-field { position: relative; }
+    .filter-field svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      width: 16px;
+      height: 16px;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .filter-field input {
+      width: 100%;
+      height: 42px;
+      padding: 0 14px 0 40px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      font: 500 14px var(--font-sans);
+    }
+    .filter-field input::placeholder { color: var(--text-muted); }
+    .filter-field input:focus-visible { border-radius: 8px; outline-offset: 0; }
+
+    .filter-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .filter-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 28px;
+      padding: 0 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text-secondary);
+      font: 500 12px var(--font-sans);
+      white-space: nowrap;
+      cursor: pointer;
+      transition: border-color 0.15s, color 0.15s;
+    }
+    .filter-chip:hover:not(:disabled) { border-color: var(--border-strong); color: var(--text-primary); }
+    .filter-chip:disabled { opacity: 0.4; cursor: default; }
+    .filter-chip-count { color: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+    .filter-chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-dim); color: var(--text-primary); }
+    .filter-chip[aria-pressed="true"] .filter-chip-count { color: var(--accent); }
+
+    .filter-status {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 20px;
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .filter-clear {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--accent);
+      font: 600 12.5px var(--font-sans);
+      cursor: pointer;
+    }
+    .filter-clear:hover { color: var(--accent-hover); }
+    .filter-clear[hidden] { display: none; }
+
+    /* Card tags sit outside the card's link so they can be buttons. */
+    .posts-section { scroll-margin-top: calc(var(--header-height) + 16px); }
+    #post-grid .post-link { padding-bottom: 0; }
+    #post-grid .skeleton .post-link { padding-bottom: 18px; }
+    #post-grid .tag-row { padding: 0 22px 18px; }
+    button.tag { font-family: inherit; line-height: 1.6; cursor: pointer; transition: border-color 0.15s, color 0.15s; }
+    button.tag:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    button.tag[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-dim); color: var(--text-primary); }
+
+    @media (max-width: 680px) {
+      .filter-field input { font-size: 16px; }
+      .filter-chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 3px 16px 8px; }
+      .filter-chip { flex-shrink: 0; height: 34px; }
+      .filter-chip[aria-pressed="true"] { order: -1; } /* keep picked tags in view in the scrolling row */
+      #post-grid .tag-row { padding: 0 16px 14px; }
+    }
+  </style>
   <script src="repos-feed.js" defer></script>
-  <script src="site.js?v=2026-10a" defer></script>
+  <script src="site.js?v=2027-01a" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -30,11 +118,16 @@
         <a href="index.html#dataset-tools" class="nav-link">Viewer &amp; Tuner</a>
         <a href="benchmarks.html" class="nav-link">Benchmarks</a>
         <a href="leaderboard.html" class="nav-link">Leaderboard</a>
-        <a href="prompts.html" class="nav-link">Prompts</a>
-        <a href="wiki.html" class="nav-link">Wiki</a>
         <a href="inheritance.html" class="nav-link">Inheritance</a>
         <a href="playground.html" class="nav-link">Playground</a>
-        <a href="https://www.autohotkey.com/docs/v2/" class="nav-link" target="_blank" rel="noopener">AHK Docs <span class="ext" aria-hidden="true">&#8599;</span></a>
+        <div class="nav-group">
+          <button class="nav-link nav-group-toggle" type="button" aria-expanded="false" aria-controls="nav-reference">Reference <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-menu" id="nav-reference">
+            <a href="prompts.html" class="nav-link">Prompts</a>
+            <a href="wiki.html" class="nav-link">Wiki</a>
+            <a href="https://www.autohotkey.com/docs/v2/" class="nav-link" target="_blank" rel="noopener">AHK Docs <span class="ext" aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
         <a href="console.html" class="nav-link nav-featured" title="AutoHotkey v2.1 +Console fork: stdout, exit codes, headless runs"><span class="nav-chip"><span class="nav-dot" aria-hidden="true"></span>Console</span></a>
       </nav>
       <div class="header-tools">
@@ -60,6 +153,17 @@
       <section class="posts-section" id="posts">
         <div class="section-header">
           <h2>Articles</h2>
+        </div>
+        <div id="filter-bar" class="filter-bar" role="search" aria-label="Filter posts" hidden>
+          <div class="filter-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            <input id="filter-text" type="search" placeholder="Filter posts by title, summary or tag" aria-label="Filter posts by title, summary or tag" autocomplete="off" spellcheck="false">
+          </div>
+          <div id="filter-chips" class="filter-chips" role="group" aria-label="Tags"></div>
+          <div class="filter-status">
+            <span id="filter-count" role="status"></span>
+            <button id="filter-clear" class="filter-clear" type="button" hidden>Clear filters</button>
+          </div>
         </div>
         <div id="post-grid" class="post-grid">
           <div class="post-card skeleton">
@@ -97,8 +201,134 @@
       return m ? new Date(+m[1], +m[2] - 1, +m[3]) : new Date(s);
     }
 
+    const COMMON_TAG_MIN = 5; // tags on fewer posts are reachable from the cards and the text box
+    const byId = id => document.getElementById(id);
+    const tagKey = tag => tag.trim().toLowerCase();
+
+    let items = [];              // { card, tags: Set of keys, text } per post, newest first
+    const tagNames = new Map();  // key -> label, so "Unset" and "unset" are one tag
+    const tagTotals = new Map();
+    const picked = new Set();
+
+    function el(name, className, text) {
+      const node = document.createElement(name);
+      if (className) node.className = className;
+      if (text != null) node.textContent = text;
+      return node;
+    }
+
+    function tagButton(key, className, label) {
+      const button = el('button', className, label);
+      button.type = 'button';
+      button.dataset.tag = key;
+      return button;
+    }
+
+    function buildItem(post) {
+      const tags = new Set();
+      const row = el('div', 'tag-row');
+      for (const tag of post.tags || []) {
+        const key = tagKey(tag);
+        if (tags.has(key)) continue;
+        tags.add(key);
+        if (!tagNames.has(key)) tagNames.set(key, tag);
+        tagTotals.set(key, (tagTotals.get(key) || 0) + 1);
+        row.append(tagButton(key, 'tag', tag));
+      }
+
+      const time = el('time', '', parseDate(post.date).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }));
+      time.dateTime = post.date;
+      const meta = el('div', 'post-meta');
+      meta.append(time);
+      const link = el('a', 'post-link');
+      link.href = `post.html?slug=${encodeURIComponent(post.slug)}`;
+      link.append(meta, el('h3', 'post-title', post.title), el('p', 'post-excerpt', post.description));
+      const card = el('article', 'post-card');
+      card.append(link, row);
+
+      const text = [post.title, post.description, ...(post.tags || [])].join(' ').toLowerCase();
+      return { card, tags, text };
+    }
+
+    function buildChips() {
+      const common = [...tagTotals]
+        .filter(([, total]) => total >= COMMON_TAG_MIN)
+        .sort((a, b) => b[1] - a[1])
+        .map(([key]) => key);
+      const extra = [...picked].filter(key => !common.includes(key));
+      byId('filter-chips').replaceChildren(...[...common, ...extra].map(key => {
+        const chip = tagButton(key, 'filter-chip', tagNames.get(key));
+        chip.append(el('span', 'filter-chip-count'));
+        return chip;
+      }));
+    }
+
+    function applyFilter() {
+      const terms = byId('filter-text').value.toLowerCase().split(/\s+/).filter(Boolean);
+      const counts = new Map();
+      let shown = 0;
+      for (const item of items) {
+        const match = [...picked].every(key => item.tags.has(key)) && terms.every(term => item.text.includes(term));
+        item.card.hidden = !match;
+        if (!match) continue;
+        shown++;
+        item.tags.forEach(key => counts.set(key, (counts.get(key) || 0) + 1));
+      }
+
+      document.querySelectorAll('#posts [data-tag]').forEach(button => {
+        button.setAttribute('aria-pressed', picked.has(button.dataset.tag));
+      });
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        const count = counts.get(chip.dataset.tag) || 0;
+        chip.querySelector('.filter-chip-count').textContent = count;
+        chip.disabled = !count && !picked.has(chip.dataset.tag);
+      });
+
+      const active = picked.size > 0 || terms.length > 0;
+      byId('filter-count').textContent = active ? `${shown} of ${items.length} posts` : `${items.length} posts`;
+      byId('filter-clear').hidden = !active;
+      byId('filter-empty').hidden = shown > 0;
+    }
+
+    // The filter lives in the URL, so a filtered list can be linked to and survives Back.
+    function saveToUrl() {
+      const url = new URL(location.href);
+      url.searchParams.delete('tag');
+      url.searchParams.delete('q');
+      picked.forEach(key => url.searchParams.append('tag', tagNames.get(key)));
+      const text = byId('filter-text').value.trim();
+      if (text) url.searchParams.set('q', text);
+      history.replaceState(history.state, '', url);
+    }
+
+    function readFromUrl() {
+      const params = new URLSearchParams(location.search);
+      params.getAll('tag').map(tagKey).filter(key => tagNames.has(key)).forEach(key => picked.add(key));
+      byId('filter-text').value = params.get('q') || '';
+    }
+
+    function toggleTag(key, fromCard) {
+      if (!picked.delete(key)) picked.add(key);
+      const focused = !fromCard && document.activeElement?.dataset.tag;
+      buildChips();
+      applyFilter();
+      saveToUrl();
+      if (focused) document.querySelector(`.filter-chip[data-tag="${CSS.escape(focused)}"]`)?.focus();
+      // A card's tag can be far down the list; bring the filtered results into view.
+      if (fromCard) byId('posts').scrollIntoView();
+    }
+
+    function clearFilter() {
+      picked.clear();
+      byId('filter-text').value = '';
+      buildChips();
+      applyFilter();
+      saveToUrl();
+      byId('filter-text').focus();
+    }
+
     async function loadPosts() {
-      const grid = document.getElementById('post-grid');
+      const grid = byId('post-grid');
       try {
         const response = await fetch('posts/posts.json');
         if (!response.ok) throw new Error('Unable to load posts.');
@@ -108,30 +338,25 @@
           return;
         }
 
-        const cards = posts
+        items = posts
           .sort((a, b) => parseDate(b.date) - parseDate(a.date))
-          .map(post => {
-            const date = parseDate(post.date).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
-            const tags = (post.tags || [])
-              .map(tag => `<span class="tag">${tag}</span>`)
-              .join('');
-            const href = `post.html?slug=${encodeURIComponent(post.slug)}`;
-            return `
-              <article class="post-card">
-                <a class="post-link" href="${href}">
-                  <div class="post-meta">
-                    <time datetime="${post.date}">${date}</time>
-                  </div>
-                  <h3 class="post-title">${post.title}</h3>
-                  <p class="post-excerpt">${post.description}</p>
-                  <div class="tag-row">${tags}</div>
-                </a>
-              </article>
-            `;
-          })
-          .join('');
+          .map(buildItem);
+        const empty = el('p', 'empty-state', 'No posts match these filters.');
+        empty.id = 'filter-empty';
+        empty.hidden = true;
+        grid.replaceChildren(...items.map(item => item.card), empty);
 
-        grid.innerHTML = cards;
+        readFromUrl();
+        buildChips();
+        applyFilter();
+        byId('filter-bar').hidden = false;
+
+        byId('filter-text').addEventListener('input', () => { applyFilter(); saveToUrl(); });
+        byId('filter-clear').addEventListener('click', clearFilter);
+        byId('posts').addEventListener('click', event => {
+          const button = event.target.closest('[data-tag]');
+          if (button) toggleTag(button.dataset.tag, button.classList.contains('tag'));
+        });
       } catch (error) {
         console.error(error);
         grid.innerHTML = '<p class="empty-state">Failed to load posts.</p>';

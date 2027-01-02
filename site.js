@@ -1,4 +1,4 @@
-// site.js - shared header behavior: Ctrl+K search over posts and pages, mobile menu.
+// site.js - shared header behavior: Ctrl+K search over posts and pages, nav dropdown, mobile menu.
 (function () {
   'use strict';
 
@@ -192,6 +192,27 @@
     }
   });
 
+  function initDropdown(group) {
+    const button = group.querySelector('.nav-group-toggle');
+    const setOpen = isOpen => button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    const isOpen = () => button.getAttribute('aria-expanded') === 'true';
+    button.addEventListener('click', () => setOpen(!isOpen()));
+    group.addEventListener('keydown', e => {
+      if (e.key !== 'Escape' || !isOpen()) return;
+      setOpen(false);
+      button.focus();
+    });
+    group.addEventListener('focusout', e => {
+      if (e.relatedTarget && !group.contains(e.relatedTarget)) setOpen(false);
+    });
+    group.addEventListener('click', e => {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('pointerdown', e => {
+      if (!group.contains(e.target)) setOpen(false);
+    });
+  }
+
   function initHeader() {
     document.querySelectorAll('[data-search-open]').forEach(btn => btn.addEventListener('click', open));
 
@@ -202,11 +223,13 @@
         const isOpen = header.classList.toggle('menu-open');
         toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
-      header.querySelectorAll('.nav-link').forEach(a => a.addEventListener('click', () => {
+      header.querySelectorAll('a.nav-link').forEach(a => a.addEventListener('click', () => {
         header.classList.remove('menu-open');
         toggle.setAttribute('aria-expanded', 'false');
       }));
     }
+
+    document.querySelectorAll('.nav-group').forEach(initDropdown);
 
     const key = document.querySelector('.search-key');
     if (key && /Mac|iPhone|iPad/.test(navigator.platform || '')) key.textContent = '⌘ K';
